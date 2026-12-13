@@ -1,0 +1,142 @@
+# Party Play > Communication: Chat, Emotes, Online Status, Arisen Profile, Group Chat.
+6c39b23d	The basic tool for communicating with other players during play.
+50893980	Press [ <1/> | <2/> ] to make the chat window active and chat.<3/> Press [ <4/> | <5/> ] again to make it inactive.<6/> The chat window also logs situational dialogue when characters in the game speak to you, and announcements such as level ups.
+9d7327f0	Chat window
+18b92f83	Input field
+1d979dd3	Enter the text to send.<1/> With the cursor in the input field, [ press <2/> to bring up the software keyboard | type <3/> ] to enter text.
+e9b57ee2	* With a keyboard, <1/> takes you straight to text entry.
+5c0f7537	Enter the text you want to say, then press [ <1/> | <2/> ] to say it.
+980ea3a9	Recipients
+7539f413	Choose who the chat you entered is sent to.
+ebeff8f9	<1>About recipients</1>
+0b8d576a	Log
+3135afec	Shows the log received.<1/> [ <2/> | <3/> ] switches its size, [ <4/> | <5/> ] moves into the chat log, and [ <6/> | <7/><8/> ] scrolls back through it.
+b60b6900	Home key
+157fda76	End key
+72667a32	Speaker
+254b26ec	Your chat and other users' chat show the speaker.<1/> Select a speaker with <2/> to quickly send that user a "Tell" or the like.
+fcdd051b	Channels
+4dcad38f	Switch channels with [ <1/> or <2/> | <3/> or <4/> ].<5/> The log received is filtered by the channel's settings.<6/> The settings of channels you have added can be changed with [ <7/> | <8/> ].
+c0355740	* Channels only filter what is shown; they do not set who your chat is sent to.
+e126219f	<1>About adding and editing channels</1>
+0f9bcefa	Add Channel
+b9d0c0f6	Adds a channel.
+0d168716	Chat can be sent only to the recipients below.
+292f868f	Sends chat to players on the same stage in the same lobby.
+89008665	Sends chat to players over a wide range in the same lobby.
+a70b6b4e	Sends chat to every member of the party.
+55cdfe97	Sends chat to a particular player.
+352c6522	Sends chat to every member of the group chat.
+dcc54297	Sends chat to every member of the Entryboard.
+60b28a88	What the Log Colours Mean
+c808973f	What the log shows is coloured by the rules below.
+2df70758	* The colour rules can be changed in "Game Config".
+2d80ae1c	White
+6024b876	Chat sent with "Say" or "Shout".<1/> Pawns' messages.
+d2dddf0d	Light blue
+21effce3	Chat sent with "Party" or "Entry Board".
+3cb69fee	Pink
+60d71146	Chat sent with "Tell".
+57a9ed48	Blue
+8b13fcb3	Announcements in the game, such as level ups.
+5429151f	Yellow-green
+375b39a5	Chat sent with "Group".
+c33860af	Yellow
+058c8afd	Messages from the operators.
+97ff69e8	Red
+ddce2840	Urgent notices from the operators.
+2902c2fe	Orange
+d8b25d69	Messages from event NPCs.
+c593c2cb	Adding and Editing Channels
+de84cf8e	How to Add a Channel
+f41d38e8	Add a channel with the steps below.
+b5724075	* Up to 2 can be added.
+7a449291	Select the + icon to the right of the channels.
+e1ab5419	Enter the channel name shown on the tab, 1 to 7 half-width letters or digits.
+4d197567	Choose and set what the channel shows.<1/> (Choose several to make any combination you like.)
+5ffad6ec	Change / Delete
+301e22b3	To change the filtering of a channel you made, or delete it, select it with [ <1/> or <2/> | <3/> or <4/> ] and press [ <5/> | <6/> ].
+f69b37ae	* <General> and <Party> cannot be changed.
+983388e5	Default Channels
+2a2e85b8	Shows all chat received.
+95d8cf37	Shows only the chat party members said with "Party" as the recipient.
+aa19555d	Creating a Group
+bd019f53	Create a group of any players you like and chat among up to 100 group members.
+0f2ab765	How to Create a Group
+6ec044bc	Invite players to the group by choosing them in "Player Search" under "Party" in the Game Menu, or by talking to other players in the White Dragon Temple or your party with [ <1/> | <2/> ] and choosing "Invite to join Group Chat".
+7566b7bf	The "Phrases" feature makes chatting easier.<1/> There are two kinds: the prepared "Phrases" and "My Phrases", which you can write and register freely.<2/> Besides calling them up from the list, you can register them as shortcuts to chat even faster.<3/> "Phrases" and "My Phrases" can be found under "Communication" in the Game Menu.
+e571250c	The prepared phrases.<1/> They include lines useful in play, such as greetings and tactics.
+c5251904	Phrases marked with a microphone icon are played with voice when said with <Party> as the recipient during party play.
+9b16d603	<1>About Quick Communication</1>
+9f15f637	Phrases you can edit freely.<1/> You can also register an emote to perform as you say them.
+290fd7ab	Edit Category Name
+4d23e58a	Choose the category to edit in the list on the left and press [ <1/> | <2/> ] to edit its name.
+89469573	Editing What You Say
+3a370bb3	Choose the entry to register in the list on the right and press [ <1/> | <2/> ]; the text registration window appears.
+8b427d5e	Enter the text to register.<1/> Up to 22 full-width characters can be entered.
+747996d5	Set the emote to perform as you speak.<1/> Choose the category in the upper row and the emote in the lower row.
+11c7d320	Emotes make your character move in special ways, for communicating with other players.<1/> Many movements are available, called up from "Emotes" under "Communication" in the Game Menu.<2/> Show your feelings with emotes and deepen your bonds with your companions.
+bd746107	Examples of Emotes
+748dc063	Greetings
+12f91952	Bow
+80d61251	Cheer
+07f174f2	There are many more emotes, so try them out.
+e96b49a4	A feature that lets users set up groups of any members they like and communicate, free of frameworks such as parties.
+e8fe06dd	Creating and Inviting
+7f1a9698	A group chat's "group" gains members only when its creator invites them.<1/> Check and edit its members in "Group Chat" under "Party" in the Game Menu.
+224106b0	* Up to 100 players can be invited.
+47c1e9f6	How to Invite Members
+b521389a	Choose the player to invite in "Player Search" under "Party" in the Game Menu, and choose "Invite to join Group Chat".
+034b2588	Talk to another player in the White Dragon Temple or your party with [ <1/> | <2/> ] and choose "Invite to join Group Chat".
+55b50016	Leaving a Group Chat
+abdc74a9	Group members can remove other members.<1/> Choose the player to remove in the "Group Chat Members" list and choose "Remove from Group Chat" to take them out of the group.
+55434650	Leaving and Disbanding
+4e674ebd	Choose "Leave Group" at the bottom of the "Group Chat" screen's window to leave the group chat.<1/> A group disbands when every member has "left".
+6c67f45e	* Logging out leaves the group automatically.
+369ae3b8	The online status shows other players your situation with icons.<1/> The status to show others can be chosen from "Online", "Offline", "AFK" and "Busy" in "Game Config" under "Options" in the Game Menu.
+f9dfbf42	Other statuses change automatically with your situation.
+b6ff136b	Status List
+9ccddb78	Player Statuses
+0081befc	<1/> Online
+69078300	Online
+67ced77d	Shown while you are online.
+7928f20d	<1/> Offline
+d32cd8eb	Offline
+6b5686bb	Shown while you are offline.<1/>
+3231e96c	* It can also be set by choice while online.
+2495c866	<1/> AFK
+458058c1	AFK
+308565e1	A status shown only when set by choice.
+ecd34352	<1/> Busy
+3ffff1ed	Busy
+03fdd289	<1/> Entry board registration in progress
+3a557c56	Entry board registration in progress
+6127cb95	Registered on an Entryboard.
+7036d98d	<1/> In an Event
+88cb2e97	In an Event
+048ef03d	In an event scene.
+800b0311	<1/> In Content
+4e824e7c	In Content
+bb092386	Shown while taking part in particular content, such as a Grand Mission.
+60485bea	<1/> Party (Leader)
+ba3e9514	Party (Leader)
+239c109c	In a party as its leader.
+47b2befa	<1/> Party (Member)
+99547247	Party (Member)
+cee5b71a	In a party as a member.
+e27c65b1	Pawn Statuses
+55e95614	Standby
+b796c80d	Not in a party.
+b4ff3f2b	Party Members
+e6a02d87	In a party.
+c0cabe75	Lost
+90d959fc	Died without rescue and sent to "The Rift"; it cannot be summoned at all.
+ab553382	* Pawn statuses seen from the Game Menu have no icons.
+558f1a26	A card that sums up your play history.<1/> Customise your profile: the vocations you want to play, your adventure goals, a comment and more.<2/> To edit your Arisen Profile, choose "Arisen Profile" under "Character" in the menu and press [ <3/> | <4/> ] on the profile screen.
+8964ef35	Edit Profile
+4e194e99	Set a short profile telling other players what kind of player you are.
+60972493	* Setting its "Party Invites" entry to "Decline" keeps you out of Player Search and stops party invitations.
+82f9a020	Change Background
+2674f294	Change the background behind your pose.
+db32f372	Change Pose
+83d7e6d1	Change your character's pose.

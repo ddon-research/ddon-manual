@@ -1,0 +1,152 @@
+# Party Play > Pawns, Pawn Orders, Party Creation.
+00ee7a69	Pawns act on their own in combat and while exploring, but "Pawn Orders" let you give them specific instructions.<1/> Whether you want them to wait on the spot, use a particular enchantment or technique, or target the same enemy, the right order at the right moment can change the course of a battle.
+fd61af17	How to Give Pawn Orders
+d91324d5	Instruct pawns from "Pawn Order" under "Character" in the Game Menu.<1/> Registering orders as shortcuts in Quick Communication makes instructing pawns even easier.
+c50a6245	Kinds of Pawn Order
+5da66d1f	A "Pawn Order" goes to every pawn in the party at once (only the pawns you summoned).<1/> Some orders are "guidelines" that keep working for a while once given, others "actions" that make the pawns use a skill or technique once.
+f6ddae1f	Notes on Pawn Orders
+4e254c26	An order that includes a condition (a vocation, a skill and so on) applies only to the pawns it fits and that can carry it out.
+e5473cfc	Basic Orders
+7d934e77	The pawns' general course of action.
+9ebb030d	Prioritize Recovery
+9d8a67c4	Prioritise healing party members who are hurt or suffering status ailments.
+00b4fa63	Prioritise attacking for a while.
+5cf9e3bb	Support
+2d3a2177	Prioritise support actions, such as raising party members' status, for a while.
+05941cb0	Follow
+c054b112	Stay close to the player and follow for a while.
+5cb58536	Observe
+1aefad0a	Hold back from attacking in combat and watch for a while.
+5e5efe80	Standby
+9bb10304	For a while, watch in combat and wait on the spot out of combat.
+b4f40546	Change Target
+e101c5a3	Fix on one enemy as the target for a while.
+191b40f0	* The moment you give the Change Target order, a "pawn target icon" appears on the health gauge of the enemy near the centre of the screen, and the pawns keep targeting it.
+71cb1cca	* To lift or change it before it runs out, change the target to another enemy or use the special order Cancel Order.
+5268ad57	Advanced Orders
+29a5b5f6	Specify their actions in more detail.
+87d3562f	Heal
+1f83a986	Prioritise restoring the health of hurt party members.
+4cbc8a5c	Use Taunt Skills
+7905049e	Prioritise skills that draw the enemy's attention, such as Attract.
+84d71d83	* Has no effect if the vocation has no such skill.
+dc92973f	Strengthen Player
+3e51a1d9	Prioritise support skills on the player, such as raising status.
+cc8ccef6	Weaken Enemy
+a13487d9	Prioritise actions and skills that weaken enemies, such as status ailments.
+d0c73d3e	Enchant
+c7d346da	Among support actions for the player, prioritise skills that grant an attribute.
+226bd3b4	Break Enemy Stance
+f287ecd1	Prioritise actions and skills that break the enemy's stance.
+46d9634b	Attribute Orders
+9a623156	Set the attribute to favour when attacking or enchanting.
+862150e5	Fire-attribute Actions
+26898e52	Prioritise fire skills for a while.
+b81ff4a3	Ice-attribute Actions
+3ca1a008	Prioritise ice skills for a while.
+5266acb3	Lightning-attribute Actions
+75ba37c4	Prioritise lightning skills for a while.
+649c56c3	Holy-attribute Actions
+ea803209	Prioritise holy skills for a while.
+104f52b0	Dark-attribute Actions
+a81505c1	Prioritise dark skills for a while.
+5e9f3758	Slash-attribute Actions
+8cf5beea	Prioritise slash physical attacks and skills for a while.
+f8bbe680	Strike-attribute Actions
+b36b8b30	Prioritise strike physical attacks and skills for a while.
+ad0d3da7	Pierce-attribute Actions
+d4983f88	Prioritise pierce physical attacks and skills for a while.
+f6c3f17d	Special Orders
+67530af7	Name a particular technique, action or skill.
+c0db1924	Throw
+4c248f38	Use skills that launch allies, such as "Linking Throw".
+29b52bc3	Cancel Order
+34d7a23d	Return to no instructions (the pawns act fully on their own).
+db8b43bf	Even an adventure too hard for one Arisen shows a way through when you take it on as a party.<1/> Form a party with players in the lobby and set out into Lestania together.
+5a37f2c5	Party members' information is shown in the gauges on screen and on the minimap.<1/> Help fallen members up at once, check that no one has strayed, and enjoy the journey working with your companions.
+a0f52f73	Notes on Party Play
+f08fb98d	In party play, quest progress and the state of the world follow the party leader, so how you progress and what you see differ depending on whether you lead or are a member.<1/> Also note the following differences between party and solo play.
+99560d47	Party quests (main quests, world quests) progress by the leader's progress.
+47d4f69f	* The priority quests on the right of the screen also switch to the leader's.
+cc5a1676	When your level differs from the party members', rewards are adjusted by the difference.
+6d75693a	* Quest rewards, experience for defeating enemies and so on are adjusted.
+872105b2	* The highest-level member is the reference; the greater the difference, the lower the reward.
+2763d509	<1>About quest progress</1>
+911366ae	Forming a Party with Other Players
+a0ccfaf2	Become a party leader and form a party with other players.
+6c48f074	Find Players
+32216a53	Search with the conditions you want to play under from "Party Management" or "Player Search" under "Party" in the Game Menu, or from the Adventure Broker's "Player Search".
+1a07acc4	Send an Invitation
+02015596	Select a player name shown by "Player Search" and choose "Invite to the Party" to send an invitation to join.
+65fd191a	* You cannot invite a player who has already joined another party as a guest member.
+6656df55	* When inviting another party's leader, you cannot invite if the merged party would have 4 or more players.
+4a0bda50	Manage the Party
+d939193c	When the invited player accepts, the inviter becomes the party leader.<1/> The leader gets leader rights, such as setting the priority quest display, managing members and handing over leadership.
+f08b55c4	Attention
+54cc20d7	Players whose Arisen Profile has "Party Invites" set to "Decline" cannot be found by Player Search.
+234f5c67	Joining Another Player's Party
+2f16273c	When a party leader invites you, join the party.
+90cffe11	Open the Game Menu
+0b6f89f4	When the invitation appears in the "World Announcements", open the Game Menu and choose "(player name) has invited you to a party" with [ <1/> | <2/> ].
+eaa7ce68	Accept
+b3939759	Check the other player on the party screen and, if all is well, choose "Join Party".
+62b16e43	* An invitation is discarded automatically after a set time.
+ba6f556e	Other Notes
+ed9184d9	Also keep the following in mind in a party.
+1c5ca499	The adventure cannot go on without a leader.<1/> Return to the White Dragon Temple or a location and choose a new leader from the party list.
+5b5e4f8a	If you join a party with pawns summoned as adventure members, only the player who summoned them can remove them from the party.
+ed356386	* Whether leader or guest member, no one else can remove your pawns from the party.
+c6558a81	Pawns are the Arisen's loyal followers, who travel with the player as partners in combat and exploration.<1/> Only pawns can craft.
+ef52bb21	As the story progresses, the player can make a contract with a follower of their own, a "Main Pawn".<1/> Helping you on your journey in battle and in crafting, they grow alongside you and become steadfast allies.<2/> Talk to the White Dragon and swear the "Myrmidon's Pledge" to increase the number of pawns you can contract.
+0ce5b0ac	<1>About the Myrmidon's Pledge</1>
+e5fbd680	Taking Pawns on Adventures
+af8c76da	In the White Dragon Temple, or at any location across Lestania with a "Riftstone", you can call your Main Pawns into the party at any time from Pawns under "Character" in the Game Menu, and adventure together.
+4373b39f	To remove a pawn already in the party, use "Party Management" in the Game Menu.
+990aee34	<1>About Riftstones</1>
+18a35e13	In combat each pawn acts on its own initiative and helps the player.<1/> "Pawn Orders" make them favour particular actions.
+17f967b5	<1>About Pawn Orders</1>
+d0add0b5	Using Items
+eccc2b9d	The effects of items the Arisen uses are shared between the Arisen and the pawns.<1/> Pawns never use items on their own, so use them efficiently while watching everyone's condition.
+fbfccb25	Growth and Enhancement
+66683ea2	Main Pawns in the party earn experience and grow like the Arisen.<1/> You can change their equipment, vocation, skills and augments, and take them to the beauty salon.<2/> Like the Arisen, they can also gain "Dragon Force Augmentation" by offering Blood Orbs to the White Dragon.
+8b152d5f	Main Pawns can be set to craft in the "Craft Room" reached from the White Dragon Temple.<1/> A Main Pawn at work cannot be invited to the party until it finishes, but it can produce items the shops do not sell, enhance equipment and change its colour.
+1ae3d469	Crafting also grows the pawn's own item-making abilities.
+5419c45a	Partner Pawn
+251ac964	In the "Arisen's Room" you can choose one pawn to look after you.<1/> You can spend time with your Partner Pawn in your room, set out on adventures together, and deepen your bond by giving it rewards in your room.<2/> A Partner Pawn is never lost.
+83a4bc7c	The Partner Pawn is chosen from "Main Pawns" at a Riftstone.
+482e003f	* The room is unlocked by clearing a personal quest.
+25f1b6b3	Once you have a Main Pawn, you can hire pawns that other players have as Support Pawns, through Riftstones and the like.<1/> Unlike Main Pawns, Support Pawns come with many restrictions.<2/> There is also a limit to how many you can hire.
+d15fc615	Adventure Count and Craft Count
+b45b80ee	Unlike Main Pawns, Support Pawns have a set "Adventure Count" and "Craft Count".<1/> When either reaches 0, the pawn can no longer join the party for adventures or do crafting, so return it once and hire it again.
+514d6c33	* The "Adventure Count" goes down over time or when the Support Pawn dies.
+9332892c	Support Pawns can be hired at the Riftstones found everywhere, for a fee in "Rift Crystals" that depends on the pawn's abilities.<1/> To bring a Support Pawn into the party, a Main Pawn must be among the party members.<2/> When its "Adventure Count" reaches 0, return it once and hire it again.
+67889ae8	In combat they act on their own like Main Pawns, and "Pawn Orders" make them favour particular actions.
+755e2de4	As with Main Pawns, the effects of items used are shared between the Arisen and the pawns.<1/> Support Pawns never use items either.
+4cdb030d	Support Pawns do not grow through your adventures.<1/> Their equipment, vocation, skills and augments cannot be changed.<2/> Think about your party makeup carefully when hiring pawns.
+d1d201d6	Support Pawns can join crafts as a Main Pawn's assistants.<1/> As with Main Pawns, they cannot be invited to the party while they work, but crafting goes more efficiently.<2/> When the "Craft Count" reaches 0, return the pawn once and hire it again.
+1118a0ec	Rental Points
+eafa8125	Points you get when you return a Support Pawn.<1/> Choose "Allocate Rental Points" in the Riftstone's "Main Pawns" menu to convert them to Job Points and allocate them to your Main Pawns.
+f1dbaee2	<1>What is a Riftstone?</1>
+38ddaba1	Losing and Reviving Main Pawns
+80cde35b	Lost State
+f16b5462	When a Main Pawn's health reaches 0 it is incapacitated; if no one helps it up within a set time it dies, like a player, and can be brought back into the fight by giving it Revival Power or a Golden Gemstone.
+a2dee62b	But if it stays dead for a further set time, it leaves the party and the fight.<1/> From then on, until certain conditions are met, it cannot be invited to the party or set to craft; this is the "Lost State".
+d59855f1	Pawn Rescue
+6f7e7791	To call the Main Pawn into the party or a craft again, do the following.
+ea055c35	Go to "The Rift" in the "Pawn Cathedral" in the Mysree Forest.
+13f89386	Go to the "Myrmidons' Prison" in the depths of "The Rift".
+a83c2b22	Defeat the "Pawn Crusher", the enemy attacking the lost pawn.
+06cfb932	Talk to the lost pawn sent to the "Depths of the Rift" beyond, and revive it.
+bba7535f	* If you do not defeat the Pawn Crusher, or the lost pawn is defeated by the enemy, you can still revive it by giving the lost pawn in the "Depths of the Rift" Revival Power or a Golden Gemstone.
+4ce48882	Rescuing Lost Pawns at a Riftstone
+7f36aae2	From "Pawn Rescue" at a Riftstone, pay Rift Crystals to rescue the pawn directly without going to "The Rift".
+fb307c91	Reviving Lost Pawns from a Riftstone
+c9486786	Riftstone menu screen
+5460644b	Activating the "Adventure Passport" makes reviving a lost Main Pawn easy.<1/> "Revive Lost Pawn" becomes available in the Riftstone's menu; pay its price in Rift Crystals there to revive the pawn without going to The Rift.
+a4e26ad2	Support Pawns' Death and Loss
+9007bd32	If a Support Pawn is not brought back within a set time of being incapacitated, it dies like a Main Pawn, and like one can be brought back into the fight with Revival Power or a Golden Gemstone.<1/> After a set time dead it becomes lost, but if it still has Adventure Count left it can be summoned again in the White Dragon Temple or at a location with a "Riftstone".
+905bdc0b	Returning Support Pawns
+f7eda97e	Support Pawns are returned at a Riftstone.<1/> When returning one, you can rate how useful it was to you.
+6e93984e	How to Return a Pawn
+7049b759	In the Riftstone menu's "Support Pawns", choose the pawn to return and choose "Return Pawn".
+c4de9d47	You can rate how the returned Support Pawn did.<1/> Rate its "Appearance Rating", "Combat Rating" and "Craft Rating" on a 5-point scale each, add a comment, and return it.
