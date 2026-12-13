@@ -340,21 +340,21 @@ for (const c of menu) {
 navList.push('</ul>');
 for (const file of pages) {
   const body = bodies[file].nodes.map((n) => html(n, file)).join('');
-  const page = `<!DOCTYPE html>
+  const page = `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html lang="ja">
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>${titles[file]}｜ドラゴンズドグマ オンライン プレイマニュアル</title>
 <link rel="stylesheet" href="manual.css">
 </head>
-<body bgcolor="#ffffff" text="#000000">
+<body bgcolor="#ffffff" text="#000000"><table width="740" border="0" cellpadding="0" cellspacing="0"><tr><td>
 <div class="top"><a href="index.html">ドラゴンズドグマ オンライン プレイマニュアル</a></div>
 <div class="contents">
 ${body}
 </div>
 ${file === 'index.html' ? navList.join('\n') : ''}
 <p class="foot"><a href="index.html">トップ</a></p>
-</body>
+</td></tr></table></body>
 </html>
 `;
   fs.writeFileSync(path.join(nojsDir, file), page);
