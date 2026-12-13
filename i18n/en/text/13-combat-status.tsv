@@ -1,0 +1,146 @@
+# Combat > Status Ailments (the names as the game's condition names, DDON-translation gmd.csv).
+1969f198	Enemies' special attacks and the terrain can expose you to all sorts of afflictions called "status ailments".<1/> Players can also inflict status ailments on enemies.
+185de4af	Understand what each one does, and deal with them or use them.
+53f4a0eb	Bad Statuses
+3b523c82	Bad statuses are cured by the matching cure item, at an inn, or over time.
+e14630ad	* Some can only be cured at a dedicated facility or by particular means.
+bfdbbf01	List of Bad Statuses
+4809871c	Below are their effects when a player suffers them.
+d3aaf84b	<1/> Poison
+8aa0efae	Poison
+2e59546d	Poison drains your health little by little for a while.
+9349b253	<1/> Slow
+971c450a	Slow
+9ca93456	Slow halves the speed of all your actions for a while.
+8e6b8c02	<1/> Sleep
+ca5f735b	Sleep
+4cbca175	Sleep puts you to sleep on the spot for a while.<1/> The first hit on a sleeping target deals more damage.<2/> Being attacked wakes you at once.
+376b1db3	<1/> Stun
+0220669d	Stun
+3d237750	Stun leaves you dazed for a while, staggering on the spot unable to move.<1/> Struggling shortens the time you are left open.
+4659791b	<1/> Drenched
+2478468d	Drenched
+b3dc8a03	Drenched removes your resistance to ice and lightning for a while; a single ice or lightning attack in this state instantly freezes or shocks you.<1/> A lit lantern is also put out.
+c8540255	<1/> Tarred
+f8e4e3a9	Tarred
+e9efc2a7	Tarred removes your resistance to fire for a while; a single fire attack in this state instantly sets you burning.<1/> If your lantern is lit, its flame catches the oil and you start burning.
+4f2917dc	<1/> Skills Stifled
+8762a616	Skills Stifled
+5539b034	Skills Stifled prevents you from using any custom skill for a while.
+ee9e710b	<1/> Cursed
+c91391b0	Cursed
+8bd9cbc5	Cursed halves your maximum health.<1/> It does not wear off over time and can only be cured by staying at an inn.
+c8b18594	<1/> Frail
+55151d45	Frail
+2f548482	Frail greatly lowers your endurance for a while, so you flinch and are knocked back more easily.
+0a1c1c5f	<1/> Petrification
+f7011d0d	Petrification
+90ab7983	Petrification holds you in place, unable to act, and after a while you turn wholly to stone and die.<1/> Enemy attacks do not interrupt it while it progresses.
+ab1b9881	<1/> Burning
+1a5890e6	Burning
+92fd9713	When a fire attack sets you burning, flames spread over your body for a while, dealing continuous damage and keeping you from moving.<1/> Struggling shortens the time you are left open.
+6a3808e7	<1/> Frozen
+f9c488ac	Frozen
+f168cf76	When an ice attack freezes you, you are instantly held in place and cannot act at all.<1/> Struggling shortens the time you are held.
+0a771251	<1/> Shocked
+db2182c4	Shocked
+2b512efe	When a lightning attack shocks you, you collapse on the spot crackling with electricity.<1/> Allies around you are shocked too.
+af8b4ec9	<1/> Holy Drain
+fac7c410	Holy Drain
+6642a09d	When a holy attack causes Holy Drain, you collapse on the spot as energy is drawn out of your body.<1/> The attacker draws out your energy and absorbs your health.
+d051b677	<1/> Blinded
+641377c2	Blinded
+fda53b33	When a dark attack blinds you, a black haze clouds your view for a while and it is hard to see around you.<1/> You also cannot see enemies' health gauges and the like.
+22459552	<1/> Fire Resist Down
+df5e41be	Fire Resist Down
+272e403e	Fire Resist Down greatly raises the damage and knockdown power of enemy fire attacks against you for a while, making fights with fire-wielding enemies hard.
+e82a852e	<1/> Ice Resist Down
+aca9ce3e	Ice Resist Down
+1f617986	Ice Resist Down greatly raises the damage and knockdown power of enemy ice attacks against you for a while, making fights with ice-wielding enemies hard.
+a59fa29d	<1/> Lightning Resist Down
+5872dc0a	Lightning Resist Down greatly raises the damage and knockdown power of enemy lightning attacks against you for a while, making fights with lightning-wielding enemies hard.
+05c1f809	<1/> Holy Resist Down
+90e018c6	Holy Resist Down
+ba9f269f	Holy Resist Down greatly raises the damage and knockdown power of enemy holy attacks against you for a while, making fights with holy-wielding enemies hard.
+d604398f	<1/> Dark Resist Down
+5a23d834	Dark Resist Down
+afa61c2f	Dark Resist Down greatly raises the damage and knockdown power of enemy dark attacks against you for a while, making fights with dark-wielding enemies hard.
+1e748542	<1/> Physical Attack Down
+99f57e0d	Physical Attack Down
+cec10f9d	Physical Attack Down lowers the physical damage you deal for a while.
+fca04f11	<1/> Physical Defense Down
+7000059b	Physical Defense Down
+3434cd89	Physical Defense Down raises the physical damage you take for a while.
+c7682967	<1/> Magick Attack Down
+62b153a3	Magick Attack Down
+f8a5cfda	Magick Attack Down lowers the magick damage you deal for a while.
+4a1685e1	<1/> Magick Defense Down
+17d66b1d	Magick Defense Down
+b22f91af	Magick Defense Down raises the magick damage you take for a while.
+97b98aa8	<1/> Weakened
+5a50a0f9	Weakened
+a745d4cb	If you die with no Revival Power and resume with "Return to a Location", you are Weakened.<1/> Weakened lowers your max health, max stamina, strength and magick for a while, and you take more damage.
+1d2919d3	* Weakened is a special status ailment, cured only over time or by "Weakness Treatment" at an inn.
+00812072	Good Statuses
+2fe01487	Some items, custom skills and the like grant players beneficial states.
+71cff08a	List of Good Statuses
+d60caa7a	<1/> Physical Attack Up
+d02d75e0	Physical Attack Up
+2f1b0229	Raises Physical Attack, increasing the physical damage you deal.
+4277d8c6	<1/> Physical Defense Up
+9f100c67	Physical Defense Up
+c7cfea79	Raises Physical Defense, reducing the physical damage you take.
+26d5f5e5	<1/> Magick Attack Up
+09b063b1	Magick Attack Up
+788c8c59	Raises Magick Attack, increasing the magick damage you deal.
+8a452a18	<1/> Magick Defense Up
+9c0ae921	Magick Defense Up
+14524e60	Raises Magick Defense, reducing the magick damage you take.
+da763f2e	<1/> Knockdown Power Up
+8b9b9e83	Knockdown Power Up
+0f2e9dca	Raises knockdown power, making enemies flinch more easily.
+455a445b	<1/> Endurance Up
+8c0f2172	Endurance Up
+264471d3	Raises endurance, so you flinch less when hit by enemies.
+2a10f244	<1/> Recovery Limit Up
+081878a8	Recovery Limit Up
+0cc23670	Raises the recovery limit, so more of your health remains restorable by magick when enemies hit you.
+e867b4e2	<1/> Fire Resist Up
+fe9ee1eb	Fire Resist Up
+8e4d67b0	Greatly reduces the damage and knockdown power of fire, so enemy fire attacks are less likely to kill you.
+99d327e6	<1/> Ice Resist Up
+b4a52011	Ice Resist Up
+7064f635	Greatly reduces the damage and knockdown power of ice, so enemy ice attacks are less likely to kill you.
+ad31ac22	<1/> Lightning Resist Up
+f1ff1976	Lightning Resist Up
+9b520914	Greatly reduces the damage and knockdown power of lightning, so enemy lightning attacks are less likely to kill you.
+da9b3f94	<1/> Holy Resist Up
+aed5ebe2	Holy Resist Up
+4540181f	Greatly reduces the damage and knockdown power of holy attacks, so enemy holy attacks are less likely to kill you.
+56e48048	<1/> Dark Resist Up
+5b38b5b4	Dark Resist Up
+6ce411d0	<1/> Add Fire Attack
+d4e04158	Add Fire Attack
+484cb381	Your weapon attacks become fire attacks.
+6046cc54	<1/> Add Ice Attack
+603a0d50	Add Ice Attack
+00752ed7	Your weapon attacks become ice attacks.
+37386ab1	<1/> Add Lightning Attack
+ab97795a	Add Lightning Attack
+942b184f	Your weapon attacks become lightning attacks.
+342ef3b4	<1/> Add Holy Attack
+730b850a	Add Holy Attack
+67185dd6	Your weapon attacks become holy attacks.
+92fec091	<1/> Add Dark Attack
+1b89e978	Add Dark Attack
+fb44f008	Your weapon attacks become dark attacks.
+4ca95709	<1/> Max Health Up
+a3a906ba	Max Health Up
+cdf22e52	Raises your maximum health.
+905f9864	<1/> Max Stamina Up
+5f598fbe	Max Stamina Up
+61598da2	Raises your maximum stamina.
+9841f3fd	<1/> Enhance
+75b2b470	Enhance
+0500b734	Enemy attacks no longer reduce your health.
+866bdc6d	* Enhance is a special status, granted when you use a Golden Gemstone to revive from death.

@@ -1,0 +1,129 @@
+# Combat > Vocations: About Vocations, Fighter, Hunter, Priest, Shield Sage.
+426af1ea	The star of the battlefield, an Attacker with a fine balance of offense and defense.<1/> Excels at close combat built on counters.<2/> Its strength is the steady power to keep breaking into the front line.
+0de10b2f	Core Skills
+9ba164a5	Onslaught (consecutive sword attacks)
+180cad35	* Press repeatedly for up to 3 hits
+a06d8ed2	Guard Break (hold for a charged attack)
+5d6ebc90	Guard
+6ce31157	* A successful guard uses stamina
+1efb70cd	Uses defending with the shield as the start of a counter
+cedb44ab	Deflect
+4f0f8f01	<1/> as the enemy attacks
+2be858ed	* A successful guard uses no stamina
+a49ad94e	A coordinated move that launches an ally upward with the shield
+b8c3c77d	Linking Throw
+8e5c0d3a	<1/> or <2/> + <3/>
+08345b31	F key
+12fec49b	Gouge
+d6a4dade	<1/> while clinging to an enemy
+d8a946f1	Tactics
+87bbb47e	The Fighter can play a versatile role in any battle, but excels above all at close-range physical attacks.<1/> The basics are to close in and strike precisely while parrying the enemy's attacks with the shield.
+57ece958	The shield can start a counterattack or launch allies onto high places.<1/> Its magick resistance is low, so it needs its allies' support against elemental attacks.
+d3e8d1a1	Know your strengths and weaknesses, and charge into the enemy ranks to deal damage.
+21198345	A sniper who strikes first from afar with precise shots.<1/> An Attacker, but special arrows also let it give many kinds of support.<2/> Above all, it is unrivalled at sniping strong enemies' weak points and dealing with flying enemies.
+6106088b	Steady Stance
+d8415c3c	Shoot
+b1706415	<1/> + <2/> or <3/>
+61473c43	<1/> while in stance
+4450873a	Reload Arrows
+2744c520	R key
+a30bf17c	Front Kick
+345e1f70	Switch Arrows (only with special arrows equipped)
+e530cd53	Q key
+f1b8f7b2	<1>About special arrows (vocation-specific equipment)</1>
+2bd485f1	Change stance (Loose / blast arrow stance)
+1013bad8	Shoot blast arrows
+481fb463	<1/> from the blast arrow stance
+657e6fed	Arrowhead Strike
+c93cc3ee	Combat Tip 1: Reloading Arrows
+ce941eba	The light blue and blue parts of the reload gauge show the "perfect timing" for reloading.<1/> Press [ <2/> | <3/> ] at that moment for an "Adept Reload", which shortens the opening and adds the effects below.
+41fb69a0	Blue (Great!!)
+788e3b7c	Shorter opening, and the first Loose fires 3 arrows
+2ddfdc1d	Light blue (Good!)
+1f54f6ae	Shorter opening
+f0266dda	Combat Tip 2: The Optimal Range
+081e93df	Optimal Range
+57e0dd4c	When your sights are on an enemy, an orange line appears; loose the arrow at the "optimal range", where that line meets the centre of the sights, to deal the most damage.
+b514e3bb	The Hunter's bow can aim precisely at a particular part of an enemy from afar.<1/> The bow's power also depends on the distance to the enemy, so avoid rushing in and keep an advantageous distance.
+7e8301e6	Learning skills lets you loose arrows with various effects.<1/> The special arrows, vocation-specific items, can inflict status ailments and more, giving you a wide range of tactics.
+55a82b10	Always survey the whole enemy group, and pick out the foes and parts to target first.
+d109650a	What Are Vocations?
+f566b556	An Arisen can take up many vocations. Make full use of each vocation's own actions and the skills and augments you learn as you adventure.<1/> In party play, keeping the vocation roles in mind and working together gives you the edge in battle.<2/> Visit the Vocation / Arts Support in the temple and try out various vocations.
+0a2ecc7d	Vocation Roles
+a0f9d8ca	In party play it is important to know what role your vocation plays in combat.<1/> There are three vocation roles: Attacker, Healer and Tank.
+eb76ba3b	* Some vocations, such as the Element Archer and the Spirit Lancer, can play both a healer's and an attacker's part.
+92a2d1a5	Attacker (Fighter, Hunter, Sorcerer, Seeker and others)
+3408df3f	Their main role is to deal damage to enemies.
+8438f29c	Healer (Priest and others)
+fb4dee09	Their main role is to heal allies and support them as the battle requires.
+3d45afde	Tank (Shield Sage and others)
+f334ecb2	Their main role is to use their high defense to draw the enemy's attention and attacks.
+8bf3e03e	<1>About the controls all vocations share (<2>wireless controller</2><3>wireless controller</3><4>gamepad</4>)</1>
+102e8a4c	<1>About the controls all vocations share (mouse and keyboard)</1>
+d5415708	Basics of Party Play
+eb7f5f4b	An enemy targeting a Tank-type player or pawn shows a "tank icon" on its health gauge.<1/> Attackers and Healers can check that icon and play safely by attacking the enemies targeting the Tank, or by healing and supporting.
+765e3cfb	In a party, keeping in mind the "Coordinated Actions", which two or more allies can perform together, will help you fight better.
+99d23926	<1>About Coordinated Actions</1>
+330f6dd0	What Draws the Enemy's Attention
+b3e8e364	The following raise an enemy's attention on you.
+c2272b76	Attacking or damaging the enemy
+8565f2c0	Using healing magick
+84f64416	Being close to the enemy
+72c3a02f	Clinging to the enemy (medium to large enemies)
+0e93c5e5	Using taunt skills (the Shield Sage's Attract and others)
+c03f2e5f	Keep these in mind when you want to avoid being targeted, or want to draw attention to yourself.
+777a64d6	Growing with the Job Masters
+e9326e36	Train under each vocation's "Job Master", found around the world, and take "Job Training" to grow your vocation into even higher-level skills and augments.
+b56c55b6	New vocations are unlocked through them too.
+08061053	<1>About Job Masters</1>
+a4edde62	A Healer who sustains allies with healing and support magick.<1/> Its arts not only grant allies many benefits but even reveal the "hidden weak points" of enraged enemies.<2/> Healing, raising abilities and detecting weak points, it is indispensable support.
+17fa6ac5	Heal Aura (a healing circle around yourself)
+4e75d9e9	* Press again to dispel
+bb1719f7	Blast Bit (magick orbs)
+19298903	* Hold the button for more shots and power
+ef9a7b1f	Holy Aura (an attacking holy circle around yourself)
+743c44cc	Sends the Heal Aura or Holy Aura around you to every ally
+fd131d8d	Field Shift (send a circle to allies)
+09b4a10d	Dispelling Circles
+292dacac	Dispel one circle
+fbd73310	The same command as the skill used
+3d88a5c2	Dispel every circle at once
+925d034f	<1/> + <2/> + <3/>
+d163c587	Ride Heal Aura
+5ece0304	Ride Holy Aura
+ceb3af13	<1/> + <2/> while clinging to an enemy
+d3523275	Combat Tip: Exposing the Secret Core
+dacc9a5e	Expose Secret Core
+615cf6c6	Hit an enraged large enemy with Heal Aura or Ride Heal Aura to expose its hidden weak point, the "Secret Core".<1/> Attacking the Secret Core drains the enraged enemy's stamina.<2/> The Secret Core's colour shows the attribute it is weak to; attacks of the same attribute as the core's colour are more effective.<3/> Remember that in battles with large enemies, the Priest's role includes revealing weak points.
+cf6200ef	For the Priest, getting close to enemies is of little use.<1/> Its battle style is to keep a safe position at medium to long range and heal, support and back up allies with magick.
+6d13a631	Healing is its greatest role, so the key to victory is how well it heals the damage of its allies as well as its own.
+b22f396a	Detecting large enemies' weak points with auras, "Expose Secret Core", is another important role of the Priest.<1/> Support everyone with the best help for the situation.
+61710a10	A sturdy Tank who draws all of the enemy's attention and strikes back.<1/> It turns the force of enemy attacks taken on its large shield into arts of attack and support, wields five attributes, and covers its allies on attributes too.
+52f7d344	Shield Lock (guard)
+1a54e47d	Shield Blow (consecutive shield strikes)
+08b35786	* Press repeatedly for up to 2 hits
+9c1005d2	Attract (draw the enemy's attention)
+2b8c8107	Hold <1/>
+581106fe	Special Shield Actions
+806d5f6e	Auto Guard
+d92d3fa0	No input (with the weapon drawn, except while using a skill or reacting to damage)<1/>
+92ae1fff	Force Gain
+7f7821e2	Elemental Attacks and Support with Force
+2206a57e	Element Change (switch attribute)
+1326dbfb	<1/> → choose with the <2>left stick</2>, then confirm with <3/>
+461dff1b	<1/> → choose with <2/>, then confirm with <3/>
+21a2c603	Force Burst (elemental attack)
+2d19bca7	* Uses one Force Gauge (fails if there is not enough)
+2662d7a6	Force Enchantment (grant an attribute)
+f6f3045d	Weak Light
+647c4aac	Combat Tip 1: Watch the Force Gauge
+11ed519f	Checking the Force Gauge
+bc40c0d5	Enemy attacks taken on the large shield are turned into "Force" and stored in the "Force Gauge" below the health gauge.<1/> The Force Gauge fills faster when you are hit during Shield Lock, or by attacks of the attribute you have chosen.
+b983d5f7	Force Burst and Force Enchantment each use one "Force Gauge".<1/> They cannot be used without a gauge, so keep an eye on what is left.
+ab5322ef	Combat Tip 2: Drawing the Enemy's Attention
+a39aa130	Attract enemies
+02681c5f	An enemy targeting a Tank shows a "tank icon" on the right of its health gauge.
+ae102106	When you use a taunt skill such as Attract, an emphasis icon appears on the left of the enemy's health gauge as its attention on you rises.<1/> Watch these icons when you want to draw an enemy's attention.
+8f1778be	For the Shield Sage, the large shield is not for protecting itself but a weapon for protecting allies and creating chances for them to attack.<1/> When there are many enemies, or an ally is targeted, step in first and steal the enemy's attention.
+8002cda7	Damage taken on the large shield can be converted into attack power and stored in the "Force Gauge".<1/> Turning the Force into a magick attribute lets you enchant allies or attack enemies' weak points with magick.
+947d5edc	For the Shield Sage, defense itself is offense.

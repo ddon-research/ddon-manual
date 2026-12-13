@@ -1,0 +1,174 @@
+# Combat > Equipment, Weapons, Armor, Combat, Attributes.
+f220e963	Attacks come in types called "attributes".<1/> Some enemies, by their nature or the armor they wear, resist certain attributes.
+b88d55ad	Fighting with your own attack attributes and your enemy's weak attributes in mind gives you the edge.
+491e86a5	Physical Attribute
+8508223a	Physical attacks have the three attributes below.<1/> The attribute depends on the type of weapon you have equipped and the skill.
+fb4a0180	<1/> Slash
+9763ddb3	Slash
+b14e0b64	Cutting attacks, such as with swords.
+26d92601	<1/> Strike
+ea48b559	Strike
+0d89bf32	Blunt attacks, such as with shields and greatshields.
+3274ee06	<1/> Pierce
+d0a9c52c	Pierce
+ad665e79	Shooting attacks, such as with bows.
+ba7d0367	Magick Attribute
+f17cc8b9	Magick attacks have the five attributes below.<1/> Magick attributes come from the Priest's attack magick, and can also be granted by the Shield Sage's Force Enchantment.
+adfaa50a	<1/> Fire
+373da3e2	Fire
+f25604cf	Attacks with fire. They may cause the status ailment "Burning".
+46050663	<1/> Ice
+2e7a9092	Ice
+ffb502ba	Attacks with ice. They may cause the status ailment "Frozen".
+87a612e2	<1/> Lightning
+ca946ea6	Lightning
+69260e48	Attacks with lightning. They may cause the status ailment "Shocked".
+1b449811	<1/> Holy
+745b15e8	Holy
+2c87505f	Holy attacks. They may cause the status ailment "Holy Drain".
+3b9f954c	<1/> Dark
+38b72877	Dark
+f8024c3e	Dark attacks. They may cause the status ailment "Blinded".
+92d6ea46	* Besides these there is also a magick attribute that fits none of them, "Neutral".
+0da0d385	What Is Equipment?
+84f8f7af	Change equipment and see its details from "Status / Equipment" under "Character" in the Game Menu.<1/> Equipment is worn on each part of the body, such as the head, arms and body, and greatly affects your strength and health.
+0039d539	What you can equip is limited by vocation, level and sex, so it is important to wear weapons and armor that suit your vocation and level.<1/> Check each item's parameters carefully and set out fully equipped.
+eb2a1534	Equipment Weight
+867dcef8	Weapons and armor have weight; when the total weight of what you wear passes a certain amount, you use stamina faster and it recovers more slowly.<1/> When it is light, you use less stamina and it recovers faster.
+be2d6b48	Less stamina use, faster recovery
+bd3455e2	Normal
+f02f0d71	More stamina use, slower recovery
+38836ad8	Weigh it against performance and choose equipment that suits your play style.
+80201e65	Armor raises [Physical Defense], [Magick Defense], [Endurance] and more.<1/> Depending on the part, other parameters rise too, and not only performance but also your look changes greatly, so find a combination all your own.
+c2f17c07	Armor worn on the head, such as helmets and hats.
+6ce5853a	Armor worn on the body, such as armor and coats.
+33d6bd06	* Also raises [Max Health].
+69114710	Armor worn on the arms, such as gauntlets and bracelets.
+6d689b78	Armor worn on the legs, such as armor and boots.
+c2f5a143	* Also raises [Max Stamina].
+dbe38594	Body Clothing
+88432190	Armor worn on the body under armor, coats and the like.
+7f7c8148	Legwear
+7040c2ab	Armor worn on the legs under armor, boots and the like.
+19e652f0	Overwear
+6832d6d3	Armor such as cloaks.
+4194ced1	* Enhancing it also raises [Max Health] / [Max Stamina].
+08221af8	Jewelry
+df01b712	Armor such as rings and earrings.
+c9be33f8	* Parameters, attribute and status-ailment resistances and so on differ by piece.
+dfacbf97	Lantern
+c2c4f45d	A light worn at the waist.<1/> Each kind differs not only in look but also in fuel use and more.<2/>
+02b12677	* It is lit with the usable item "Lantern Kindling". It goes out over time, under the status ailment "Drenched", or when you unequip it.
+fe3884ad	* Some equipment also has parameters and properties beyond those above.
+c82dc26f	Equipment restrictions
+0e352ee2	Like weapons, armor has set vocations and levels that can equip it.<1/> Some armor is also restricted by sex.
+b1ec6a5d	This information is shown in the "item details window", so check it when buying armor or changing equipment.
+82b23603	Each vocation can use only certain kinds of weapons.<1/> Each vocation's starting equipment is kept in storage, so try out various vocations at the Vocation / Arts Support in the lobby.
+be08d2af	One-handed Sword / Shield
+a0ec11cd	Bow
+91a40b59	Staff
+9f4008aa	Greatshield / Rod
+5f649992	You must always have a weapon equipped.<1/> When changing vocation, you cannot change if you do not have a weapon the new vocation can equip, so take care.
+49a9c4b9	* If you have parted with a vocation's starting weapon, you can get one free from Colette at the weapon shop in the White Dragon Temple.
+0f1c3d42	Weapons have a level from which they can be equipped; below it you cannot equip them.<1/> Check it in the item details window.
+f8b86202	Vocation-specific items fill a special equipment slot that depends on the vocation.<1/> Unlike weapons, you need not have them when changing vocation or otherwise.
+10d20545	Items such as the Hunter's "Poison Arrow" are used up in combat, and like other equipment have a required level.
+5510f4b6	The Hunter can equip two kinds of arrows with special effects, and use them in attacks with [ <1/> | <2/> ] "Switch Arrows".
+31aada42	The world of "Dragon's Dogma Online" is home to a great variety of monsters.<1/> There are many kinds, from small to large, some wielding magick or status-ailment attacks, some appearing only by day or night or in certain weather, and each is beaten in its own way.
+41e846cf	Keys to Victory
+001bb779	Level
+cf14f78b	Enemies have levels too, shown above their heads when you approach.<1/> The higher the enemy level, the stronger it is, and some very strong enemies even have their own names.<2/> Judge carefully whether to fight by weighing your strength against theirs.
+2fc1f2b8	Weak Points
+15366c89	Each monster has its own weak points.<1/> They come in many kinds, such as body parts and attributes it is weak to.<2/> Whether you can strike its weak points greatly changes how a fight goes, so if an enemy feels strong, rethink your vocation, attributes and party makeup and try again.
+9e873194	<1>About attributes</1>
+292ea62d	Blood Orb Enemies
+d6ea641e	Some monsters, called "Blood Orb Enemies", drop Blood Orbs when defeated.<1/> Blood Orb Enemies are shown with a purple health gauge.<2/> They are stronger than ordinary enemies, but the Blood Orbs they give bring many benefits, such as "Dragon Force Augmentation" and exchanges for rare items, so take them on boldly.
+2e8bca86	<1>About Dragon Force Augmentation</1>
+8fa17b25	On the "Epitaph Road" and at "Periodically Unlocked Spots", "High Orb Enemies" appear, which drop High Orbs holding even stronger dragon force than ordinary orbs.<1/> High Orb Enemies are shown with a pink health gauge.<2/> High Orbs are needed for "Special Skill Augmentation", so defeat High Orb Enemies whenever you see them.
+09b45db5	<1>About Special Skill Augmentation</1>
+4e7bc94c	Fighting Large Enemies
+03f71560	Battles with large enemies call for different moves than ordinary enemies.
+acf88f5f	The "Enraged State" of Large Enemies
+0518d5ed	Deal enough damage to an enemy and it becomes "enraged", its body glowing red.<1/> Enraged, it attacks more fiercely and takes less damage, but bringing the "enemy stamina gauge" that appears to zero tires it out.<2/> Work with your party to wear the gauge down.
+cfeafd3b	* Some enemies' "enemy stamina gauge" recovers over time.<1/> Watch the enemy's traits closely as you fight.
+cf49ee95	Dealing with the Enraged State
+97f9071b	While an enemy is enraged, ordinary attacks do little damage.<1/> Drain its "enemy stamina gauge" in the ways below to make an opening.
+0ee53b72	Cling on and "Shake" it to reduce the enemy stamina gauge
+cf867d23	* While the enemy stamina gauge is blue, shaking drains a great deal of stamina.
+58665594	Expose the Secret Core and attack it all together
+0f9616e4	* The Secret Core is exposed by hitting the enemy with the Priest's Heal Aura, catching it with the Element Archer's Magick Eye: True Aid, or attaching the Spirit Lancer's aid orb.
+7ca2ab30	The colour of the exposed Secret Core's light shows the attribute it is weak to.<1/> Attacking with that attribute wears the gauge down more efficiently.
+69a82c8c	Grant an attribute to allies' attacks with the Shield Sage's Force Enchantment
+3b8ef22e	Attack with elemental magick
+d7630bff	Break the enemy to reduce its enemy stamina gauge
+1d8f7a2e	* When the "break icon" that appears in the enraged state fills completely, the enemy loses its balance badly and is broken.
+221c5932	Tired
+b833513f	Bring the enemy stamina gauge to zero and the enemy becomes "tired".<1/> Keep attacking before it recovers, and knock it down.
+9799a80d	Down
+c5f89ec6	A downed enemy is your greatest chance, when every attack is very effective.<1/> Pile on your attacks and wear its health down.
+165ea630	Break
+9caec33d	Attack an "enraged" enemy until its break icon fills completely and it becomes "broken".<1/> A broken enemy's stamina gauge drops sharply and turns blue for a while.<2/> Shake it hard and drain its stamina.
+61539d80	* Enemies that show no break icon cannot be broken.
+94d1f76f	* The enemy stamina gauge of enemies immune to shaking never turns blue.
+ab3a206c	Special State
+e3c6f6b1	In a "special state", the enemy stamina gauge turns blue, and shaking drains far more of it.<1/> When the enemy stamina gauge turns blue, cling on and shake it.
+41080bf6	* What turns the enemy stamina gauge blue differs by enemy: when it loses its balance, when a winged enemy is in the air, and so on.
+5e76577e	How Stamina Drain Differs by Enemy
+4d1bf82e	How much stamina shaking, the Secret Core and breaking drain differs by kind of enemy.
+c05fa0a5	Shaking works very well on monsters such as the Ogre, but some enemies, such as golems and the orc chieftain Mogok, are immune to it.<1/> If shaking seems to have no effect during a fight, it is important to switch to other tactics.
+e9abe374	Fighting Large Corrupted Monsters
+8a096eeb	Corrupted monsters have thorn-like "corruption cores" growing from their bodies.<1/> While these cores remain, your attacks do little damage.
+cba79bdc	Destroying the corruption cores first is the efficient way to defeat them.<1/> Work with your party to destroy every core.
+354da833	Corruption Spores
+145cfdd3	The corruption cores on a corrupted monster's body release spores called "corruption spores".<1/> Staying in contact with them inflicts the status ailment "Corruption", so take care.
+b84dbf6f	Dealing with Corruption Spores
+c631f627	Attack the enemy and make it flinch to stop the spores for a while.
+497674a4	Vocations that can attack from long range, such as the Hunter and Sorcerer, can strike first from outside the spores' reach, which makes them the most effective.
+07b121fc	Spreading Corruption Cores
+6a7eb6b2	The corruption cores on a corrupted monster multiply over time.<1/> The more they multiply, the stronger it becomes, so take care.
+15f7638b	Dealing with Corruption Cores
+3c06dac7	Corruption cores are very vulnerable to physical attacks, so vocations that strike directly at close range, such as the Fighter and Warrior, are effective.
+a6d9d2c1	While the corrupted monster is flinching and its spores have stopped, the corruption cores also take damage more easily.
+cdbaa872	While the spores have stopped, attack the corruption cores hard and try to destroy them all.
+0d028408	Destroy every corruption core to knock the enemy down.<1/> While it is down is your greatest chance, when every attack is very effective.
+97706e15	Pile on your attacks and wear its health down.
+39e5f8cb	About Frenzied Corrupted Monsters
+b4207141	A further corrupted, higher form, the "frenzied corrupted monster", may appear.<1/> Its corruption cores are more violent and its spores even more threatening.<2/> After you destroy the cores and knock it down, writhing vine-like "tendrils" spill out and attack alongside it, which makes it very dangerous.
+6d06156b	Dealing with Tendrils
+0f577ab4	Tendrils stop moving for a while when touched by a healer's skill with a healing effect, or when the Element Archer uses "Magick Eye: True Aid".<1/> While the tendrils are still, the frenzied monster takes damage more easily, so attackers should not miss the chance.
+ee8e7c95	Fighting War-Ready Monsters
+948230c1	On the continent of Acre Selund, monsters appear clad in special self-repairing armor, "war armor".
+012f63a5	War armor is made by Dwarf Orcs from ore blessed by an evil dragon, and the more of it a monster wears, the stronger it fights.<1/> Against War-Ready monsters, the key is how efficiently you can destroy their war armor.
+13b8ccfa	Stages of War Armor Damage
+06812918	Attacking war armor on a monster's body puts red cracks in its surface.<1/> In this state knockdown power can damage the armor, but its high defense keeps you from wearing down the monster's health.
+b06d46bc	* Damage from knockdown power is shown in purple.
+f36e6763	War armor also repairs itself, so the "red cracks" mend over time.
+7e734b59	* Red cracks show that the armor still has its self-repair and high defense.
+e98844eb	Attack the armor hard before it repairs itself, and the cracks widen into "white cracks", which have lost the power to self-repair.<1/> Keep attacking armor with white cracks and it breaks completely.
+98675e06	Effective Tactics against War Armor
+21b3b904	There are three effective ways to attack war armor.
+96b32849	Attacks with high knockdown power
+c03c264d	Concentrated attacks together with allies
+c657a41a	Landing attacks as counters
+d59ff556	When you land a concentrated attack with your allies, the red cracks glow even redder for a while, and the armor breaks more easily.<1/> For a single player, counters are the most effective method, so aim for them.
+1587fa98	* Counters only work with physical attacks.<1/> Magick attacks never count as counters, so take care.
+97ee8375	The Healer's Role
+4853d2a9	When war armor glows even redder after a concentrated attack, touching it with a skill with a healing effect, as when exposing a Secret Core, or catching it with the Element Archer's Magick Eye: True Aid cancels its repair and makes it even easier to break with concentrated attacks.
+5c6e68ee	Healers also deal damage easily to war armor with white cracks.<1/> Knowing the healer's role and working together is an important part of fighting War-Ready monsters.
+a319df0c	Skills Specialised in Countering War Armor
+e124750c	Some custom skills turn war armor white-cracked in a single hit when they land as a counter on it.<1/> They are the custom skills specialised in raw power, such as the Hunter's "Demon Arrow" and the Warrior's "Annihilator's Wind Slash".
+cf21a72d	Only some custom skills can do it, but the reward on success is very large, so aim to use them.
+1e1d5463	* The skills concerned can be checked at the "Arts Support" in the temple and at each location.<1/> They are the skills whose description says "specialised in countering war armor".
+2b56e59e	Destroy every piece of war armor to knock the enemy down.<1/> While it is down is your greatest chance, when every attack is very effective.<2/> Pile on your attacks and wear its health down.
+9c940a1e	* Only large enemies are knocked down
+d6f50959	Coordinated Actions
+b8390ce3	Some actions, "Coordinated Actions", take effect when two or more people work together.<1/> Remember the two typical ones below.
+85520759	A close-range attacker becomes a springboard and launches an ally onto high places or over an enemy's head.
+2a149385	Linking Throw stance
+b5f5c14d	A player with the "Linking Throw" skill, such as a Fighter: <1/><2/>
+5c3e3ac6	High jump
+e6d39386	The player who wants to jump, at an ally in Linking Throw stance: <1/><2/>
+3d5c2416	Pin Down
+371e68f7	Used when a small enemy staggers or is knocked down, it holds the enemy for a long time.<1/> A held enemy takes much more damage.
+1b50e468	At a staggering or downed small enemy: <1/><2/><3/>; release with <4/><5/>
+1f152ffa	* Uses stamina while holding
