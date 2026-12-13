@@ -121,6 +121,25 @@ body { background: transparent; }
   box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
 }
 .theme-doc-sidebar-container [class^='sidebar_'] { padding-top: 0 !important; }
+/* The left menu scrolls on its own (the user, 2026-12-13: with every section open it ran past
+   the window): the viewport sticks at the window's top at most the window's height, the head
+   (plate and keyword search, whose results overflow to the right) stays, the menu scrolls. */
+.theme-doc-sidebar-container [class^='sidebarViewport_'] { height: 100vh; max-height: 100vh; }
+.pm-sidebar { display: flex; flex-direction: column; height: 100%; min-height: 0; }
+.pm-sidebar-head { flex: none; }
+.pm-sidebar > nav.menu {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #4a463c #1b1a1a;
+  scrollbar-gutter: auto;
+}
+.pm-sidebar > nav.menu::-webkit-scrollbar { width: 8px; }
+.pm-sidebar > nav.menu::-webkit-scrollbar-track { background: #1b1a1a; }
+.pm-sidebar > nav.menu::-webkit-scrollbar-thumb { background: #4a463c; border-radius: 4px; }
+.pm-sidebar > nav.menu::-webkit-scrollbar-thumb:hover { background: var(--pm-gold); }
 main[class*='docMainContainer'] > .container { padding: 0 !important; max-width: none !important; }
 main[class*='docMainContainer'] > .container > .row { margin: 0; }
 main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-width: 100% !important; }
