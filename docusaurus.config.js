@@ -64,7 +64,7 @@ const config = {
           { to: '/', label: english ? 'Play Manual' : 'プレイマニュアル', position: 'left', className: 'gnavi-tab gnavi-current', activeBaseRegex: '.*' },
           { type: 'html', position: 'left', value: tab('ショップ＆グッズ', 'Shop & Goods') },
           { type: 'localeDropdown', position: 'right', className: 'gnavi-tab gnavi-simple' },
-          { type: 'html', position: 'right', value: '<a class="gnavi-tab gnavi-simple" href="nojs/index.html" target="_self">' + (english ? 'Simple (Japanese)' : 'シンプル版') + '</a>' },
+          { type: 'html', position: 'right', value: '<a class="gnavi-tab gnavi-simple" href="' + (english ? 'nojs-en' : 'nojs') + '/index.html" target="_self">' + (english ? 'Simple' : 'シンプル版') + '</a>' },
         ],
       },
       footer: {

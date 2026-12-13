@@ -46,6 +46,7 @@ Everything outside `archive/` is the port, made from the archive by `tools/port.
   without JavaScript every block shows;
 - `static/nojs/`: a plain HTML copy of every page (relative links, one stylesheet, no script)
   for old embedded browsers such as the game's own; every page links it as "シンプル版";
+  `static/nojs-en/` is its English translation, which the English pages link as "Simple";
 - `MISSING.md`: what the archive never captured (images, pages) and the pages the menu lacks;
 - stub pages (`docs/<page>.mdx` for each missing page): the page's title from the menu, the
   submenu or the link that names it, its place in the sidebar, a notice, a marked place for a
@@ -67,8 +68,9 @@ its elements as numbered tags: `<1>ジャンプ</1>ボタンを押す`), keyed b
 
 A page whose every segment is translated gets its English page under
 `i18n/en/docusaurus-plugin-content-docs/current/`; the others show the Japanese page. Labels
-(the sidebar, breadcrumbs, submenus, stub titles) are segments of `_labels`. The plain HTML
-copy (`static/nojs/`) stays Japanese.
+(the sidebar, breadcrumbs, submenus, stub titles) are segments of `_labels`. Once every page
+is translated, the port also writes the plain HTML copy in English (`static/nojs-en/`, with the
+translation note on its top page); a page left untranslated keeps it unwritten.
 
 ```sh
 npm ci
@@ -92,7 +94,7 @@ branch `gh-pages`, folder `/ (root)`.
 ## The game server
 
 ddon-s2-server's `[web] manual` serves a local folder under `/web/manual/` (point it at this
-repository's `build-server/`, or at `build-server/nojs` for the no-JavaScript copy) or
+repository's `build-server/`, or at `build-server/nojs` for the no-JavaScript copy, `build-server/nojs-en` for its English) or
 redirects there to a URL such as the GitHub Pages site.
 
 ## Licence

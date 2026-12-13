@@ -12,6 +12,7 @@ const archive = path.join(root, 'archive', 'manual');
 const docsDir = path.join(root, 'docs');
 const staticImg = path.join(root, 'static', 'img');
 const nojsDir = path.join(root, 'static', 'nojs');
+const nojsEnDir = path.join(root, 'static', 'nojs-en');
 
 // Pages that are not manual pages: the left menu (the sidebar) and two captured 404 pages.
 const SKIP = new Set(['menu.html']);
@@ -269,7 +270,12 @@ function parseEn(en, els, key) {
   return root.kids;
 }
 
-function translateRun(run, page) {
+// A run's translation, drawn by a renderer: JSX for the Docusaurus pages, HTML for the
+// no-JavaScript copy (its node renderer and its text escape).
+const JSX = { node: (n, page, override) => jsx(n, page, override), text: (s) => text(s) };
+function translateRun(run, page, r = JSX) {
+  const jsx = r.node;
+  const text = r.text;
   const seg = segmentOf(run);
   if (!JA.test(seg.src)) return run.map((c) => jsx(c, page)).join('');
   const key = seenSegment(seg.src, CTX.page);
@@ -361,8 +367,10 @@ function readMenu() {
 fs.rmSync(docsDir, { recursive: true, force: true });
 fs.rmSync(staticImg, { recursive: true, force: true });
 fs.rmSync(nojsDir, { recursive: true, force: true });
+fs.rmSync(nojsEnDir, { recursive: true, force: true });
 fs.mkdirSync(docsDir, { recursive: true });
 fs.mkdirSync(nojsDir, { recursive: true });
+fs.mkdirSync(nojsEnDir, { recursive: true });
 
 // The pre-pass: every page the archive lacks that a page's content, its submenu or the menu
 // links becomes a stub, titled by the menu entry, the submenu entry or the link that names it
@@ -679,15 +687,25 @@ for (const f of FRAME_IMAGES) {
 }
 
 // ---- the no-JavaScript fallback: plain HTML, relative links, one stylesheet ----------------
-function html(n, page) {
-  if (n.nodeName === '#text') return n.value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+// With CTX set (the English copy, static/nojs-en) each run of inline nodes is translated as on the
+// English pages (translateRun with the HTML renderer), and so are the alt and title attributes.
+const escHtml = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const HTML = { node: (n, page, override) => html(n, page, override), text: escHtml };
+function htmlChildren(n, page) {
+  const kids = n.childNodes || [];
+  if (!CTX || CTX.raw || n.tagName === 'style' || n.tagName === 'svg') return kids.map((c) => html(c, page)).join('');
+  return runsOf(kids).map((run) => (isInline(run[0]) ? translateRun(run, page, HTML) : html(run[0], page))).join('');
+}
+function html(n, page, override) {
+  if (n.nodeName === '#text') return escHtml(n.value);
   if (n.nodeName === '#comment') return '';
   const tag = n.tagName;
-  if (!tag) return (n.childNodes || []).map((c) => html(c, page)).join('');
+  if (!tag) return htmlChildren(n, page);
   if (tag === 'script' || tag === 'noscript') return '';
-  const kids = () => (n.childNodes || []).map((c) => html(c, page)).join('');
+  const kids = override || (() => htmlChildren(n, page));
+  const value = (a) => (CTX && TRANSLATED_ATTRS.has(a.name) && JA.test(a.value) ? translateLabel(a.value) : a.value);
   const at = (skip = []) => (n.attrs || []).filter((a) => !skip.includes(a.name) && !a.name.startsWith('on'))
-    .map((a) => ` ${a.name}="${a.value.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}"`).join('');
+    .map((a) => ` ${a.name}="${value(a).replace(/&/g, '&amp;').replace(/"/g, '&quot;')}"`).join('');
   if (tag === 'a') {
     const r = resolveLink(attr(n, 'href'), page);
     if (r.kind === 'page' && !r.stub) {
@@ -700,39 +718,56 @@ function html(n, page) {
   }
   if (tag === 'img') {
     const r = resolveImage(attr(n, 'src') || attr(n, 'data-src'));
-    if (!r || r.missing) return `<span class="missing-img">[${(attr(n, 'alt') || '').replace(/</g, '&lt;')}]</span>`;
+    if (!r || r.missing) return `<span class="missing-img">[${value({ name: 'alt', value: attr(n, 'alt') || '' }).replace(/</g, '&lt;')}]</span>`;
     return `<img src="../img/${r.rel}"${at(['src', 'data-src', 'data-sp'])}>`;
   }
   if (VOID.has(tag)) return `<${tag}${at()}>`;
   return `<${tag}${at()}>${kids()}</${tag}>`;
 }
-const navList = ['<ul class="nav">', '<li><a href="index.html">トップ</a></li>'];
-for (const c of menu) {
-  navList.push(`<li>${c.label}<ul>`);
-  for (const it of c.items) if (!it.missing && archived(it.file)) navList.push(`<li><a href="${it.file}">${it.label}</a></li>`);
-  navList.push('</ul></li>');
-}
-navList.push('</ul>');
-for (const file of pages) {
-  const body = bodies[file].nodes.map((n) => html(n, file)).join('');
-  const page = `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
-<html lang="ja">
+// Two copies: static/nojs (the Japanese, as archived) and static/nojs-en (the English translation,
+// written only when every page is translated; the English site's "Simple" link opens it).
+const NOJS = {
+  ja: { dir: nojsDir, lang: 'ja', manual: 'ドラゴンズドグマ オンライン プレイマニュアル', top: 'トップ', label: (s) => s, title: (f) => titles[f], note: '' },
+  en: {
+    dir: nojsEnDir, lang: 'en', manual: "Dragon's Dogma Online Play Manual", top: 'Top', label: labelEn,
+    title: (f) => translateLabel(titles[f], f === 'index.html' ? 'index' : f.replace(/\.html$/, '')),
+    note: '<p class="note">An English translation of the original Japanese play manual, which Capcom published for Dragon\'s Dogma Online; the <a href="../nojs/index.html">Japanese manual</a> is the original, and where the two differ it is right. Images keep their Japanese text. Game terms follow the DDON-translation community project (github.com/Sapphiratelaemara/DDON-translation).</p>',
+  },
+};
+for (const locale of english.untranslated.length ? ['ja'] : ['ja', 'en']) {
+  const t = NOJS[locale];
+  const navList = ['<ul class="nav">', `<li><a href="index.html">${t.top}</a></li>`];
+  for (const c of menu) {
+    navList.push(`<li>${t.label(c.label)}<ul>`);
+    for (const it of c.items) if (!it.missing && archived(it.file)) navList.push(`<li><a href="${it.file}">${t.label(it.label)}</a></li>`);
+    navList.push('</ul></li>');
+  }
+  navList.push('</ul>');
+  for (const file of pages) {
+    CTX = locale === 'en' ? { page: file === 'index.html' ? 'index' : file.replace(/\.html$/, ''), missing: 0 } : null;
+    const body = bodies[file].nodes.map((n) => html(n, file)).join('');
+    const title = t.title(file);
+    if (CTX?.missing) throw new Error(`nojs-en: ${file} has ${CTX.missing} untranslated segments`);
+    CTX = null;
+    const page = `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="${t.lang}">
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-<title>${titles[file]}｜ドラゴンズドグマ オンライン プレイマニュアル</title>
+<title>${title}${t.lang === "ja" ? "｜" : " | "}${t.manual}</title>
 <link rel="stylesheet" href="manual.css">
 </head>
 <body bgcolor="#ffffff" text="#000000"><table width="740" border="0" cellpadding="0" cellspacing="0"><tr><td>
-<div class="top"><a href="index.html">ドラゴンズドグマ オンライン プレイマニュアル</a></div>
-<div class="contents">
+<div class="top"><a href="index.html">${t.manual}</a></div>
+${file === 'index.html' ? t.note : ''}<div class="contents">
 ${body}
 </div>
 ${file === 'index.html' ? navList.join('\n') : ''}
-<p class="foot"><a href="index.html">トップ</a></p>
+<p class="foot"><a href="index.html">${t.top}</a></p>
 </td></tr></table></body>
 </html>
 `;
-  fs.writeFileSync(path.join(nojsDir, file), page);
+    fs.writeFileSync(path.join(t.dir, file), page);
+  }
 }
 // ---- the original content stylesheet, its images local --------------------------------------
 // contents_pc.css styles `.contents …`: the pages keep that wrapper, so it applies unchanged but
@@ -750,8 +785,10 @@ const localCss = (prefix) => css.replace(/url\(\s*['"]?([^'")]+)['"]?\s*\)/g, (_
 });
 fs.writeFileSync(path.join(root, 'src', 'css', 'contents.generated.css'),
   '/* Generated by tools/port.mjs from archive/manual/css/contents_pc.css. */\n' + localCss('/img/'));
-fs.writeFileSync(path.join(nojsDir, 'manual.css'),
-  localCss('../img/') + '\n' + fs.readFileSync(path.join(root, 'tools', 'nojs.css'), 'utf8'));
+for (const dir of fs.existsSync(path.join(nojsEnDir, 'index.html')) ? [nojsDir, nojsEnDir] : [nojsDir]) {
+  fs.writeFileSync(path.join(dir, 'manual.css'),
+    localCss('../img/') + '\n' + fs.readFileSync(path.join(root, 'tools', 'nojs.css'), 'utf8'));
+}
 
 // ---- the report ---------------------------------------------------------------------------
 const lines = ['# What the port could not carry', '', 'Written by `npm run port` (tools/port.mjs); the archive never captured these. Every Wayback capture of each (members.dd-on.jp up to 2019-12-20, www.dd-on.jp and dd-on.jp up to 2020-11-30, all statuses) was checked on 2026-12-13: none holds the file, only redirects, errors or a later owner\'s pages.', ''];
