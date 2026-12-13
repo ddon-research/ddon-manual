@@ -1,0 +1,265 @@
+{
+  "Achievement": {
+    "captured": "2019-11-22"
+  },
+  "AreaMaster": {
+    "captured": "2017-10-30"
+  },
+  "Attribute": {
+    "captured": "2015-04-21"
+  },
+  "AutoRun": {
+    "captured": "2015-04-20"
+  },
+  "BasicAbility": {
+    "captured": "2015-04-20"
+  },
+  "Battle": {
+    "captured": "2017-10-23"
+  },
+  "Chamber": {
+    "captured": "2015-04-21"
+  },
+  "CharacterCreate": {
+    "captured": "2015-09-09"
+  },
+  "Chat": {
+    "captured": "2015-04-20"
+  },
+  "Clan": {
+    "captured": "2015-09-18"
+  },
+  "ClanHome": {
+    "captured": "2017-07-11"
+  },
+  "CommandPawn": {
+    "captured": "2015-04-21"
+  },
+  "Controller": {
+    "captured": "2015-04-19"
+  },
+  "Craft": {
+    "captured": "2017-10-30"
+  },
+  "DeviceSetting": {
+    "captured": "2015-04-21"
+  },
+  "Emote": {
+    "captured": "2015-04-21"
+  },
+  "Equip": {
+    "captured": "2015-04-20"
+  },
+  "Event": {
+    "captured": "2017-02-17",
+    "history": [
+      "2017-04-27",
+      "2017-02-02",
+      "2016-11-10",
+      "2016-08-18"
+    ]
+  },
+  "EventCode": {
+    "captured": "2017-09-02"
+  },
+  "ExitGame": {
+    "captured": "2015-04-21"
+  },
+  "ExtremeMission": {
+    "captured": "2018-02-03",
+    "history": [
+      "2018-07-26",
+      "2016-03-10"
+    ]
+  },
+  "Fighter": {
+    "captured": "2015-04-21"
+  },
+  "FriendSignUp": {
+    "captured": "2017-10-30"
+  },
+  "GameMenu": {
+    "captured": "2015-04-19"
+  },
+  "GameSetting": {
+    "captured": "2015-04-21"
+  },
+  "GroupChat": {
+    "captured": "2015-04-21"
+  },
+  "Hunter": {
+    "captured": "2015-04-21"
+  },
+  "Inn": {
+    "captured": "2015-04-21"
+  },
+  "Item": {
+    "captured": "2015-04-19"
+  },
+  "Job": {
+    "captured": "2018-03-23"
+  },
+  "Keyboard": {
+    "captured": "2015-04-21"
+  },
+  "Labyrinth": {
+    "captured": "2019-04-27"
+  },
+  "LevelUp": {
+    "captured": "2015-04-21",
+    "history": [
+      "2016-11-10"
+    ]
+  },
+  "MultiShortcut": {
+    "captured": "2015-04-19"
+  },
+  "NetworkStatus": {
+    "captured": "2015-04-21"
+  },
+  "OnlineShop": {
+    "captured": "2015-09-18"
+  },
+  "Party": {
+    "captured": "2015-04-20"
+  },
+  "Pawn": {
+    "captured": "2018-03-23"
+  },
+  "PhotoMode": {
+    "captured": "2019-11-12",
+    "history": [
+      "2015-09-17"
+    ]
+  },
+  "PlayerEdit": {
+    "captured": "2015-04-21"
+  },
+  "Priest": {
+    "captured": "2015-04-21"
+  },
+  "Profile": {
+    "captured": "2015-04-21"
+  },
+  "Protector": {
+    "captured": "2015-04-21"
+  },
+  "Quest": {
+    "captured": "2018-03-23",
+    "history": [
+      "2016-04-20"
+    ]
+  },
+  "QuestLog": {
+    "captured": "2015-04-21"
+  },
+  "QuestReward": {
+    "captured": "2015-04-21"
+  },
+  "ResetTime": {
+    "captured": "2018-01-21"
+  },
+  "Retry": {
+    "captured": "2015-04-19"
+  },
+  "Right": {
+    "captured": "2015-04-20"
+  },
+  "Search": {
+    "captured": "2015-04-19"
+  },
+  "ShieldSage": {
+    "captured": "2015-04-21"
+  },
+  "Shop": {
+    "captured": "2015-04-21"
+  },
+  "SimpleCommunication": {
+    "captured": "2015-04-21"
+  },
+  "SpecialItem": {
+    "captured": "2019-12-11",
+    "history": [
+      "2019-05-09",
+      "2019-04-04"
+    ]
+  },
+  "Square": {
+    "captured": "2017-04-03"
+  },
+  "State": {
+    "captured": "2015-04-21"
+  },
+  "StorageBox": {
+    "captured": "2015-04-21"
+  },
+  "Temple": {
+    "captured": "2015-04-19"
+  },
+  "TitleScreen": {
+    "captured": "2015-04-19"
+  },
+  "TutorialGuide": {
+    "captured": "2015-04-19"
+  },
+  "ViewMap": {
+    "captured": "2015-04-21"
+  },
+  "ViewScreen": {
+    "captured": "2015-04-19"
+  },
+  "Weapon": {
+    "captured": "2015-04-21"
+  },
+  "WithdrawalClan": {
+    "captured": "2016-11-24"
+  },
+  "WorldLobbySelect": {
+    "captured": "2015-04-21"
+  },
+  "index": {
+    "captured": "2019-10-23",
+    "asOf": {
+      "season": "3.4",
+      "date": "2018-12-06"
+    }
+  },
+  "WarMission": {
+    "history": [
+      "2019-02-21",
+      "2018-10-11",
+      "2018-06-14",
+      "2017-10-19"
+    ]
+  },
+  "Dungeon": {
+    "history": [
+      "2017-09-07"
+    ]
+  },
+  "Skill_Ability": {
+    "history": [
+      "2017-06-08"
+    ]
+  },
+  "BenefitsOfClan": {
+    "history": [
+      "2016-03-24"
+    ]
+  },
+  "Alchemist": {
+    "history": [
+      "2016-03-10"
+    ]
+  },
+  "Warrior": {
+    "history": [
+      "2015-12-15"
+    ]
+  },
+  "ElementArcher": {
+    "history": [
+      "2015-10-15"
+    ]
+  }
+}

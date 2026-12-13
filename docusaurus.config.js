@@ -5,10 +5,13 @@
 import { themes as prismThemes } from 'prism-react-renderer';
 
 const baseUrl = process.env.DDON_MANUAL_BASE_URL || '/ddon-manual/';
+// Docusaurus builds each locale in turn and names it here; the frame's words follow it.
+const english = process.env.DOCUSAURUS_CURRENT_LOCALE === 'en';
+const tab = (ja, en) => `<span class="gnavi-tab">${english ? en : ja}</span>`;
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'ドラゴンズドグマ オンライン プレイマニュアル',
+  title: english ? "Dragon's Dogma Online Play Manual" : 'ドラゴンズドグマ オンライン プレイマニュアル',
   tagline: "Dragon's Dogma Online play manual (preserved)",
   favicon: 'img/apple-touch-icon.png',
   url: 'https://ddon-research.github.io',
@@ -22,8 +25,13 @@ const config = {
   baseUrlIssueBanner: false,
   onBrokenAnchors: 'warn',
   markdown: { hooks: { onBrokenMarkdownLinks: 'throw' } },
-  // Japanese now; an English locale is room left for later (i18n/en).
-  i18n: { defaultLocale: 'ja', locales: ['ja'] },
+  // Japanese, the original, and an English translation (i18n/en, written by tools/port.mjs
+  // from i18n/en/text); the language switch is the navbar's locale dropdown.
+  i18n: {
+    defaultLocale: 'ja',
+    locales: ['ja', 'en'],
+    localeConfigs: { ja: { label: '日本語', htmlLang: 'ja' }, en: { label: 'English', htmlLang: 'en' } },
+  },
   presets: [
     [
       'classic',
@@ -51,11 +59,12 @@ const config = {
       // the manual's own the one link; src/theme/Navbar adds the breadcrumb row under it.
       navbar: {
         items: [
-          { type: 'html', position: 'left', value: '<span class="gnavi-tab">メンバーサイト</span>' },
-          { type: 'html', position: 'left', value: '<span class="gnavi-tab">レスタニアニュース</span>' },
-          { to: '/', label: 'プレイマニュアル', position: 'left', className: 'gnavi-tab gnavi-current', activeBaseRegex: '.*' },
-          { type: 'html', position: 'left', value: '<span class="gnavi-tab">ショップ＆グッズ</span>' },
-          { type: 'html', position: 'right', value: '<a class="gnavi-tab gnavi-simple" href="nojs/index.html" target="_self">シンプル版</a>' },
+          { type: 'html', position: 'left', value: tab('メンバーサイト', 'Members Site') },
+          { type: 'html', position: 'left', value: tab('レスタニアニュース', 'Lestania News') },
+          { to: '/', label: english ? 'Play Manual' : 'プレイマニュアル', position: 'left', className: 'gnavi-tab gnavi-current', activeBaseRegex: '.*' },
+          { type: 'html', position: 'left', value: tab('ショップ＆グッズ', 'Shop & Goods') },
+          { type: 'localeDropdown', position: 'right', className: 'gnavi-tab gnavi-simple' },
+          { type: 'html', position: 'right', value: '<a class="gnavi-tab gnavi-simple" href="nojs/index.html" target="_self">' + (english ? 'Simple (Japanese)' : 'シンプル版') + '</a>' },
         ],
       },
       footer: {

@@ -1,0 +1,1678 @@
+{
+  "TitleScreen": {
+    "crumbs": [
+      "基本的な遊び方",
+      "ゲームの始め方"
+    ],
+    "subnav": [
+      {
+        "id": "TitleScreen",
+        "label": "タイトル画面"
+      },
+      {
+        "id": "CharacterCreate",
+        "label": "キャラクターの新規作成/選択/削除"
+      },
+      {
+        "id": "PlayerEdit",
+        "label": "プレイヤーエディット"
+      },
+      {
+        "id": "WorldLobbySelect",
+        "label": "ワールド・ロビーを選択"
+      },
+      {
+        "id": "ExitGame",
+        "label": "ゲームを終了する"
+      }
+    ]
+  },
+  "CharacterCreate": {
+    "crumbs": [
+      "基本的な遊び方",
+      "ゲームの始め方"
+    ],
+    "subnav": [
+      {
+        "id": "TitleScreen",
+        "label": "タイトル画面"
+      },
+      {
+        "id": "CharacterCreate",
+        "label": "キャラクターの新規作成/選択/削除"
+      },
+      {
+        "id": "PlayerEdit",
+        "label": "プレイヤーエディット"
+      },
+      {
+        "id": "WorldLobbySelect",
+        "label": "ワールド・ロビーを選択"
+      },
+      {
+        "id": "ExitGame",
+        "label": "ゲームを終了する"
+      }
+    ]
+  },
+  "PlayerEdit": {
+    "crumbs": [
+      "基本的な遊び方",
+      "ゲームの始め方"
+    ],
+    "subnav": [
+      {
+        "id": "TitleScreen",
+        "label": "タイトル画面"
+      },
+      {
+        "id": "CharacterCreate",
+        "label": "キャラクターの新規作成/選択/削除"
+      },
+      {
+        "id": "PlayerEdit",
+        "label": "プレイヤーエディット"
+      },
+      {
+        "id": "WorldLobbySelect",
+        "label": "ワールド・ロビーを選択"
+      },
+      {
+        "id": "ExitGame",
+        "label": "ゲームを終了する"
+      }
+    ]
+  },
+  "WorldLobbySelect": {
+    "crumbs": [
+      "基本的な遊び方",
+      "ゲームの始め方"
+    ],
+    "subnav": [
+      {
+        "id": "TitleScreen",
+        "label": "タイトル画面"
+      },
+      {
+        "id": "CharacterCreate",
+        "label": "キャラクターの新規作成/選択/削除"
+      },
+      {
+        "id": "PlayerEdit",
+        "label": "プレイヤーエディット"
+      },
+      {
+        "id": "WorldLobbySelect",
+        "label": "ワールド・ロビーを選択"
+      },
+      {
+        "id": "ExitGame",
+        "label": "ゲームを終了する"
+      }
+    ]
+  },
+  "ExitGame": {
+    "crumbs": [
+      "基本的な遊び方",
+      "ゲームの始め方"
+    ],
+    "subnav": [
+      {
+        "id": "TitleScreen",
+        "label": "タイトル画面"
+      },
+      {
+        "id": "CharacterCreate",
+        "label": "キャラクターの新規作成/選択/削除"
+      },
+      {
+        "id": "PlayerEdit",
+        "label": "プレイヤーエディット"
+      },
+      {
+        "id": "WorldLobbySelect",
+        "label": "ワールド・ロビーを選択"
+      },
+      {
+        "id": "ExitGame",
+        "label": "ゲームを終了する"
+      }
+    ]
+  },
+  "Controller": {
+    "crumbs": [
+      "基本的な遊び方",
+      "操作方法"
+    ],
+    "subnav": [
+      {
+        "id": "Controller",
+        "label": "ワイヤレスコントローラ操作"
+      },
+      {
+        "id": "Keyboard",
+        "label": "マウス・キーボード操作"
+      }
+    ]
+  },
+  "Keyboard": {
+    "crumbs": [
+      "基本的な遊び方",
+      "操作方法"
+    ],
+    "subnav": [
+      {
+        "id": "Controller",
+        "label": "ワイヤレスコントローラ操作"
+      },
+      {
+        "id": "Keyboard",
+        "label": "マウス・キーボード操作"
+      }
+    ]
+  },
+  "ViewScreen": {
+    "crumbs": [
+      "基本的な遊び方",
+      "画面の見方"
+    ],
+    "subnav": [
+      {
+        "id": "ViewScreen",
+        "label": "戦闘・探索時の画面"
+      },
+      {
+        "id": "ViewMap",
+        "label": "マップの見方"
+      }
+    ]
+  },
+  "ViewMap": {
+    "crumbs": [
+      "基本的な遊び方",
+      "画面の見方"
+    ],
+    "subnav": [
+      {
+        "id": "ViewScreen",
+        "label": "戦闘・探索時の画面"
+      },
+      {
+        "id": "ViewMap",
+        "label": "マップの見方"
+      }
+    ]
+  },
+  "GameMenu": {
+    "crumbs": [
+      "基本的な遊び方",
+      "ゲームメニュー"
+    ],
+    "subnav": [
+      {
+        "id": "GameMenu",
+        "label": "ゲームメニュー"
+      },
+      {
+        "id": "DeviceSetting",
+        "label": "デバイス設定"
+      },
+      {
+        "id": "GameSetting",
+        "label": "ゲーム設定"
+      }
+    ]
+  },
+  "DeviceSetting": {
+    "crumbs": [
+      "基本的な遊び方",
+      "ゲームメニュー"
+    ],
+    "subnav": [
+      {
+        "id": "GameMenu",
+        "label": "ゲームメニュー"
+      },
+      {
+        "id": "DeviceSetting",
+        "label": "デバイス設定"
+      },
+      {
+        "id": "GameSetting",
+        "label": "ゲーム設定"
+      }
+    ]
+  },
+  "GameSetting": {
+    "crumbs": [
+      "基本的な遊び方",
+      "ゲームメニュー"
+    ],
+    "subnav": [
+      {
+        "id": "GameMenu",
+        "label": "ゲームメニュー"
+      },
+      {
+        "id": "DeviceSetting",
+        "label": "デバイス設定"
+      },
+      {
+        "id": "GameSetting",
+        "label": "ゲーム設定"
+      }
+    ]
+  },
+  "MultiShortcut": {
+    "crumbs": [
+      "基本的な遊び方",
+      "ショートカット"
+    ],
+    "subnav": [
+      {
+        "id": "MultiShortcut",
+        "label": "マルチショートカット"
+      },
+      {
+        "id": "SimpleCommunication",
+        "label": "簡易コミュニケーション"
+      }
+    ]
+  },
+  "SimpleCommunication": {
+    "crumbs": [
+      "基本的な遊び方",
+      "ショートカット"
+    ],
+    "subnav": [
+      {
+        "id": "MultiShortcut",
+        "label": "マルチショートカット"
+      },
+      {
+        "id": "SimpleCommunication",
+        "label": "簡易コミュニケーション"
+      }
+    ]
+  },
+  "Retry": {
+    "crumbs": [
+      "基本的な遊び方",
+      "冒険中のリトライ"
+    ],
+    "subnav": [
+      {
+        "id": "Retry",
+        "label": "リトライ方法とその種類"
+      }
+    ]
+  },
+  "TutorialGuide": {
+    "crumbs": [
+      "基本的な遊び方",
+      "チュートリアル"
+    ],
+    "subnav": [
+      {
+        "id": "TutorialGuide",
+        "label": "チュートリアルガイド"
+      }
+    ]
+  },
+  "BasicAbility": {
+    "crumbs": [
+      "基本的な遊び方",
+      "覚者の成長"
+    ],
+    "subnav": [
+      {
+        "id": "BasicAbility",
+        "label": "覚者の基本能力"
+      },
+      {
+        "id": "LevelUp",
+        "label": "レベルアップ"
+      }
+    ]
+  },
+  "LevelUp": {
+    "crumbs": [
+      "基本的な遊び方",
+      "覚者の成長"
+    ],
+    "subnav": [
+      {
+        "id": "BasicAbility",
+        "label": "覚者の基本能力"
+      },
+      {
+        "id": "LevelUp",
+        "label": "レベルアップ"
+      }
+    ]
+  },
+  "PlayWithOthers": {
+    "crumbs": [
+      "基本的な遊び方",
+      "他のプレイヤーと遊ぶ"
+    ],
+    "subnav": [
+      {
+        "id": "PlayWithOthers",
+        "label": "他のプレイヤーと遊ぶ"
+      }
+    ]
+  },
+  "AutoRun": {
+    "crumbs": [
+      "基本的な遊び方",
+      "オートラン"
+    ],
+    "subnav": [
+      {
+        "id": "AutoRun",
+        "label": "オートラン"
+      }
+    ]
+  },
+  "Temple": {
+    "crumbs": [
+      "冒険",
+      "ロビー紹介"
+    ],
+    "subnav": [
+      {
+        "id": "Temple",
+        "label": "白竜神殿レーゼ"
+      },
+      {
+        "id": "Chamber",
+        "label": "謁見の間"
+      },
+      {
+        "id": "Square",
+        "label": "中央広場"
+      },
+      {
+        "id": "Shop",
+        "label": "商店区"
+      },
+      {
+        "id": "Inn",
+        "label": "宿場区"
+      }
+    ]
+  },
+  "Chamber": {
+    "crumbs": [
+      "冒険",
+      "ロビー紹介"
+    ],
+    "subnav": [
+      {
+        "id": "Temple",
+        "label": "白竜神殿レーゼ"
+      },
+      {
+        "id": "Chamber",
+        "label": "謁見の間"
+      },
+      {
+        "id": "Square",
+        "label": "中央広場"
+      },
+      {
+        "id": "Shop",
+        "label": "商店区"
+      },
+      {
+        "id": "Inn",
+        "label": "宿場区"
+      }
+    ]
+  },
+  "Square": {
+    "crumbs": [
+      "冒険",
+      "ロビー紹介"
+    ],
+    "subnav": [
+      {
+        "id": "Temple",
+        "label": "白竜神殿レーゼ"
+      },
+      {
+        "id": "Chamber",
+        "label": "謁見の間"
+      },
+      {
+        "id": "Square",
+        "label": "中央広場"
+      },
+      {
+        "id": "Shop",
+        "label": "商店区"
+      },
+      {
+        "id": "Inn",
+        "label": "宿場区"
+      }
+    ]
+  },
+  "Shop": {
+    "crumbs": [
+      "冒険",
+      "ロビー紹介"
+    ],
+    "subnav": [
+      {
+        "id": "Temple",
+        "label": "白竜神殿レーゼ"
+      },
+      {
+        "id": "Chamber",
+        "label": "謁見の間"
+      },
+      {
+        "id": "Square",
+        "label": "中央広場"
+      },
+      {
+        "id": "Shop",
+        "label": "商店区"
+      },
+      {
+        "id": "Inn",
+        "label": "宿場区"
+      }
+    ]
+  },
+  "Inn": {
+    "crumbs": [
+      "冒険",
+      "ロビー紹介"
+    ],
+    "subnav": [
+      {
+        "id": "Temple",
+        "label": "白竜神殿レーゼ"
+      },
+      {
+        "id": "Chamber",
+        "label": "謁見の間"
+      },
+      {
+        "id": "Square",
+        "label": "中央広場"
+      },
+      {
+        "id": "Shop",
+        "label": "商店区"
+      },
+      {
+        "id": "Inn",
+        "label": "宿場区"
+      }
+    ]
+  },
+  "Quest": {
+    "crumbs": [
+      "冒険",
+      "クエスト"
+    ],
+    "subnav": [
+      {
+        "id": "Quest",
+        "label": "クエスト"
+      },
+      {
+        "id": "QuestLog",
+        "label": "クエストログ"
+      },
+      {
+        "id": "QuestReward",
+        "label": "クエスト報酬"
+      }
+    ]
+  },
+  "QuestLog": {
+    "crumbs": [
+      "冒険",
+      "クエスト"
+    ],
+    "subnav": [
+      {
+        "id": "Quest",
+        "label": "クエスト"
+      },
+      {
+        "id": "QuestLog",
+        "label": "クエストログ"
+      },
+      {
+        "id": "QuestReward",
+        "label": "クエスト報酬"
+      }
+    ]
+  },
+  "QuestReward": {
+    "crumbs": [
+      "冒険",
+      "クエスト"
+    ],
+    "subnav": [
+      {
+        "id": "Quest",
+        "label": "クエスト"
+      },
+      {
+        "id": "QuestLog",
+        "label": "クエストログ"
+      },
+      {
+        "id": "QuestReward",
+        "label": "クエスト報酬"
+      }
+    ]
+  },
+  "ExtremeMission": {
+    "crumbs": [
+      "冒険",
+      "イベント"
+    ],
+    "subnav": [
+      {
+        "id": "ExtremeMission",
+        "label": "エクストリームミッション"
+      },
+      {
+        "id": "WarMission",
+        "label": "ウォーミッション"
+      }
+    ]
+  },
+  "WarMission": {
+    "crumbs": [
+      "冒険",
+      "イベント"
+    ],
+    "subnav": [
+      {
+        "id": "ExtremeMission",
+        "label": "エクストリームミッション"
+      },
+      {
+        "id": "WarMission",
+        "label": "ウォーミッション"
+      }
+    ]
+  },
+  "Item": {
+    "crumbs": [
+      "冒険",
+      "アイテム"
+    ],
+    "subnav": [
+      {
+        "id": "Item",
+        "label": "アイテム"
+      },
+      {
+        "id": "StorageBox",
+        "label": "保管ボックス"
+      }
+    ]
+  },
+  "StorageBox": {
+    "crumbs": [
+      "冒険",
+      "アイテム"
+    ],
+    "subnav": [
+      {
+        "id": "Item",
+        "label": "アイテム"
+      },
+      {
+        "id": "StorageBox",
+        "label": "保管ボックス"
+      }
+    ]
+  },
+  "Craft": {
+    "crumbs": [
+      "冒険",
+      "クラフト"
+    ],
+    "subnav": [
+      {
+        "id": "Craft",
+        "label": "クラフト"
+      },
+      {
+        "id": "CustomMade",
+        "label": "カスタムメイド工房"
+      }
+    ]
+  },
+  "CustomMade": {
+    "crumbs": [
+      "冒険",
+      "クラフト"
+    ],
+    "subnav": [
+      {
+        "id": "Craft",
+        "label": "クラフト"
+      },
+      {
+        "id": "CustomMade",
+        "label": "カスタムメイド工房"
+      }
+    ]
+  },
+  "Bazaar": {
+    "crumbs": [
+      "冒険",
+      "バザー"
+    ],
+    "subnav": [
+      {
+        "id": "Bazaar",
+        "label": "バザー"
+      }
+    ]
+  },
+  "Search": {
+    "crumbs": [
+      "冒険",
+      "世界の探索"
+    ],
+    "subnav": [
+      {
+        "id": "Search",
+        "label": "世界の探索"
+      },
+      {
+        "id": "AreaMaster",
+        "label": "エリアマスター"
+      }
+    ]
+  },
+  "AreaMaster": {
+    "crumbs": [
+      "冒険",
+      "世界の探索"
+    ],
+    "subnav": [
+      {
+        "id": "Search",
+        "label": "世界の探索"
+      },
+      {
+        "id": "AreaMaster",
+        "label": "エリアマスター"
+      }
+    ]
+  },
+  "Achievement": {
+    "crumbs": [
+      "冒険",
+      "アチーブメント"
+    ],
+    "subnav": [
+      {
+        "id": "Achievement",
+        "label": "アチーブメント"
+      }
+    ]
+  },
+  "Dungeon": {
+    "crumbs": [
+      "冒険",
+      "コンテンツ紹介"
+    ],
+    "subnav": [
+      {
+        "id": "Dungeon",
+        "label": "ダンジョン"
+      },
+      {
+        "id": "Substory",
+        "label": "サブストーリー"
+      },
+      {
+        "id": "BlackCrystal",
+        "label": "暗黒の大竜晶破壊戦"
+      },
+      {
+        "id": "Labyrinth",
+        "label": "黒呪の迷宮"
+      },
+      {
+        "id": "SpecialItem",
+        "label": "黒呪装具"
+      },
+      {
+        "id": "RewardMission",
+        "label": "リワードミッション"
+      }
+    ]
+  },
+  "Substory": {
+    "crumbs": [
+      "冒険",
+      "コンテンツ紹介"
+    ],
+    "subnav": [
+      {
+        "id": "Dungeon",
+        "label": "ダンジョン"
+      },
+      {
+        "id": "Substory",
+        "label": "サブストーリー"
+      },
+      {
+        "id": "BlackCrystal",
+        "label": "暗黒の大竜晶破壊戦"
+      },
+      {
+        "id": "Labyrinth",
+        "label": "黒呪の迷宮"
+      },
+      {
+        "id": "SpecialItem",
+        "label": "黒呪装具"
+      },
+      {
+        "id": "RewardMission",
+        "label": "リワードミッション"
+      }
+    ]
+  },
+  "BlackCrystal": {
+    "crumbs": [
+      "冒険",
+      "コンテンツ紹介"
+    ],
+    "subnav": [
+      {
+        "id": "Dungeon",
+        "label": "ダンジョン"
+      },
+      {
+        "id": "Substory",
+        "label": "サブストーリー"
+      },
+      {
+        "id": "BlackCrystal",
+        "label": "暗黒の大竜晶破壊戦"
+      },
+      {
+        "id": "Labyrinth",
+        "label": "黒呪の迷宮"
+      },
+      {
+        "id": "SpecialItem",
+        "label": "黒呪装具"
+      },
+      {
+        "id": "RewardMission",
+        "label": "リワードミッション"
+      }
+    ]
+  },
+  "Labyrinth": {
+    "crumbs": [
+      "冒険",
+      "コンテンツ紹介"
+    ],
+    "subnav": [
+      {
+        "id": "Dungeon",
+        "label": "ダンジョン"
+      },
+      {
+        "id": "Substory",
+        "label": "サブストーリー"
+      },
+      {
+        "id": "BlackCrystal",
+        "label": "暗黒の大竜晶破壊戦"
+      },
+      {
+        "id": "Labyrinth",
+        "label": "黒呪の迷宮"
+      },
+      {
+        "id": "SpecialItem",
+        "label": "黒呪装具"
+      },
+      {
+        "id": "RewardMission",
+        "label": "リワードミッション"
+      }
+    ]
+  },
+  "SpecialItem": {
+    "crumbs": [
+      "冒険",
+      "コンテンツ紹介"
+    ],
+    "subnav": [
+      {
+        "id": "Dungeon",
+        "label": "ダンジョン"
+      },
+      {
+        "id": "Substory",
+        "label": "サブストーリー"
+      },
+      {
+        "id": "BlackCrystal",
+        "label": "暗黒の大竜晶破壊戦"
+      },
+      {
+        "id": "Labyrinth",
+        "label": "黒呪の迷宮"
+      },
+      {
+        "id": "SpecialItem",
+        "label": "黒呪装具"
+      },
+      {
+        "id": "RewardMission",
+        "label": "リワードミッション"
+      }
+    ]
+  },
+  "RewardMission": {
+    "crumbs": [
+      "冒険",
+      "コンテンツ紹介"
+    ],
+    "subnav": [
+      {
+        "id": "Dungeon",
+        "label": "ダンジョン"
+      },
+      {
+        "id": "Substory",
+        "label": "サブストーリー"
+      },
+      {
+        "id": "BlackCrystal",
+        "label": "暗黒の大竜晶破壊戦"
+      },
+      {
+        "id": "Labyrinth",
+        "label": "黒呪の迷宮"
+      },
+      {
+        "id": "SpecialItem",
+        "label": "黒呪装具"
+      },
+      {
+        "id": "RewardMission",
+        "label": "リワードミッション"
+      }
+    ]
+  },
+  "Job": {
+    "crumbs": [
+      "戦闘",
+      "ジョブ"
+    ],
+    "subnav": [
+      {
+        "id": "Job",
+        "label": "ジョブとは？"
+      }
+    ]
+  },
+  "Fighter": {
+    "crumbs": [
+      "戦闘",
+      "ジョブ：アタッカー"
+    ],
+    "subnav": [
+      {
+        "id": "Job",
+        "label": "ジョブとは？"
+      },
+      {
+        "id": "Fighter",
+        "label": "ファイター"
+      },
+      {
+        "id": "Hunter",
+        "label": "ハンター"
+      },
+      {
+        "id": "Priest",
+        "label": "プリースト"
+      },
+      {
+        "id": "ShieldSage",
+        "label": "シールドセージ"
+      }
+    ]
+  },
+  "Hunter": {
+    "crumbs": [
+      "戦闘",
+      "ジョブ：アタッカー"
+    ],
+    "subnav": [
+      {
+        "id": "Job",
+        "label": "ジョブとは？"
+      },
+      {
+        "id": "Fighter",
+        "label": "ファイター"
+      },
+      {
+        "id": "Hunter",
+        "label": "ハンター"
+      },
+      {
+        "id": "Priest",
+        "label": "プリースト"
+      },
+      {
+        "id": "ShieldSage",
+        "label": "シールドセージ"
+      }
+    ]
+  },
+  "Priest": {
+    "crumbs": [
+      "戦闘",
+      "ジョブ：アタッカー"
+    ],
+    "subnav": [
+      {
+        "id": "Job",
+        "label": "ジョブとは？"
+      },
+      {
+        "id": "Fighter",
+        "label": "ファイター"
+      },
+      {
+        "id": "Hunter",
+        "label": "ハンター"
+      },
+      {
+        "id": "Priest",
+        "label": "プリースト"
+      },
+      {
+        "id": "ShieldSage",
+        "label": "シールドセージ"
+      }
+    ]
+  },
+  "ShieldSage": {
+    "crumbs": [
+      "戦闘",
+      "ジョブ：アタッカー"
+    ],
+    "subnav": [
+      {
+        "id": "Job",
+        "label": "ジョブとは？"
+      },
+      {
+        "id": "Fighter",
+        "label": "ファイター"
+      },
+      {
+        "id": "Hunter",
+        "label": "ハンター"
+      },
+      {
+        "id": "Priest",
+        "label": "プリースト"
+      },
+      {
+        "id": "ShieldSage",
+        "label": "シールドセージ"
+      }
+    ]
+  },
+  "Equip": {
+    "crumbs": [
+      "戦闘",
+      "装備"
+    ],
+    "subnav": [
+      {
+        "id": "Equip",
+        "label": "装備とは？"
+      },
+      {
+        "id": "Weapon",
+        "label": "武器"
+      },
+      {
+        "id": "Protector",
+        "label": "防具"
+      }
+    ]
+  },
+  "Weapon": {
+    "crumbs": [
+      "戦闘",
+      "装備"
+    ],
+    "subnav": [
+      {
+        "id": "Equip",
+        "label": "装備とは？"
+      },
+      {
+        "id": "Weapon",
+        "label": "武器"
+      },
+      {
+        "id": "Protector",
+        "label": "防具"
+      }
+    ]
+  },
+  "Protector": {
+    "crumbs": [
+      "戦闘",
+      "装備"
+    ],
+    "subnav": [
+      {
+        "id": "Equip",
+        "label": "装備とは？"
+      },
+      {
+        "id": "Weapon",
+        "label": "武器"
+      },
+      {
+        "id": "Protector",
+        "label": "防具"
+      }
+    ]
+  },
+  "Battle": {
+    "crumbs": [
+      "戦闘",
+      "戦闘"
+    ],
+    "subnav": [
+      {
+        "id": "Battle",
+        "label": "戦闘"
+      },
+      {
+        "id": "Attribute",
+        "label": "属性/属性耐性"
+      },
+      {
+        "id": "State",
+        "label": "状態異常"
+      },
+      {
+        "id": "GoblinLine",
+        "label": "魔物の系統"
+      }
+    ]
+  },
+  "Attribute": {
+    "crumbs": [
+      "戦闘",
+      "戦闘"
+    ],
+    "subnav": [
+      {
+        "id": "Battle",
+        "label": "戦闘"
+      },
+      {
+        "id": "Attribute",
+        "label": "属性/属性耐性"
+      },
+      {
+        "id": "State",
+        "label": "状態異常"
+      },
+      {
+        "id": "GoblinLine",
+        "label": "魔物の系統"
+      }
+    ]
+  },
+  "State": {
+    "crumbs": [
+      "戦闘",
+      "戦闘"
+    ],
+    "subnav": [
+      {
+        "id": "Battle",
+        "label": "戦闘"
+      },
+      {
+        "id": "Attribute",
+        "label": "属性/属性耐性"
+      },
+      {
+        "id": "State",
+        "label": "状態異常"
+      },
+      {
+        "id": "GoblinLine",
+        "label": "魔物の系統"
+      }
+    ]
+  },
+  "GoblinLine": {
+    "crumbs": [
+      "戦闘",
+      "戦闘"
+    ],
+    "subnav": [
+      {
+        "id": "Battle",
+        "label": "戦闘"
+      },
+      {
+        "id": "Attribute",
+        "label": "属性/属性耐性"
+      },
+      {
+        "id": "State",
+        "label": "状態異常"
+      },
+      {
+        "id": "GoblinLine",
+        "label": "魔物の系統"
+      }
+    ]
+  },
+  "Skill_Ability": {
+    "crumbs": [
+      "戦闘",
+      "カスタムスキル/アビリティ"
+    ],
+    "subnav": [
+      {
+        "id": "Skill_Ability",
+        "label": "カスタムスキル/アビリティ"
+      }
+    ]
+  },
+  "Fighter_SA": {
+    "crumbs": [
+      "戦闘",
+      "カスタムスキル/アビリティ：アタッカー"
+    ],
+    "subnav": [
+      {
+        "id": "Fighter_SA",
+        "label": "カスタムスキル/アビリティ：アタッカー"
+      }
+    ]
+  },
+  "Priest_SA": {
+    "crumbs": [
+      "戦闘",
+      "カスタムスキル/アビリティ：ヒーラー"
+    ],
+    "subnav": [
+      {
+        "id": "Priest_SA",
+        "label": "カスタムスキル/アビリティ：ヒーラー"
+      }
+    ]
+  },
+  "ShieldSage_SA": {
+    "crumbs": [
+      "戦闘",
+      "カスタムスキル/アビリティ：タンク"
+    ],
+    "subnav": [
+      {
+        "id": "ShieldSage_SA",
+        "label": "カスタムスキル/アビリティ：タンク"
+      }
+    ]
+  },
+  "DragonAbility": {
+    "crumbs": [
+      "戦闘",
+      "ドラゴンアビリティ"
+    ],
+    "subnav": [
+      {
+        "id": "DragonAbility",
+        "label": "ドラゴンアビリティ"
+      }
+    ]
+  },
+  "Chat": {
+    "crumbs": [
+      "パーティープレイ",
+      "コミュニケーション"
+    ],
+    "subnav": [
+      {
+        "id": "Chat",
+        "label": "チャット"
+      },
+      {
+        "id": "Emote",
+        "label": "エモート"
+      },
+      {
+        "id": "NetworkStatus",
+        "label": "ネットワークステータス"
+      },
+      {
+        "id": "Profile",
+        "label": "覚者プロフィール"
+      },
+      {
+        "id": "GroupChat",
+        "label": "グループチャット"
+      }
+    ]
+  },
+  "Emote": {
+    "crumbs": [
+      "パーティープレイ",
+      "コミュニケーション"
+    ],
+    "subnav": [
+      {
+        "id": "Chat",
+        "label": "チャット"
+      },
+      {
+        "id": "Emote",
+        "label": "エモート"
+      },
+      {
+        "id": "NetworkStatus",
+        "label": "ネットワークステータス"
+      },
+      {
+        "id": "Profile",
+        "label": "覚者プロフィール"
+      },
+      {
+        "id": "GroupChat",
+        "label": "グループチャット"
+      }
+    ]
+  },
+  "NetworkStatus": {
+    "crumbs": [
+      "パーティープレイ",
+      "コミュニケーション"
+    ],
+    "subnav": [
+      {
+        "id": "Chat",
+        "label": "チャット"
+      },
+      {
+        "id": "Emote",
+        "label": "エモート"
+      },
+      {
+        "id": "NetworkStatus",
+        "label": "ネットワークステータス"
+      },
+      {
+        "id": "Profile",
+        "label": "覚者プロフィール"
+      },
+      {
+        "id": "GroupChat",
+        "label": "グループチャット"
+      }
+    ]
+  },
+  "Profile": {
+    "crumbs": [
+      "パーティープレイ",
+      "コミュニケーション"
+    ],
+    "subnav": [
+      {
+        "id": "Chat",
+        "label": "チャット"
+      },
+      {
+        "id": "Emote",
+        "label": "エモート"
+      },
+      {
+        "id": "NetworkStatus",
+        "label": "ネットワークステータス"
+      },
+      {
+        "id": "Profile",
+        "label": "覚者プロフィール"
+      },
+      {
+        "id": "GroupChat",
+        "label": "グループチャット"
+      }
+    ]
+  },
+  "GroupChat": {
+    "crumbs": [
+      "パーティープレイ",
+      "コミュニケーション"
+    ],
+    "subnav": [
+      {
+        "id": "Chat",
+        "label": "チャット"
+      },
+      {
+        "id": "Emote",
+        "label": "エモート"
+      },
+      {
+        "id": "NetworkStatus",
+        "label": "ネットワークステータス"
+      },
+      {
+        "id": "Profile",
+        "label": "覚者プロフィール"
+      },
+      {
+        "id": "GroupChat",
+        "label": "グループチャット"
+      }
+    ]
+  },
+  "Pawn": {
+    "crumbs": [
+      "パーティープレイ",
+      "ポーン"
+    ],
+    "subnav": [
+      {
+        "id": "Pawn",
+        "label": "ポーン"
+      },
+      {
+        "id": "Pledge",
+        "label": "戦徒の契り"
+      },
+      {
+        "id": "CommandPawn",
+        "label": "ポーン命令"
+      },
+      {
+        "id": "TrainingPawn",
+        "label": "ポーン戦術育成"
+      }
+    ]
+  },
+  "Pledge": {
+    "crumbs": [
+      "パーティープレイ",
+      "ポーン"
+    ],
+    "subnav": [
+      {
+        "id": "Pawn",
+        "label": "ポーン"
+      },
+      {
+        "id": "Pledge",
+        "label": "戦徒の契り"
+      },
+      {
+        "id": "CommandPawn",
+        "label": "ポーン命令"
+      },
+      {
+        "id": "TrainingPawn",
+        "label": "ポーン戦術育成"
+      }
+    ]
+  },
+  "CommandPawn": {
+    "crumbs": [
+      "パーティープレイ",
+      "ポーン"
+    ],
+    "subnav": [
+      {
+        "id": "Pawn",
+        "label": "ポーン"
+      },
+      {
+        "id": "Pledge",
+        "label": "戦徒の契り"
+      },
+      {
+        "id": "CommandPawn",
+        "label": "ポーン命令"
+      },
+      {
+        "id": "TrainingPawn",
+        "label": "ポーン戦術育成"
+      }
+    ]
+  },
+  "TrainingPawn": {
+    "crumbs": [
+      "パーティープレイ",
+      "ポーン"
+    ],
+    "subnav": [
+      {
+        "id": "Pawn",
+        "label": "ポーン"
+      },
+      {
+        "id": "Pledge",
+        "label": "戦徒の契り"
+      },
+      {
+        "id": "CommandPawn",
+        "label": "ポーン命令"
+      },
+      {
+        "id": "TrainingPawn",
+        "label": "ポーン戦術育成"
+      }
+    ]
+  },
+  "Party": {
+    "crumbs": [
+      "パーティープレイ",
+      "パーティー編成"
+    ],
+    "subnav": [
+      {
+        "id": "Party",
+        "label": "パーティーの作成・参加"
+      }
+    ]
+  },
+  "Clan": {
+    "crumbs": [
+      "パーティープレイ",
+      "クラン"
+    ],
+    "subnav": [
+      {
+        "id": "Clan",
+        "label": "クランとは"
+      },
+      {
+        "id": "EntryClan",
+        "label": "クランに参加する"
+      },
+      {
+        "id": "CreatClan",
+        "label": "クランを作成する"
+      },
+      {
+        "id": "WithdrawalClan",
+        "label": "クラン脱退"
+      }
+    ]
+  },
+  "EntryClan": {
+    "crumbs": [
+      "パーティープレイ",
+      "クラン"
+    ],
+    "subnav": [
+      {
+        "id": "Clan",
+        "label": "クランとは"
+      },
+      {
+        "id": "EntryClan",
+        "label": "クランに参加する"
+      },
+      {
+        "id": "CreatClan",
+        "label": "クランを作成する"
+      },
+      {
+        "id": "WithdrawalClan",
+        "label": "クラン脱退"
+      }
+    ]
+  },
+  "CreatClan": {
+    "crumbs": [
+      "パーティープレイ",
+      "クラン"
+    ],
+    "subnav": [
+      {
+        "id": "Clan",
+        "label": "クランとは"
+      },
+      {
+        "id": "EntryClan",
+        "label": "クランに参加する"
+      },
+      {
+        "id": "CreatClan",
+        "label": "クランを作成する"
+      },
+      {
+        "id": "WithdrawalClan",
+        "label": "クラン脱退"
+      }
+    ]
+  },
+  "WithdrawalClan": {
+    "crumbs": [
+      "パーティープレイ",
+      "クラン"
+    ],
+    "subnav": [
+      {
+        "id": "Clan",
+        "label": "クランとは"
+      },
+      {
+        "id": "EntryClan",
+        "label": "クランに参加する"
+      },
+      {
+        "id": "CreatClan",
+        "label": "クランを作成する"
+      },
+      {
+        "id": "WithdrawalClan",
+        "label": "クラン脱退"
+      }
+    ]
+  },
+  "OnlineShop": {
+    "crumbs": [
+      "各種冒険サポート",
+      "黄金石"
+    ],
+    "subnav": [
+      {
+        "id": "OnlineShop",
+        "label": "黄金石"
+      }
+    ]
+  },
+  "DLCStation": {
+    "crumbs": [
+      "各種冒険サポート",
+      "DLC Station"
+    ],
+    "subnav": [
+      {
+        "id": "DLCStation",
+        "label": "DLC Station"
+      }
+    ]
+  },
+  "TreasuresLot": {
+    "crumbs": [
+      "各種冒険サポート",
+      "トレジャーズロット"
+    ],
+    "subnav": [
+      {
+        "id": "TreasuresLot",
+        "label": "トレジャーズロット"
+      }
+    ]
+  },
+  "EventCode": {
+    "crumbs": [
+      "各種冒険サポート",
+      "イベントコードの入力"
+    ],
+    "subnav": [
+      {
+        "id": "EventCode",
+        "label": "イベントコードの入力"
+      }
+    ]
+  },
+  "ChangePlatform": {
+    "crumbs": [
+      "各種冒険サポート",
+      "プレイ環境の変更"
+    ],
+    "subnav": [
+      {
+        "id": "ChangePlatform",
+        "label": "プレイ環境の変更"
+      }
+    ]
+  },
+  "Right": {
+    "crumbs": [
+      "各種冒険サポート",
+      "その他"
+    ],
+    "subnav": [
+      {
+        "id": "Right",
+        "label": "権利表記について"
+      }
+    ]
+  }
+}

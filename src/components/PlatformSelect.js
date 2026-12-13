@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import { useLocale } from '@site/src/components/locale';
 
 // The original manual's platform and device switches (manual.js `platformFilter`, the
 // `controller_select` radio, manual.layout.css #manualController): the choice is kept in
@@ -29,13 +30,14 @@ function useStored(key, fallback) {
 }
 
 export default function PlatformSelect() {
+  const { words } = useLocale();
   const [platform, setPlatform] = useStored('ddon-manual-platform', 'Windows');
   const [device, setDevice] = useStored('ddon-manual-device', 'pad');
   const icons = { pad: useBaseUrl(DEVICES[0][2]), keyboard: useBaseUrl(DEVICES[1][2]) };
   return (
     <div className="platform-select">
       <label className="select-platform">
-        <span>プラットフォーム選択</span>
+        <span>{words.platform}</span>
         <select value={platform} onChange={(e) => setPlatform(e.target.value)}>
           {PLATFORMS.map(([v, l]) => (
             <option key={v} value={v}>
@@ -45,12 +47,12 @@ export default function PlatformSelect() {
         </select>
       </label>
       <div className="select-device">
-        <span>デバイス選択</span>
+        <span>{words.device}</span>
         <ul className={device === 'keyboard' ? 'device-toggle right' : 'device-toggle left'}>
           {DEVICES.map(([v, l]) => (
             <li key={v}>
-              <button type="button" aria-pressed={device === v} title={l} onClick={() => setDevice(v)}>
-                <img src={icons[v]} alt={l} />
+              <button type="button" aria-pressed={device === v} title={words[v] || l} onClick={() => setDevice(v)}>
+                <img src={icons[v]} alt={words[v] || l} />
               </button>
             </li>
           ))}

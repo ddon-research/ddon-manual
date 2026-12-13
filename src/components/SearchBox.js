@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import { useLocale } from '@site/src/components/locale';
 
 // The left menu's keyword search (archive/manual/menu.html form freeword1, 検索): it lists the
 // pages whose title or text holds the keyword. The index is the site's own
@@ -13,7 +14,8 @@ function snippet(text, at, length) {
 }
 
 export default function SearchBox() {
-  const indexUrl = useBaseUrl('/search-index.json');
+  const { locale, words } = useLocale();
+  const indexUrl = useBaseUrl(locale === 'en' ? '/search-index.en.json' : '/search-index.json');
   const [index, setIndex] = useState(null);
   const [input, setInput] = useState('');
   const [query, setQuery] = useState('');
@@ -44,11 +46,11 @@ export default function SearchBox() {
         setQuery(input.trim());
       }}>
       <div className="text-wrap">
-        <input type="search" placeholder="キーワードを入力" value={input} onChange={(e) => setInput(e.target.value)} />
+        <input type="search" placeholder={words.keyword} value={input} onChange={(e) => setInput(e.target.value)} />
       </div>
       <button type="submit" className="_parts_ui_btn pm-search-button">
         <span className="ui_btn_inr">
-          <span className="ui_btn_center">検 索</span>
+          <span className="ui_btn_center">{words.search}</span>
         </span>
         <span className="ui_btn_right" />
         <span className="ui_btn_left" />
@@ -56,8 +58,8 @@ export default function SearchBox() {
       {query && index && (
         <div className="pm-search-results">
           <p>
-            「{query}」 {hits.length} 件
-            <button type="button" onClick={() => setQuery('')} aria-label="閉じる">
+            {words.hits(query, hits.length)}
+            <button type="button" onClick={() => setQuery('')} aria-label={words.close}>
               ×
             </button>
           </p>

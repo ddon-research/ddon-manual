@@ -1,0 +1,296 @@
+{
+  "sidebar.manual.doc.トップ": {
+    "message": "トップ"
+  },
+  "sidebar.manual.category.section-基本的な遊び方": {
+    "message": "基本的な遊び方"
+  },
+  "sidebar.manual.category.ゲームの始め方": {
+    "message": "ゲームの始め方"
+  },
+  "sidebar.manual.doc.キャラクターの新規作成/選択/削除": {
+    "message": "キャラクターの新規作成/選択/削除"
+  },
+  "sidebar.manual.doc.プレイヤーエディット": {
+    "message": "プレイヤーエディット"
+  },
+  "sidebar.manual.doc.ワールド・ロビーを選択": {
+    "message": "ワールド・ロビーを選択"
+  },
+  "sidebar.manual.doc.ゲームを終了する": {
+    "message": "ゲームを終了する"
+  },
+  "sidebar.manual.category.操作方法": {
+    "message": "操作方法"
+  },
+  "sidebar.manual.doc.マウス・キーボード操作": {
+    "message": "マウス・キーボード操作"
+  },
+  "sidebar.manual.category.画面の見方": {
+    "message": "画面の見方"
+  },
+  "sidebar.manual.doc.マップの見方": {
+    "message": "マップの見方"
+  },
+  "sidebar.manual.category.ゲームメニュー": {
+    "message": "ゲームメニュー"
+  },
+  "sidebar.manual.doc.デバイス設定": {
+    "message": "デバイス設定"
+  },
+  "sidebar.manual.doc.ゲーム設定": {
+    "message": "ゲーム設定"
+  },
+  "sidebar.manual.category.ショートカット": {
+    "message": "ショートカット"
+  },
+  "sidebar.manual.doc.簡易コミュニケーション": {
+    "message": "簡易コミュニケーション"
+  },
+  "sidebar.manual.doc.冒険中のリトライ": {
+    "message": "冒険中のリトライ"
+  },
+  "sidebar.manual.doc.チュートリアル": {
+    "message": "チュートリアル"
+  },
+  "sidebar.manual.category.覚者の成長": {
+    "message": "覚者の成長"
+  },
+  "sidebar.manual.doc.レベルアップ": {
+    "message": "レベルアップ"
+  },
+  "sidebar.manual.doc.他のプレイヤーと遊ぶ": {
+    "message": "他のプレイヤーと遊ぶ"
+  },
+  "sidebar.manual.doc.オートラン": {
+    "message": "オートラン"
+  },
+  "sidebar.manual.category.section-冒険": {
+    "message": "冒険"
+  },
+  "sidebar.manual.category.ロビー紹介": {
+    "message": "ロビー紹介"
+  },
+  "sidebar.manual.doc.謁見の間": {
+    "message": "謁見の間"
+  },
+  "sidebar.manual.doc.中央広場": {
+    "message": "中央広場"
+  },
+  "sidebar.manual.doc.商店区": {
+    "message": "商店区"
+  },
+  "sidebar.manual.doc.宿場区": {
+    "message": "宿場区"
+  },
+  "sidebar.manual.category.クエスト": {
+    "message": "クエスト"
+  },
+  "sidebar.manual.doc.クエストログ": {
+    "message": "クエストログ"
+  },
+  "sidebar.manual.doc.クエスト報酬": {
+    "message": "クエスト報酬"
+  },
+  "sidebar.manual.category.イベント": {
+    "message": "イベント"
+  },
+  "sidebar.manual.doc.ウォーミッション": {
+    "message": "ウォーミッション"
+  },
+  "sidebar.manual.category.アイテム": {
+    "message": "アイテム"
+  },
+  "sidebar.manual.doc.保管ボックス": {
+    "message": "保管ボックス"
+  },
+  "sidebar.manual.category.クラフト": {
+    "message": "クラフト"
+  },
+  "sidebar.manual.doc.カスタムメイド工房": {
+    "message": "カスタムメイド工房"
+  },
+  "sidebar.manual.doc.バザー": {
+    "message": "バザー"
+  },
+  "sidebar.manual.category.世界の探索": {
+    "message": "世界の探索"
+  },
+  "sidebar.manual.doc.エリアマスター": {
+    "message": "エリアマスター"
+  },
+  "sidebar.manual.doc.アチーブメント": {
+    "message": "アチーブメント"
+  },
+  "sidebar.manual.category.コンテンツ紹介": {
+    "message": "コンテンツ紹介"
+  },
+  "sidebar.manual.doc.サブストーリー": {
+    "message": "サブストーリー"
+  },
+  "sidebar.manual.doc.暗黒の大竜晶破壊戦": {
+    "message": "暗黒の大竜晶破壊戦"
+  },
+  "sidebar.manual.doc.黒呪の迷宮": {
+    "message": "黒呪の迷宮"
+  },
+  "sidebar.manual.doc.黒呪装具": {
+    "message": "黒呪装具"
+  },
+  "sidebar.manual.doc.リワードミッション": {
+    "message": "リワードミッション"
+  },
+  "sidebar.manual.category.section-戦闘": {
+    "message": "戦闘"
+  },
+  "sidebar.manual.doc.ジョブ": {
+    "message": "ジョブ"
+  },
+  "sidebar.manual.doc.ジョブマスター": {
+    "message": "ジョブマスター"
+  },
+  "sidebar.manual.category.ジョブ：アタッカー": {
+    "message": "ジョブ：アタッカー"
+  },
+  "sidebar.manual.doc.ハンター": {
+    "message": "ハンター"
+  },
+  "sidebar.manual.doc.ジョブ：ヒーラー": {
+    "message": "ジョブ：ヒーラー"
+  },
+  "sidebar.manual.doc.ジョブ：タンク": {
+    "message": "ジョブ：タンク"
+  },
+  "sidebar.manual.category.装備": {
+    "message": "装備"
+  },
+  "sidebar.manual.doc.武器": {
+    "message": "武器"
+  },
+  "sidebar.manual.doc.防具": {
+    "message": "防具"
+  },
+  "sidebar.manual.category.戦闘": {
+    "message": "戦闘"
+  },
+  "sidebar.manual.doc.属性/属性耐性": {
+    "message": "属性/属性耐性"
+  },
+  "sidebar.manual.doc.状態異常": {
+    "message": "状態異常"
+  },
+  "sidebar.manual.doc.魔物の系統": {
+    "message": "魔物の系統"
+  },
+  "sidebar.manual.doc.絶技の継承について": {
+    "message": "絶技の継承について"
+  },
+  "sidebar.manual.doc.竜力の継承について": {
+    "message": "竜力の継承について"
+  },
+  "sidebar.manual.doc.カスタムスキル/アビリティ": {
+    "message": "カスタムスキル/アビリティ"
+  },
+  "sidebar.manual.doc.カスタムスキル/アビリティ：アタッカー": {
+    "message": "カスタムスキル/アビリティ：アタッカー"
+  },
+  "sidebar.manual.doc.カスタムスキル/アビリティ：ヒーラー": {
+    "message": "カスタムスキル/アビリティ：ヒーラー"
+  },
+  "sidebar.manual.doc.カスタムスキル/アビリティ：タンク": {
+    "message": "カスタムスキル/アビリティ：タンク"
+  },
+  "sidebar.manual.doc.ドラゴンアビリティ": {
+    "message": "ドラゴンアビリティ"
+  },
+  "sidebar.manual.category.section-パーティープレイ": {
+    "message": "パーティープレイ"
+  },
+  "sidebar.manual.category.コミュニケーション": {
+    "message": "コミュニケーション"
+  },
+  "sidebar.manual.doc.エモート": {
+    "message": "エモート"
+  },
+  "sidebar.manual.doc.ネットワークステータス": {
+    "message": "ネットワークステータス"
+  },
+  "sidebar.manual.doc.覚者プロフィール": {
+    "message": "覚者プロフィール"
+  },
+  "sidebar.manual.doc.グループチャット": {
+    "message": "グループチャット"
+  },
+  "sidebar.manual.category.ポーン": {
+    "message": "ポーン"
+  },
+  "sidebar.manual.doc.戦徒の契り": {
+    "message": "戦徒の契り"
+  },
+  "sidebar.manual.doc.ポーン命令": {
+    "message": "ポーン命令"
+  },
+  "sidebar.manual.doc.ポーン戦術育成": {
+    "message": "ポーン戦術育成"
+  },
+  "sidebar.manual.doc.パーティー編成": {
+    "message": "パーティー編成"
+  },
+  "sidebar.manual.category.クラン": {
+    "message": "クラン"
+  },
+  "sidebar.manual.doc.クランに参加する": {
+    "message": "クランに参加する"
+  },
+  "sidebar.manual.doc.クランを作成する": {
+    "message": "クランを作成する"
+  },
+  "sidebar.manual.doc.クラン脱退": {
+    "message": "クラン脱退"
+  },
+  "sidebar.manual.doc.クランのメリット": {
+    "message": "クランのメリット"
+  },
+  "sidebar.manual.category.section-各種冒険サポート": {
+    "message": "各種冒険サポート"
+  },
+  "sidebar.manual.doc.黄金石": {
+    "message": "黄金石"
+  },
+  "sidebar.manual.doc.DLC Station": {
+    "message": "DLC Station"
+  },
+  "sidebar.manual.doc.トレジャーズロット": {
+    "message": "トレジャーズロット"
+  },
+  "sidebar.manual.doc.イベントコードの入力": {
+    "message": "イベントコードの入力"
+  },
+  "sidebar.manual.doc.プレイ環境の変更": {
+    "message": "プレイ環境の変更"
+  },
+  "sidebar.manual.doc.その他": {
+    "message": "その他"
+  },
+  "sidebar.manual.category.その他": {
+    "message": "その他"
+  },
+  "sidebar.manual.doc.アルケミスト": {
+    "message": "アルケミスト"
+  },
+  "sidebar.manual.doc.COG IDとの連携のメリット": {
+    "message": "COG IDとの連携のメリット"
+  },
+  "sidebar.manual.doc.カプリンク": {
+    "message": "カプリンク"
+  },
+  "sidebar.manual.doc.エレメントアーチャー": {
+    "message": "エレメントアーチャー"
+  },
+  "sidebar.manual.doc.メール": {
+    "message": "メール"
+  },
+  "sidebar.manual.doc.ウォリアー": {
+    "message": "ウォリアー"
+  }
+}

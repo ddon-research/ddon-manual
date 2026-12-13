@@ -228,31 +228,39 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 | `/manual/img/statusicon/47.png` | State.html |
 | `/manual/img/statusicon/48.png` | State.html |
 
-## Missing pages (links kept as text) (25)
+Each missing page below has a stub page at its original slug (its title, a notice, a marked place for recovered content, and the pages that link it): every link to it is a real link.
+
+## Missing pages (stub pages) (31)
 
 | target | referenced by |
 | --- | --- |
 | `Alchemist.html` | index.html |
 | `Bazaar.html` | menu.html |
-| `BenefitsOfClan.html` | WithdrawalClan.html, index.html |
+| `BenefitsOfClan.html` | ClanHome.html (submenu), WithdrawalClan.html, index.html |
+| `BlackCrystal.html` | Labyrinth.html (submenu), SpecialItem.html |
+| `COGConnection.html` | ResetTime.html (submenu) |
+| `CapLink.html` | FriendSignUp.html (submenu) |
 | `ChangePlatform.html` | menu.html |
-| `CreatClan.html` | Clan.html (submenu) |
+| `CreatClan.html` | Clan.html (submenu), ClanHome.html, WithdrawalClan.html |
 | `CustomMade.html` | Craft.html (submenu) |
 | `DLCStation.html` | menu.html |
 | `DragonAbility.html` | menu.html |
 | `DragonForce.html` | Battle.html, Pawn.html |
-| `Dungeon.html` | index.html, menu.html |
+| `Dungeon.html` | Labyrinth.html (submenu), SpecialItem.html, index.html, menu.html |
 | `ElementArcher.html` | index.html |
-| `EntryClan.html` | Clan.html (submenu) |
+| `EntryClan.html` | Clan.html (submenu), ClanHome.html, WithdrawalClan.html |
 | `Fighter_SA.html` | menu.html |
 | `GoblinLine.html` | Battle.html (submenu) |
-| `JobMaster.html` | Job.html |
+| `JobMaster.html` | AreaMaster.html (submenu), Job.html |
+| `Mail.html` | FriendSignUp.html (submenu), PhotoMode.html |
 | `PlayWithOthers.html` | menu.html |
-| `Pledge.html` | Pawn.html, Pawn.html (submenu) |
+| `Pledge.html` | Pawn.html |
 | `Priest_SA.html` | menu.html |
+| `RewardMission.html` | Labyrinth.html (submenu), SpecialItem.html |
 | `ShieldSage_SA.html` | menu.html |
 | `SkillForce.html` | Battle.html |
 | `Skill_Ability.html` | index.html, menu.html |
+| `Substory.html` | Labyrinth.html (submenu), SpecialItem.html |
 | `TrainingPawn.html` | Pawn.html (submenu) |
 | `TreasuresLot.html` | OnlineShop.html, menu.html |
 | `WarMission.html` | ExtremeMission.html (submenu), index.html |

@@ -29,6 +29,9 @@ const NOT_REQUESTS = [
   // Code of Docusaurus's theme for features this site turns off (breadcrumbs' structured data,
   // the base-URL banner): bundled, never rendered; the HTML check shows no page carries them.
   /^https:\/\/schema\.org$/,
+  // The English top page credits the DDON-translation project, whose game terms it uses: a link
+  // the reader may follow, never fetched by the page (src/components/TranslationNote.js).
+  /^https:\/\/github\.com\/Sapphiratelaemara\/DDON-translation$/,
   /^https:\/\/docusaurus\.io\/docs\/docusaurus\.config\.js\/#baseUrl$/,
 ];
 

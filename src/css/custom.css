@@ -81,11 +81,14 @@ body { background: transparent; }
   width: 100%;
   max-width: 990px;
   margin: -14px auto 0;
-  padding: 4px 40px 7px;
+  /* The original's .pankuzu: a 20 px line of 12 px text under the tab bar, whose bottom edge
+     (the 14 px this row tucks under) would clip a row with less top padding. */
+  padding: 20px 40px 8px;
+  line-height: 20px;
   background: linear-gradient(#161514, #262421);
   border-radius: 0 0 4px 4px;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
-  font-size: 13px;
+  font-size: 12px;
   position: relative;
 }
 .pm-crumbs ol { display: flex; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; }
@@ -501,3 +504,11 @@ html[data-device='keyboard'] .FLT_PAD {
   .markdown .contents h2 { margin: 16px 28px; white-space: normal; line-height: 1.4; padding: 15px 0; }
   .contents { padding: 15px 16px; }
 }
+
+/* ---- the page dates, the stubs and the English note (WEB-MANUAL-I18N-1) ---------------- */
+.pm-footer .pm-dates { margin: 0 0 4px; font-size: 11px; color: #5a4a32; }
+.contents .stub-notice { margin: 12px 0; padding: 10px 14px; border: 1px solid #b49a6a; background: #f6efdc; }
+.contents .stub-recovered:empty { display: none; }
+.contents .community { margin: 16px 0; padding: 10px 14px; border-left: 4px solid #8a7a5a; background: #efe8d4; }
+.contents .community .community-source { font-size: 11px; color: #5a4a32; }
+.translation-note { margin: 0 0 16px; padding: 10px 14px; border: 1px solid #b49a6a; background: #f6efdc; font-size: 13px; }

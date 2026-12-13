@@ -5,11 +5,12 @@ import Navbar from '@theme-original/Navbar';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import { useLocation } from '@docusaurus/router';
-import frames from '@site/src/data/frame.generated.json';
+import { useLocale } from '@site/src/components/locale';
 
 function Crumbs() {
   const base = useBaseUrl('/');
   const { pathname } = useLocation();
+  const { frames, words } = useLocale();
   const id = pathname.startsWith(base) ? pathname.slice(base.length).replace(/\/$/, '') : '';
   const frame = frames[id];
   const page = frame?.subnav.find((e) => e.id === id);
@@ -17,7 +18,7 @@ function Crumbs() {
   return (
     <div className="pm-crumbs">
       <ol>
-        <li>{trail.length ? <Link to="/">プレイマニュアル</Link> : <span>プレイマニュアル</span>}</li>
+        <li>{trail.length ? <Link to="/">{words.manual}</Link> : <span>{words.manual}</span>}</li>
         {trail.map((t, i) => (
           <li key={i}>
             <span>{t}</span>

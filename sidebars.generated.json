@@ -8,6 +8,7 @@
     {
       "type": "category",
       "label": "基本的な遊び方",
+      "key": "section-基本的な遊び方",
       "collapsible": true,
       "collapsed": true,
       "className": "section title_howto",
@@ -140,6 +141,11 @@
         },
         {
           "type": "doc",
+          "id": "PlayWithOthers",
+          "label": "他のプレイヤーと遊ぶ"
+        },
+        {
+          "type": "doc",
           "id": "AutoRun",
           "label": "オートラン"
         }
@@ -148,6 +154,7 @@
     {
       "type": "category",
       "label": "冒険",
+      "key": "section-冒険",
       "collapsible": true,
       "collapsed": true,
       "className": "section title_adventure",
@@ -205,9 +212,20 @@
           ]
         },
         {
-          "type": "doc",
-          "id": "ExtremeMission",
-          "label": "イベント"
+          "type": "category",
+          "label": "イベント",
+          "link": {
+            "type": "doc",
+            "id": "ExtremeMission"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "WarMission",
+              "label": "ウォーミッション"
+            }
+          ]
         },
         {
           "type": "category",
@@ -226,9 +244,25 @@
           ]
         },
         {
+          "type": "category",
+          "label": "クラフト",
+          "link": {
+            "type": "doc",
+            "id": "Craft"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "CustomMade",
+              "label": "カスタムメイド工房"
+            }
+          ]
+        },
+        {
           "type": "doc",
-          "id": "Craft",
-          "label": "クラフト"
+          "id": "Bazaar",
+          "label": "バザー"
         },
         {
           "type": "category",
@@ -254,8 +288,22 @@
         {
           "type": "category",
           "label": "コンテンツ紹介",
+          "link": {
+            "type": "doc",
+            "id": "Dungeon"
+          },
           "collapsed": true,
           "items": [
+            {
+              "type": "doc",
+              "id": "Substory",
+              "label": "サブストーリー"
+            },
+            {
+              "type": "doc",
+              "id": "BlackCrystal",
+              "label": "暗黒の大竜晶破壊戦"
+            },
             {
               "type": "doc",
               "id": "Labyrinth",
@@ -265,6 +313,11 @@
               "type": "doc",
               "id": "SpecialItem",
               "label": "黒呪装具"
+            },
+            {
+              "type": "doc",
+              "id": "RewardMission",
+              "label": "リワードミッション"
             }
           ]
         }
@@ -273,6 +326,7 @@
     {
       "type": "category",
       "label": "戦闘",
+      "key": "section-戦闘",
       "collapsible": true,
       "collapsed": true,
       "className": "section title_combat",
@@ -281,6 +335,11 @@
           "type": "doc",
           "id": "Job",
           "label": "ジョブ"
+        },
+        {
+          "type": "doc",
+          "id": "JobMaster",
+          "label": "ジョブマスター"
         },
         {
           "type": "category",
@@ -347,14 +406,55 @@
               "type": "doc",
               "id": "State",
               "label": "状態異常"
+            },
+            {
+              "type": "doc",
+              "id": "GoblinLine",
+              "label": "魔物の系統"
             }
           ]
+        },
+        {
+          "type": "doc",
+          "id": "SkillForce",
+          "label": "絶技の継承について"
+        },
+        {
+          "type": "doc",
+          "id": "DragonForce",
+          "label": "竜力の継承について"
+        },
+        {
+          "type": "doc",
+          "id": "Skill_Ability",
+          "label": "カスタムスキル/アビリティ"
+        },
+        {
+          "type": "doc",
+          "id": "Fighter_SA",
+          "label": "カスタムスキル/アビリティ：アタッカー"
+        },
+        {
+          "type": "doc",
+          "id": "Priest_SA",
+          "label": "カスタムスキル/アビリティ：ヒーラー"
+        },
+        {
+          "type": "doc",
+          "id": "ShieldSage_SA",
+          "label": "カスタムスキル/アビリティ：タンク"
+        },
+        {
+          "type": "doc",
+          "id": "DragonAbility",
+          "label": "ドラゴンアビリティ"
         }
       ]
     },
     {
       "type": "category",
       "label": "パーティープレイ",
+      "key": "section-パーティープレイ",
       "collapsible": true,
       "collapsed": true,
       "className": "section title_party",
@@ -401,8 +501,18 @@
           "items": [
             {
               "type": "doc",
+              "id": "Pledge",
+              "label": "戦徒の契り"
+            },
+            {
+              "type": "doc",
               "id": "CommandPawn",
               "label": "ポーン命令"
+            },
+            {
+              "type": "doc",
+              "id": "TrainingPawn",
+              "label": "ポーン戦術育成"
             }
           ]
         },
@@ -422,8 +532,23 @@
           "items": [
             {
               "type": "doc",
+              "id": "EntryClan",
+              "label": "クランに参加する"
+            },
+            {
+              "type": "doc",
+              "id": "CreatClan",
+              "label": "クランを作成する"
+            },
+            {
+              "type": "doc",
               "id": "WithdrawalClan",
               "label": "クラン脱退"
+            },
+            {
+              "type": "doc",
+              "id": "BenefitsOfClan",
+              "label": "クランのメリット"
             }
           ]
         }
@@ -432,6 +557,7 @@
     {
       "type": "category",
       "label": "各種冒険サポート",
+      "key": "section-各種冒険サポート",
       "collapsible": true,
       "collapsed": true,
       "className": "section title_support",
@@ -443,8 +569,23 @@
         },
         {
           "type": "doc",
+          "id": "DLCStation",
+          "label": "DLC Station"
+        },
+        {
+          "type": "doc",
+          "id": "TreasuresLot",
+          "label": "トレジャーズロット"
+        },
+        {
+          "type": "doc",
           "id": "EventCode",
           "label": "イベントコードの入力"
+        },
+        {
+          "type": "doc",
+          "id": "ChangePlatform",
+          "label": "プレイ環境の変更"
         },
         {
           "type": "doc",
@@ -462,7 +603,37 @@
         "Event",
         "FriendSignUp",
         "PhotoMode",
-        "ResetTime"
+        "ResetTime",
+        {
+          "type": "doc",
+          "id": "Alchemist",
+          "label": "アルケミスト"
+        },
+        {
+          "type": "doc",
+          "id": "COGConnection",
+          "label": "COG IDとの連携のメリット"
+        },
+        {
+          "type": "doc",
+          "id": "CapLink",
+          "label": "カプリンク"
+        },
+        {
+          "type": "doc",
+          "id": "ElementArcher",
+          "label": "エレメントアーチャー"
+        },
+        {
+          "type": "doc",
+          "id": "Mail",
+          "label": "メール"
+        },
+        {
+          "type": "doc",
+          "id": "Warrior",
+          "label": "ウォリアー"
+        }
       ]
     }
   ]

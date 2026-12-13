@@ -20,7 +20,9 @@ preservation.
 - `archive/SOURCES.tsv`: each file's original URL and the newest Wayback capture the archive's
   index (`members-dd-on-files.json`) lists for it. The 29 files added on 2026-12-13 came from a
   check of every capture of each missing file (members.dd-on.jp up to 2019-12-20), each the
-  newest good capture's raw `id_` copy, its SHA-1 equal to the index's digest.
+  newest good capture's raw `id_` copy, its SHA-1 equal to the index's digest. `index.html` is
+  the capture of `manual/` (2019-10-23), which the downloader wrote over the 2015 capture of
+  `manual/index.html`: its update history runs to 2019-05-09.
 
 ## The port: a Docusaurus site
 
@@ -44,9 +46,29 @@ Everything outside `archive/` is the port, made from the archive by `tools/port.
   without JavaScript every block shows;
 - `static/nojs/`: a plain HTML copy of every page (relative links, one stylesheet, no script)
   for old embedded browsers such as the game's own; every page links it as "シンプル版";
-- `MISSING.md`: what the archive never captured (images, pages) and the pages the menu lacks.
+- `MISSING.md`: what the archive never captured (images, pages) and the pages the menu lacks;
+- stub pages (`docs/<page>.mdx` for each missing page): the page's title from the menu, the
+  submenu or the link that names it, its place in the sidebar, a notice, a marked place for a
+  recovered original (`recovered/<page>.mdx`, empty so far), what the community wikis kept
+  (`community/<locale>/<page>.mdx`, marked as theirs) and the pages that link it;
+- each page's dates in its footer: the Wayback capture it came from (`archive/SOURCES.tsv`) and
+  the dates the top page's update history names it on (`src/data/dates.generated.json`).
 
-The text is Japanese; an English locale (`i18n/en`) is room left for later.
+## The English translation: `i18n/en`
+
+Japanese is the default locale and the original; English is a translation, switched in the
+navigation bar. `tools/port.mjs` cuts each page into segments (a run of text and inline markup,
+its elements as numbered tags: `<1>ジャンプ</1>ボタンを押す`), keyed by the text's SHA-1:
+
+- `i18n/en/source/<page>.tsv`: each page's new segments (key, Japanese), written by the port;
+- `i18n/en/text/*.tsv`: the translations (key, English with the same tags), written by hand;
+- `i18n/en/glossary.tsv`: Japanese term, English term, source (the DDON-translation project's
+  glossary or game text first, then the client docs), used throughout.
+
+A page whose every segment is translated gets its English page under
+`i18n/en/docusaurus-plugin-content-docs/current/`; the others show the Japanese page. Labels
+(the sidebar, breadcrumbs, submenus, stub titles) are segments of `_labels`. The plain HTML
+copy (`static/nojs/`) stays Japanese.
 
 ```sh
 npm ci

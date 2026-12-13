@@ -4,6 +4,7 @@
 // archive has it; only markup is translated to JSX. Run: npm run port.
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { parse } from 'parse5';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..');
@@ -32,7 +33,11 @@ const find = (n, pred) => {
 const textOf = (n) => [...walk(n)].filter((x) => x.nodeName === '#text').map((x) => x.value).join('');
 
 // ---- references ---------------------------------------------------------------------------
-const pageExists = (name) => fs.existsSync(path.join(archive, name)) && !SKIP.has(name);
+const archived = (name) => fs.existsSync(path.join(archive, name)) && !SKIP.has(name);
+// The pages the archive lacks that a page or the menu links: each gets a stub page at its
+// original slug (stubPage below), so every link resolves. Filled by the pre-pass of the run.
+const STUBS = new Set();
+const pageExists = (name) => archived(name) || STUBS.has(name);
 const slugOf = (name) => (name === 'index.html' ? '/' : '/' + name.replace(/\.html$/, ''));
 
 // Resolves a page link of `from` to {kind: 'page'|'anchor'|'missing'|'external', ...}.
@@ -48,7 +53,8 @@ function resolveLink(href, from) {
   if (p.startsWith('/')) return { kind: 'missing', to: href };
   if (!p.endsWith('.html')) return { kind: 'missing', to: href };
   if (!pageExists(p)) return { kind: 'missing', to: p };
-  return { kind: 'page', to: slugOf(p) + (frag ? '#' + frag : ''), file: p };
+  if (STUBS.has(p)) note(report.missingPages, p, from);
+  return { kind: 'page', to: slugOf(p) + (frag ? '#' + frag : ''), file: p, stub: STUBS.has(p) };
 }
 
 // The archive file an image path of a page names, relative to static/img, or null if missing.
@@ -113,6 +119,10 @@ function attrs(n, skip = []) {
   for (const a of n.attrs || []) {
     if (skip.includes(a.name) || DROP(a.name)) continue;
     const name = RENAME[a.name] || a.name;
+    if (CTX && TRANSLATED_ATTRS.has(a.name) && JA.test(a.value)) {
+      out.push(`${name}=${JSON.stringify(translateLabel(a.value))}`);
+      continue;
+    }
     if (a.name === 'style') out.push(`style=${styleObject(a.value)}`);
     // JSX reads no escapes in a quoted attribute: a value with a newline (the platform logos'
     // SVG paths), a quote or a backslash goes in as a JS string, or its path breaks there.
@@ -122,13 +132,22 @@ function attrs(n, skip = []) {
   return out.length ? ' ' + out.join(' ') : '';
 }
 
-function jsx(n, page) {
+// The English rendering (CTX set): each run of inline nodes holding Japanese is one segment,
+// translated whole from i18n/en/text (translateRun); the markup is the original's.
+function children(n, page) {
+  const kids = n.childNodes || [];
+  if (!CTX) return kids.map((c) => jsx(c, page)).join('');
+  if (n.tagName === 'style' || n.tagName === 'svg') return kids.map((c) => jsx(c, page)).join('');
+  return runsOf(kids).map((run) => translateRun(run, page)).join('');
+}
+
+function jsx(n, page, override) {
   if (n.nodeName === '#text') return NO_TEXT.has(n.parentNode?.tagName) && !n.value.trim() ? '' : text(n.value);
   if (n.nodeName === '#comment') return '';
   const tag = n.tagName;
-  if (!tag) return (n.childNodes || []).map((c) => jsx(c, page)).join('');
+  if (!tag) return children(n, page);
   if (tag === 'script' || tag === 'noscript' || tag === 'form' && hasClass(n, 'search')) return '';
-  const kids = () => (n.childNodes || []).map((c) => jsx(c, page)).join('');
+  const kids = override || (() => children(n, page));
   if (tag === 'a') {
     const r = resolveLink(attr(n, 'href'), page);
     const rest = attrs(n, ['href', 'target']);
@@ -161,6 +180,102 @@ function jsx(n, page) {
     return `<table${attrs(n)}><tbody>${kids()}</tbody></table>`;
   }
   return `<${tag}${attrs(n)}>${kids()}</${tag}>`;
+}
+
+// ---- the English locale: segments and their translations -----------------------------------
+// A segment is a run of inline nodes (text and inline elements) that holds Japanese, written as
+// its text with each element a numbered tag: `<1>ジャンプ</1>ボタンを押す`; an element without
+// Japanese is a closed tag `<2/>` drawn whole. Its key is the SHA-1 of that text (8 hex digits).
+// i18n/en/source/<page>.tsv lists each page's new segments (key, Japanese; written here);
+// i18n/en/text/*.tsv hold the translations (key, English with the same tags; hand-written).
+// A page whose every segment has a translation gets its English page; the others fall back to
+// the Japanese page (Docusaurus serves the default locale's doc).
+const JA = /[　-ヿ㐀-鿿＀-￯]/;
+const INLINE = new Set(['a', 'span', 'strong', 'b', 'em', 'i', 'u', 'br', 'img', 'font', 'small', 'big', 'sup', 'sub', 's', 'svg', 'label', 'input']);
+const TRANSLATED_ATTRS = new Set(['alt', 'title', 'placeholder']);
+const isInline = (n) => n.nodeName === '#text' || n.nodeName === '#comment'
+  || INLINE.has(n.tagName) && (n.tagName === 'svg' || (n.childNodes || []).every(isInline));
+const keyOf = (s) => crypto.createHash('sha1').update(s).digest('hex').slice(0, 8);
+const i18nDir = path.join(root, 'i18n', 'en');
+const EN = new Map();
+for (const f of fs.existsSync(path.join(i18nDir, 'text')) ? fs.readdirSync(path.join(i18nDir, 'text')).sort() : []) {
+  for (const line of fs.readFileSync(path.join(i18nDir, 'text', f), 'utf8').split(/\r?\n/)) {
+    if (!line || line.startsWith('#')) continue;
+    const tab = line.indexOf('\t');
+    if (tab < 0) throw new Error(`i18n/en/text/${f}: no tab in: ${line}`);
+    EN.set(line.slice(0, tab), line.slice(tab + 1));
+  }
+}
+// The segments seen so far (key -> {src, page}) and the rendering's state: null for Japanese.
+const SEEN = new Map();
+let CTX = null;
+const seenSegment = (src, page) => {
+  const key = keyOf(src);
+  if (!SEEN.has(key)) SEEN.set(key, { src, page });
+  return key;
+};
+
+// A label or attribute value: its translation, or the Japanese with the page marked incomplete.
+function translateLabel(ja, page = CTX?.page || '_labels') {
+  const src = ja.replace(/\s+/g, ' ').trim();
+  const en = EN.get(seenSegment(src, page));
+  if (en == null) { if (CTX) CTX.missing++; return ja; }
+  return en;
+}
+
+function runsOf(kids) {
+  const runs = [];
+  let run = null;
+  for (const c of kids) {
+    if (isInline(c)) { if (!run) runs.push(run = []); run.push(c); } else { run = null; runs.push([c]); }
+  }
+  return runs;
+}
+
+function segmentOf(run) {
+  const els = [];
+  const enc = (n) => {
+    if (n.nodeName === '#text') return n.value.replace(/\s+/g, ' ');
+    if (n.nodeName === '#comment') return '';
+    els.push(n);
+    const k = els.length;
+    if (!JA.test(textOf(n)) || n.tagName === 'svg') return `<${k}/>`;
+    return `<${k}>${(n.childNodes || []).map(enc).join('')}</${k}>`;
+  };
+  const full = run.map(enc).join('');
+  return { src: full.trim(), lead: /^\s/.test(full), trail: /\s$/.test(full), els };
+}
+
+// Parses a translation into text and tag nodes; a tag must be one of the segment's.
+function parseEn(en, els, key) {
+  const root = { kids: [] };
+  const stack = [root];
+  for (const tok of en.split(/(<\/?\d+\/?>)/)) {
+    if (!tok) continue;
+    const m = /^<(\/?)(\d+)(\/?)>$/.exec(tok);
+    if (!m) { stack.at(-1).kids.push(tok); continue; }
+    const k = Number(m[2]);
+    if (!els[k - 1]) throw new Error(`i18n/en/text: ${key}: tag ${k} is not in the segment`);
+    if (m[3]) stack.at(-1).kids.push({ k, closed: true });
+    else if (!m[1]) { const node = { k, kids: [] }; stack.at(-1).kids.push(node); stack.push(node); }
+    else if (stack.pop().k !== k) throw new Error(`i18n/en/text: ${key}: tag ${k} closes out of order`);
+  }
+  if (stack.length !== 1) throw new Error(`i18n/en/text: ${key}: a tag is not closed`);
+  return root.kids;
+}
+
+function translateRun(run, page) {
+  const seg = segmentOf(run);
+  if (!JA.test(seg.src)) return run.map((c) => jsx(c, page)).join('');
+  const key = seenSegment(seg.src, page);
+  const en = EN.get(key);
+  if (en == null) { CTX.missing++; return run.map((c) => jsx(c, page)).join(''); }
+  const draw = (nodes) => nodes.map((x) => {
+    if (typeof x === 'string') return text(x);
+    const el = seg.els[x.k - 1];
+    return x.closed ? jsx(el, page) : jsx(el, page, () => draw(x.kids));
+  }).join('');
+  return (seg.lead ? ' ' : '') + draw(parseEn(en, seg.els, key)) + (seg.trail ? ' ' : '');
 }
 
 const copied = new Set();
@@ -216,7 +331,7 @@ function readMenu() {
         const r = resolveLink(attr(a, 'href'), 'menu.html');
         const label = textOf(a).replace(/\s+/g, ' ').trim();
         const platforms = (attr(dd, 'class') || '').split(/\s+/).filter((c) => c.startsWith('FLT_'));
-        if (r.kind === 'page') items.push({ file: r.file, to: r.to, label, platforms });
+        if (r.kind === 'page') items.push({ file: r.file, to: r.to, label, platforms, missing: r.stub });
         else if (r.kind === 'missing') {
           note(report.missingPages, r.to, 'menu.html');
           // A menu entry whose page the archive lacks still heads the pages of its submenu.
@@ -236,10 +351,57 @@ fs.rmSync(nojsDir, { recursive: true, force: true });
 fs.mkdirSync(docsDir, { recursive: true });
 fs.mkdirSync(nojsDir, { recursive: true });
 
+// The pre-pass: every page the archive lacks that a page's content, its submenu or the menu
+// links becomes a stub, titled by the menu entry, the submenu entry or the link that names it
+// (that order).
+const stubLabels = new Map();
+const labelStub = (href, from, label, rank) => {
+  const r = resolveLink(href, from);
+  if (r.kind !== 'missing' || !/^[\w-]+\.html$/.test(r.to) || !label) return;
+  STUBS.add(r.to);
+  note(report.missingPages, r.to, rank === 1 ? from + ' (submenu)' : from);
+  const l = stubLabels.get(r.to);
+  if (!l || l.rank > rank) stubLabels.set(r.to, { label, rank });
+};
+for (const f of fs.readdirSync(archive).filter((f) => f.endsWith('.html')).sort()) {
+  const raw = fs.readFileSync(path.join(archive, f), 'utf8');
+  const doc = parse(raw);
+  const inside = f === 'menu.html' ? [doc] : contentNodes(doc);
+  for (const n of inside) for (const a of walk(n)) {
+    if (a.tagName === 'a') labelStub(attr(a, 'href'), f, textOf(a).replace(/\s+/g, ' ').trim(), f === 'menu.html' ? 0 : 2);
+  }
+  if (f !== 'menu.html') for (const [h, label] of groupOf(doc, raw)) labelStub(h, f, label, 1);
+}
+
 const menu = readMenu();
 const order = [];
 const seen = new Set();
 for (const c of menu) for (const it of c.items) if (!seen.has(it.file)) { seen.add(it.file); order.push(it); }
+
+const enDocsDir = path.join(i18nDir, 'docusaurus-plugin-content-docs', 'current');
+fs.rmSync(enDocsDir, { recursive: true, force: true });
+fs.mkdirSync(enDocsDir, { recursive: true });
+const english = { pages: [], untranslated: [] };
+const englishSearch = [];
+const textOfJsx = (s) => s.replace(/<[^>]*>/g, ' ').replace(/\{"((?:[^"\\]|\\.)*)"\}/g, (_, t) => JSON.parse(`"${t}"`))
+  .replace(/\s+/g, ' ').trim();
+function writePage(dir, id, file, title, body, origin) {
+  const front = [
+    '---',
+    `id: ${id}`,
+    `title: ${JSON.stringify(title)}`,
+    `slug: ${JSON.stringify(slugOf(file))}`,
+    file === 'index.html' ? `sidebar_label: ${JSON.stringify(dir === docsDir ? 'トップ' : 'Top')}` : null,
+    // The page's own h2 banner is its title, as in the original: no h1 above it.
+    'hide_title: true',
+    `custom_edit_url: null`,
+    '---',
+  ].filter(Boolean).join('\n');
+  // The body goes on lines of its own: one JSX tree, so MDX reads no Markdown inside it. The
+  // frame (header bar, breadcrumb, submenu, footer) is the theme's (src/theme/DocItem/Layout).
+  const mdx = `${front}\n\n{/* ${origin} by tools/port.mjs: edit the port, not this file. */}\n\n<div className="contents">\n${body}\n</div>\n`;
+  fs.writeFileSync(path.join(dir, id + '.mdx'), mdx);
+}
 
 const pages = fs.readdirSync(archive).filter((f) => f.endsWith('.html') && !SKIP.has(f)).sort();
 const titles = {};
@@ -266,23 +428,20 @@ for (const file of pages) {
   titles[file] = title;
   bodies[file] = { nodes, body };
   const id = file === 'index.html' ? 'index' : file.replace(/\.html$/, '');
-  const front = [
-    '---',
-    `id: ${id}`,
-    `title: ${JSON.stringify(title)}`,
-    `slug: ${JSON.stringify(slugOf(file))}`,
-    file === 'index.html' ? 'sidebar_label: "トップ"' : null,
-    // The page's own h2 banner is its title, as in the original: no h1 above it.
-    'hide_title: true',
-    `custom_edit_url: null`,
-    '---',
-  ].filter(Boolean).join('\n');
-  // The body goes on lines of its own: one JSX tree, so MDX reads no Markdown inside it. The
-  // frame (header bar, breadcrumb, submenu, footer) is the theme's (src/theme/DocItem/Layout).
-  const mdx = `${front}\n\n{/* Ported from archive/manual/${file} by tools/port.mjs: edit the port, not this file. */}\n\n<div className="contents">\n${body}\n</div>\n`;
-  fs.writeFileSync(path.join(docsDir, id + '.mdx'), mdx);
+  writePage(docsDir, id, file, title, body, `Ported from archive/manual/${file}`);
   report.pages.push(file);
   search.push({ id: id === 'index' ? '' : id, title, text: nodes.map(textOf).join(' ').replace(/\s+/g, ' ').trim() });
+  // The English page: every segment translated, or none (the Japanese page stands in).
+  CTX = { page: id, missing: 0 };
+  const enBody = nodes.map((n) => jsx(n, file)).join('').replace(/\n{2,}/g, '\n').trim();
+  const enTitle = translateLabel(title);
+  const missing = CTX.missing;
+  CTX = null;
+  if (missing) { english.untranslated.push(`${id} (${missing})`); continue; }
+  english.pages.push(id);
+  const head = file === 'index.html' ? '<TranslationNote />\n' : '';
+  writePage(enDocsDir, id, file, enTitle, head + enBody, `Translated from archive/manual/${file} (i18n/en/text)`);
+  englishSearch.push({ id: id === 'index' ? '' : id, title: enTitle, text: textOfJsx(enBody) });
 }
 
 // The sidebar: the top page, then the menu's categories in its order; a menu page with a
@@ -304,13 +463,16 @@ const entry = (it, cat) => {
     pageExists(f) ? { id: f.replace(/\.html$/, ''), label } : { page: f, label });
   for (const s of subnav) if (s.id && !frame[s.id]) frame[s.id] = { crumbs: [cat.label, it.label], subnav };
   if (it.missing) {
+    // A stub heading its submenu: the stub is the category's page.
+    const stubId = it.file.replace(/\.html$/, '');
     const items = [];
     for (const s of subnav) {
-      if (!s.id || placed.has(s.id + '.html')) continue;
+      if (!s.id || s.id === stubId || placed.has(s.id + '.html')) continue;
       placed.add(s.id + '.html');
       items.push({ type: 'doc', id: s.id, label: s.label });
     }
-    return items.length ? { type: 'category', label: it.label, collapsed: true, items } : null;
+    if (!items.length) return { type: 'doc', id: stubId, label: it.label };
+    return { type: 'category', label: it.label, link: { type: 'doc', id: stubId }, collapsed: true, items };
   }
   const g = group.filter(([f]) => f !== it.file);
   const cls = it.platforms.length ? { className: it.platforms.join(' ') } : {};
@@ -333,20 +495,147 @@ for (const c of menu) {
   sidebar.push({
     type: 'category',
     label: c.label,
+    // The section 戦闘 heads a menu entry 戦闘: a key keeps their translations apart.
+    key: `section-${c.label}`,
     collapsible: true,
     collapsed: true,
     ...(c.title ? { className: `section ${c.title}` } : {}),
     items: c.items.map((it) => entry(it, c)).filter(Boolean),
   });
 }
-report.notInMenu = pages.filter((f) => !placed.has(f));
-if (report.notInMenu.length) {
-  sidebar.push({ type: 'category', label: 'その他', collapsed: true, items: report.notInMenu.map((f) => f.replace(/\.html$/, '')) });
+// The pages that link a stub, archived pages only (the menu and submenus are its place instead).
+const linkedFrom = (stub) => [...(report.missingPages.get(stub) || [])]
+  .filter(archived).sort();
+// A stub the menu does not hold goes after the first page (the top page last) that links it, at
+// that page's level of the sidebar; one only the top page links goes under その他.
+const insertAfter = (items, id, item) => {
+  for (let i = 0; i < items.length; i++) {
+    const x = items[i];
+    if (x.id === id || x.link?.id === id) { items.splice(i + 1, 0, item); return true; }
+    if (x.items && insertAfter(x.items, id, item)) return true;
+  }
+  return false;
+};
+const others = [];
+for (const stub of [...STUBS].sort()) {
+  if (placed.has(stub)) continue;
+  placed.add(stub);
+  const item = { type: 'doc', id: stub.replace(/\.html$/, ''), label: stubLabels.get(stub).label };
+  const from = linkedFrom(stub).filter((f) => f !== 'index.html');
+  if (!from.length || !insertAfter(sidebar, from[0].replace(/\.html$/, ''), item)) others.push(item);
 }
+report.notInMenu = pages.filter((f) => !placed.has(f));
+if (report.notInMenu.length || others.length) {
+  sidebar.push({ type: 'category', label: 'その他', collapsed: true, items: [...report.notInMenu.map((f) => f.replace(/\.html$/, '')), ...others] });
+}
+
+// ---- the stubs ------------------------------------------------------------------------------
+// Each stub: its title, a notice, a marked place for content found later (recovered/<id>.mdx,
+// Capcom's text), the community wikis' text where they have it (community/<locale>/<id>.mdx,
+// never presented as Capcom's), and the pages that link it.
+const STUB_TEXT = {
+  ja: {
+    notice: 'このページはWayback Machineに一度も保存されておらず、原文は失われています。',
+    linked: 'このページへのリンク',
+  },
+  en: {
+    notice: 'The Wayback Machine never captured this page: its original text is lost.',
+    linked: 'Pages that link here',
+  },
+};
+const optional = (file) => (fs.existsSync(file) ? fs.readFileSync(file, 'utf8').trim() + '\n' : '');
+for (const stub of [...STUBS].sort()) {
+  const id = stub.replace(/\.html$/, '');
+  for (const locale of ['ja', 'en']) {
+    const t = STUB_TEXT[locale];
+    CTX = locale === 'en' ? { page: id, missing: 0 } : null;
+    const tr = (s) => (locale === 'en' ? translateLabel(s) : s);
+    const title = tr(stubLabels.get(stub).label);
+    const links = linkedFrom(stub).map((f) => `<li><Link to=${JSON.stringify(slugOf(f))}>${text(tr(titles[f]))}</Link></li>`);
+    CTX = null;
+    const community = optional(path.join(root, 'community', locale, id + '.mdx')) || (locale === 'en' ? optional(path.join(root, 'community', 'ja', id + '.mdx')) : '');
+    const body = [
+      `<h2>${text(title)}</h2>`,
+      `<div className="stub-notice"><p>${text(t.notice)}</p></div>`,
+      `{/* The recovered original goes in recovered/${id}.mdx; npm run port places it here. */}`,
+      `<div className="stub-recovered" data-page=${JSON.stringify(stub)}>`,
+      optional(path.join(root, 'recovered', id + '.mdx')),
+      '</div>',
+      community,
+      `<h3>${text(t.linked)}</h3>`,
+      `<ul>${links.join('')}</ul>`,
+    ].filter(Boolean).join('\n');
+    writePage(locale === 'ja' ? docsDir : enDocsDir, id, stub, title, body, `A stub for archive/manual/${stub}, which the archive lacks,`);
+  }
+}
+
+// ---- the pages' dates -----------------------------------------------------------------------
+// The capture: the Wayback timestamp of the snapshot each archived page came from
+// (archive/SOURCES.tsv). The manual's own dates: the top page's update history (更新履歴) names
+// the pages each update changed, and which season's update it was.
+const dates = {};
+for (const line of fs.readFileSync(path.join(root, 'archive', 'SOURCES.tsv'), 'utf8').split(/\r?\n/).slice(1)) {
+  const [file, , stamp] = line.split('\t');
+  const m = /^manual\/([\w-]+)\.html$/.exec(file || '');
+  if (!m || !archived(m[1] + '.html')) continue;
+  dates[m[1]] = { captured: `${stamp.slice(0, 4)}-${stamp.slice(4, 6)}-${stamp.slice(6, 8)}` };
+}
+{
+  const doc = parse(fs.readFileSync(path.join(archive, 'index.html'), 'utf8'));
+  const history = find(doc, (x) => x.tagName === 'h2' && textOf(x).includes('更新履歴'))?.parentNode;
+  for (const tr of history ? [...walk(history)].filter((x) => x.tagName === 'tr') : []) {
+    const th = find(tr, (x) => x.tagName === 'th');
+    const d = /(\d{4})\.(\d{2})\.(\d{2})/.exec(th ? textOf(th) : '');
+    if (!d) continue;
+    const date = `${d[1]}-${d[2]}-${d[3]}`;
+    const season = /シーズン([\d.]+)アップデート/.exec(textOf(tr))?.[1];
+    if (season && !dates.index.asOf) dates.index.asOf = { season, date };
+    for (const a of [...walk(tr)].filter((x) => x.tagName === 'a')) {
+      const r = resolveLink(attr(a, 'href'), 'index.html');
+      if (r.kind !== 'page') continue;
+      const id = r.file.replace(/\.html$/, '');
+      dates[id] ||= {};
+      (dates[id].history ||= []).includes(date) || dates[id].history.push(date);
+    }
+  }
+}
+
+// ---- the English locale's labels, frame and search -----------------------------------------
+const labelEn = (ja) => translateLabel(ja, '_labels');
+const sidebarJson = {};
+const walkSidebar = (items) => {
+  for (const x of items) {
+    if (typeof x === 'string') continue;
+    const kind = x.type === 'category' ? 'category' : 'doc';
+    if (x.label) sidebarJson[`sidebar.manual.${kind}.${x.key || x.label}`] = { message: labelEn(x.label) };
+    if (x.items) walkSidebar(x.items);
+  }
+};
+walkSidebar(sidebar);
+const frameEn = {};
+for (const [id, f] of Object.entries(frame)) {
+  frameEn[id] = { crumbs: f.crumbs.map(labelEn), subnav: f.subnav.map((s) => ({ ...s, label: labelEn(s.label) })) };
+}
+fs.writeFileSync(path.join(i18nDir, 'docusaurus-plugin-content-docs', 'current.json'), JSON.stringify(sidebarJson, null, 2) + '\n');
+// The new segments of each page, for the translator: i18n/en/source/<page>.tsv (key, Japanese).
+const sourceDir = path.join(i18nDir, 'source');
+fs.rmSync(sourceDir, { recursive: true, force: true });
+fs.mkdirSync(sourceDir, { recursive: true });
+const byPage = new Map();
+for (const [key, { src, page }] of SEEN) {
+  if (!byPage.has(page)) byPage.set(page, []);
+  byPage.get(page).push(`${key}\t${src}${EN.has(key) ? '' : '\t(untranslated)'}`);
+}
+for (const [page, lines] of byPage) fs.writeFileSync(path.join(sourceDir, page + '.tsv'), lines.join('\n') + '\n');
+const unused = [...EN.keys()].filter((k) => !SEEN.has(k));
+
 fs.writeFileSync(path.join(root, 'sidebars.generated.json'), JSON.stringify({ manual: sidebar }, null, 2) + '\n');
 fs.writeFileSync(path.join(root, 'static', 'search-index.json'), JSON.stringify(search) + '\n');
+fs.writeFileSync(path.join(root, 'static', 'search-index.en.json'), JSON.stringify(englishSearch) + '\n');
 fs.mkdirSync(path.join(root, 'src', 'data'), { recursive: true });
 fs.writeFileSync(path.join(root, 'src', 'data', 'frame.generated.json'), JSON.stringify(frame, null, 2) + '\n');
+fs.writeFileSync(path.join(root, 'src', 'data', 'frame.en.generated.json'), JSON.stringify(frameEn, null, 2) + '\n');
+fs.writeFileSync(path.join(root, 'src', 'data', 'dates.generated.json'), JSON.stringify(dates, null, 2) + '\n');
 
 // The frame's images (the members site's backdrop and navigation, the manual's sidebar plate,
 // header strip, icons and buttons), from the archive like the pages' own.
@@ -380,7 +669,7 @@ function html(n, page) {
     .map((a) => ` ${a.name}="${a.value.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}"`).join('');
   if (tag === 'a') {
     const r = resolveLink(attr(n, 'href'), page);
-    if (r.kind === 'page') {
+    if (r.kind === 'page' && !r.stub) {
       const [slug, frag] = r.to.split('#');
       const file = slug === '/' ? 'index.html' : slug.slice(1) + '.html';
       return `<a href="${file}${frag ? '#' + frag : ''}"${at(['href', 'target'])}>${kids()}</a>`;
@@ -399,7 +688,7 @@ function html(n, page) {
 const navList = ['<ul class="nav">', '<li><a href="index.html">トップ</a></li>'];
 for (const c of menu) {
   navList.push(`<li>${c.label}<ul>`);
-  for (const it of c.items) if (!it.missing) navList.push(`<li><a href="${it.file}">${it.label}</a></li>`);
+  for (const it of c.items) if (!it.missing && archived(it.file)) navList.push(`<li><a href="${it.file}">${it.label}</a></li>`);
   navList.push('</ul></li>');
 }
 navList.push('</ul>');
@@ -451,8 +740,10 @@ const table = (title, map) => {
   lines.push('');
 };
 table('Missing images', report.missingImages);
-table('Missing pages (links kept as text)', report.missingPages);
+lines.push('Each missing page below has a stub page at its original slug (its title, a notice, a marked place for recovered content, and the pages that link it): every link to it is a real link.', '');
+table('Missing pages (stub pages)', report.missingPages);
 table('External links (kept as text, no request)', report.external);
 lines.push(`## Pages not in the original menu (${report.notInMenu.length})`, '', ...report.notInMenu.map((f) => `- ${f}`), '');
 fs.writeFileSync(path.join(root, 'MISSING.md'), lines.join('\n'));
-console.log(`${report.pages.length} pages, ${copied.size} images, ${report.missingImages.size} missing images, ${report.missingPages.size} missing pages, ${report.external.size} external links, ${report.notInMenu.length} pages not in the menu`);
+console.log(`english: ${english.pages.length} pages translated, ${english.untranslated.length} left: ${english.untranslated.join(", ")}; ${EN.size} segments translated, ${[...SEEN.keys()].filter((k) => !EN.has(k)).length} untranslated, ${unused.length} unused`);
+console.log(`${STUBS.size} stubs, ${report.pages.length} pages, ${copied.size} images, ${report.missingImages.size} missing images, ${report.missingPages.size} missing pages, ${report.external.size} external links, ${report.notInMenu.length} pages not in the menu`);

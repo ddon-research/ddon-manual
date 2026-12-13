@@ -8,7 +8,22 @@ import { useDoc } from '@docusaurus/plugin-content-docs/client';
 import ContentVisibility from '@theme/ContentVisibility';
 import DocItemContent from '@theme/DocItem/Content';
 import PlatformSelect from '@site/src/components/PlatformSelect';
-import frames from '@site/src/data/frame.generated.json';
+import dates from '@site/src/data/dates.generated.json';
+import { useLocale } from '@site/src/components/locale';
+
+// The page's dates: the Wayback capture it came from and the manual's own update history.
+function PageDates({ id }) {
+  const { words } = useLocale();
+  const d = dates[id];
+  if (!d) return <p className="pm-dates">{words.stub}</p>;
+  return (
+    <p className="pm-dates">
+      {words.captured(d.captured)}
+      {d.asOf && <><br />{words.asOf(d.asOf.season, d.asOf.date)}</>}
+      {d.history && <><br />{words.history(d.history)}</>}
+    </p>
+  );
+}
 
 function SubnavEntry({ entry, current }) {
   if (!entry.id) return <span className="missing-link" title={entry.page}>{entry.label}</span>;
@@ -18,6 +33,7 @@ function SubnavEntry({ entry, current }) {
 
 export default function DocItemLayout({ children }) {
   const { metadata } = useDoc();
+  const { frames, words, locale } = useLocale();
   const frame = frames[metadata.id];
   const at = frame ? frame.subnav.findIndex((e) => e.id === metadata.id) : -1;
   const prev = at > 0 ? frame.subnav[at - 1] : null;
@@ -25,7 +41,7 @@ export default function DocItemLayout({ children }) {
   return (
     <div className="pm-panel">
       <div className="pm-panel-head">
-        <p className="pm-panel-title">Play Manual プレイマニュアル</p>
+        <p className="pm-panel-title">Play Manual{locale === 'ja' ? ' プレイマニュアル' : ''}</p>
         <PlatformSelect />
       </div>
       <div className="pm-main">
@@ -33,7 +49,7 @@ export default function DocItemLayout({ children }) {
         {frame && (
           <>
             <header className="pm-strip">
-              <p>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</p>
+              <p>DRAGON'S DOGMA ONLINE {locale === 'ja' ? words.title : 'PLAY MANUAL'}</p>
             </header>
             <nav className="pm-breadcrumbs">
               <p>
@@ -57,6 +73,7 @@ export default function DocItemLayout({ children }) {
         <footer className="pm-footer">
           {prev?.id && <Link className="btn_prev" to={`/${prev.id}`} title={prev.label}><span>PREV</span></Link>}
           {next?.id && <Link className="btn_next" to={`/${next.id}`} title={next.label}><span>NEXT</span></Link>}
+          <PageDates id={metadata.id} />
           <p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
         </footer>
       </div>
