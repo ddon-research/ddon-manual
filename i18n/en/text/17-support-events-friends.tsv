@@ -1,0 +1,118 @@
+# Support > Grand Missions (Event), Friends and the Blacklist.
+b6a70264	Grand Missions
+ec75d977	Large-scale content you can take on while it is held.<1/> Here you form a party of up to 8 and take on various missions.<2/> Their dates and contents are announced in "Lestania News", so keep an eye on it.
+c4fde16f	Periods
+d5eca4f9	A Grand Mission has two periods, the "main operation" and the "results analysis"; you take part in missions during the "main operation", and collect the final rewards after the "results analysis" ends.<1/> Lestania News announces which period it is, so do not miss it.
+d6562bf0	Grand Missions give three kinds of reward: the "Result Reward" for each mission, and the "Total Score Rewards" and "Ranking Rewards" (ranked missions only) received after the results analysis ends.
+e151c770	1. Result Reward
+ab8d7f37	Paid according to the score you earn in the mission.<1/> Aim for the top-rank reward shown in Lestania News and on the Entryboard.<2/> Result Rewards are sent to the Storage Box automatically after the results are shown.
+affd6df1	2. Total Score Rewards
+c86e8088	Paid according to your total score during the main operation.<1/> To see the Total Score Rewards, open Lestania News, press <2/><3/> and choose the Grand Mission's "Rewards" tab.<4/> Total Score Rewards are collected from "Receive final GM reward" at the "Storage Box".<5/> They disappear 30 days after the period ends, so do not forget to collect them.
+f74204fb	3. Ranking Reward
+67834cdf	Players are ranked by the "Technical Score", a skill score recorded and updated on each defeat, and paid according to the final rank announced after the results analysis.<1/> The rewards can be seen on Lestania News's "Rewards" tab by switching from the Total Score Rewards.<2/> Ranking Rewards are collected from "Receive final GM reward" at the "Storage Box" (where the same mission also gives Total Score Rewards, they are grouped in the same entry).<3/> Like Total Score Rewards, they disappear 30 days after the period ends, so do not forget to collect them.
+ada4bc20	* A reward of ranked Grand Missions only
+f7922846	* Passport and course reward bonuses do not apply to the "Technical Score"
+3908a315	How to Join a Grand Mission
+b70e0e63	For a Grand Mission you form a mission party of up to 8 and sortie.<1/> Set out on the mission in three steps.
+adbc205a	Talk to the person at the desk and choose "Grand Mission", or open the "Entryboard" from the "Join" button on Lestania News's event information tab, and register.<1/> On the Entryboard you can lead and create a new entry yourself, or find an entry that suits your play style and join it.<2/> After registering you are free to do as you like, and you can check the entry's state from "Entryboard" in the Game Menu.
+f2655a21	* Entry becomes available once you have progressed the story far enough to unlock Grand Missions.
+7a66c0d0	Notice
+25ae4cd7	When the entry reaches 8 members, or the leader chooses "Sortie with a small party", everyone is notified: choose "Ready".<1/> When everyone is "Ready", you are moved to the NPC in charge automatically and the mission's party is formed.
+353bbea9	With the whole party gathered, choose "Mission Entry" again; when everyone chooses "Sortie", the mission starts.
+e6af9096	* You can join missions again and again during the main operation.
+3e70b0c5	Grand Mission: Battle for Fort Gritten
+d1153225	A large-scale mission for parties of up to 8 against the orc army that has invaded Fort Gritten.<1/> Escort the leaders, who differ with the course of the battle, wipe out the enemy and earn as much "merit" (score) as you can.<2/> Detached enemy units have also been seen in the fort, and they are strong.<3/> Judge your party's situation and act strategically.
+599c360f	* Failing the escort or running out of time fails the mission, so take care.
+dcd972c2	Battle for Fort Gritten desk
+c081cdf5	The NPC in charge of the "Battle for Fort Gritten" is Alan in the Central Plaza.<1/> Talk to Alan to enter.
+4ecaad67	Grand Mission: The Crucible of Demons
+5eccb842	A Grand Mission in which parties of up to 8 storm the demon island, the "Dragon's Nest".<1/> In this mission only defeating dragonkin earns "merit" (score).<2/> Explore the Dragon's Nest and defeat as many dragonkin as you can within the time limit.<3/> Elder Dragons give the most merit.<4/> Defeat dragonkin to lure out an Elder Dragon, and aim to bring it down.
+eb0ffdf6	Monsters called "Time Bonus" appear in the Dragon's Nest from time to time; defeating them extends the time limit.<1/> When they appear, split up with your companions to win more time.
+94df1aaa	The Crucible of Demons desk
+86115c0b	The NPC in charge of "The Crucible of Demons" is Zerkin in the Cave Harbor.<1/> Talk to Zerkin to enter.
+dc107d78	Grand Mission: Ancient Warrior
+97894417	A Grand Mission in which parties of up to 8 face the threat that has appeared at the "Ancient Ritual Ground" in the Mysree Forest.<1/> This mission has a "raid boss battle".
+64e05eee	Ancient Warrior desk
+e4eaf82c	The NPC in charge of "Ancient Warrior" is Logan at the knights' headquarters in the Shopping District.<1/> Talk to Logan to enter.
+be488aad	Grand Mission: The Lost Order
+016ff44d	A Grand Mission in which parties of up to 8 face the threat that has appeared in the "Mergoda Security District" in the Zandora Wastelands.<1/> This mission has a "raid boss battle".
+a2a0b44c	The Lost Order desk
+e604f27e	The NPC in charge of "The Lost Order" is Cornelia in the Shopping District.<1/> Talk to Cornelia to enter.
+ad927030	Grand Mission: The Dazzling Gold
+f6a9c85a	A Grand Mission to face the living legend that waits in the sky, the root of Lestania's turmoil.
+c7302a4d	The Dazzling Gold
+330147ec	The NPC in charge of "The Dazzling Gold" is Hancock, near the Mysterious Portcrystal in the Shopping District.<1/> Talk to Hancock to enter.
+e17f3ea5	Grand Mission: The Demon of Darkness Awakens
+371313b5	A Grand Mission in which parties of up to 8 face the threat that has appeared in the "Volden Large Tunnels" of the Volden Mines.
+77ebab8d	The Demon of Darkness Awakens
+b2202445	The NPC in charge of "The Demon of Darkness Awakens" is Duke at the knights' headquarters in the Shopping District.<1/> Talk to Duke to enter.
+9d4ded55	Grand Mission: Bloodbane Isle's Feast of Madness
+08bf7ffb	A Grand Mission in which parties of up to 8 face the threat that has appeared on Bloodbane Isle.<1/> This mission has a "raid boss battle".
+f1409592	Bloodbane Isle's Feast of Madness
+2b893d0c	The NPC in charge of "Bloodbane Isle's Feast of Madness" is Travers in the Cave Harbor.<1/> Talk to Travers to enter.
+6abace0a	Grand Mission: The Deathly Battle of the Ancient Temple
+859e49d4	A Grand Mission in which parties of up to 8 face the threat that has appeared at the "Shadolean Great Temple" in Kingal Canyon.<1/> Different monsters appear as the battle goes on, and only some of them earn "merit" (score).
+6486b835	Midway through the mission there is a phase in which the party splits in two, but work together and push on towards the monster lurking in the depths.
+8124a80f	If the party breaks through either "annihilation zone" without any member ever dying, the members who broke through first can move to a special treasure vault.<1/> Fight together with your companions for better rewards and the mission's clear.
+815250d5	The Deathly Battle of the Ancient Temple
+05c485f3	The NPC in charge of "The Deathly Battle of the Ancient Temple" is Deryn in Dana Centrum.<1/> Talk to Deryn to enter.
+7ece2e00	Raid Boss Battles
+9d249594	Content with a "raid boss battle" adds the rules below.
+65f868a5	[Time Bonus]
+d8b77026	When you "defeat" the raid boss, a time bonus multiplies your "merit" (score).<1/> The faster you defeat the raid boss, the higher the multiplier, so the key to a higher score is how quickly you bring it down.
+3c5b73de	[Part Breaking]
+6c8d45d0	Some raid bosses have parts that can be broken; breaking one sometimes announces a part-break reward.<1/> The reward is given on "defeat", so when it is announced, aim to finish the boss off.
+797aef37	Friend Registration
+80d2e99c	In "Dragon's Dogma Online" you can register up to 200 friends.<1/> Make more friends and enjoy your adventures.
+8ec40f4e	Friend requests, approvals and management are done in the "Community List" under "Party" in the Game Menu.<1/> Requests can also be sent from places other than the Community List, so use whichever suits how you play.
+5a56ab4a	Send Friend Request
+f45777b7	There are the following ways to send a friend request.<1/> Whichever you use, you become friends when the other player accepts.
+0a812cfb	From Player Search
+9057a0c9	Search for the player in "Player Search" under "Party" in the Game Menu.
+e4c7ede4	Select the player you want to send a friend request to.
+3b039652	Choose "Send Friend Request" to send them a request notice.
+c4817fe4	From Party Management
+fcf78d87	Choose "Party Management" under "Party" in the Game Menu.
+dfad2e2a	From Chat
+715faf41	Select the name of the player you want to send a friend request to in the chat log.
+9fed11f8	From a Touch Action
+bd14286d	Press <1/><2/> at the player you want to send a friend request to.
+9f68fc2e	Choose "Send Friend Request" in the menu to send them a request notice.
+b81fecce	Cancel Friend Request
+cbb71f02	Friend requests can be cancelled.<1/> To cancel one:
+bd1b93b6	Choose "Community List" under "Party" in the Game Menu
+57a9e087	On the "Friends" tab, select the player with the pending friend request
+2fcfd493	Choose "Cancel Friend Request" from the menu
+ea7a6055	Answering a Friend Request
+200307cc	When another player sends you a friend request, a notice appears in the "World Announcements".<1/> Answer the request and register them with the steps below.
+ba061661	On the "Friends" tab, select the player awaiting your approval
+3db34f54	Choose "Accept Friend Request" or "Reject Friend Request" from the menu
+b174eb9f	* You can also open the "Friends" list quickly by opening the Game Menu, pressing <1/><2/> and selecting the request notice.
+f25387e8	Unfriending
+ba015a8f	To remove a friend:
+784cfd41	On the "Friends" tab, select the friend to remove
+d4196d79	Choose "Unfriend" from the menu
+b9a0c2b7	* Unfriending also removes you from the other player's friend list.<1/> No chat log notice is sent to them.
+2e76d2f5	Add to the Blacklist
+5a6e0636	If another player ever harasses you, adding them to the "Blacklist" keeps that player from interfering with you to some extent.
+8f193be9	What the Blacklist Does
+23f00dcc	You do not see their chat.
+9979316e	* They can still see what you say.
+3ffb140e	Neither of you can send the other friend requests.
+63bed8e7	They cannot invite you to parties.
+1c4ce08d	They cannot invite you to clans.
+0ae4bdb0	Neither of you can invite the other to group chats.
+9836f1bb	You are not entered in the blacklisted player's pawn hiring history.
+210268f3	Neither of you can send the other mail.
+2901e531	Contact through third parties, such as the following, can still happen.
+c1bb5943	The leader of a party the blacklisted player is in may invite you.
+4c3f4de0	The leader of a clan the blacklisted player is in may invite you.
+a512b6cd	You may be invited to a group chat the blacklisted player is in.
+a1c81ba6	A blacklisted player may be in a clan or group chat you belong to.
+5be4f515	To add a player to the Blacklist:
+ab0a3894	From Recent Players
+9f30961f	Choose "Recent" in the "Community List" under "Party" in the Game Menu.
+3b4119f4	Select the player to add.
+eddd61d8	Choose "Add to the Blacklist" to add them to the Blacklist.
+30ff9bf7	Select the name of the player to add in the chat log.
+52c73741	Blacklisting hides their chat, stops their invitations to parties and clans, and more.<1/> If you are still troubled by intolerably unpleasant or outrageous behaviour, report it to the operators from "Support / Report" under "Options" in the Game Menu.
