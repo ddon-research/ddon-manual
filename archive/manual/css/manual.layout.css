@@ -1,0 +1,308 @@
+@charset "UTF-8";
+
+/*================================================================================================*/
+/*
+ *
+ *   左メニュー
+ *
+*/
+/*================================================================================================*/
+
+._parts_leftMenu dl{
+	-webkit-transition-property: all;
+	-webkit-transition-duration: 0.2s;
+	-webkit-transition-timing-function: linear;
+	-moz-transition-property: all;
+	-moz-transition-duration: 0.2s;
+	-moz-transition-timing-function: linear;
+	-o-transition-property: all;
+	-o-transition-duration: 0.2s;
+	-o-transition-timing-function: linear;
+	transition-property: all;
+	transition-duration: 0.2;
+	transition-timing-function: linear;	
+}
+._parts_leftMenu dl.accordion{
+	-webkit-user-select: none;
+	overflow:hidden;
+}
+	._parts_leftMenu dl.accordion.active{
+		
+	}
+	._parts_leftMenu dl .title_icon{
+		width:12px;
+		height:12px;
+		background:url(../img/parts/_parts_ui_manual_title_arrow.png) no-repeat top left;
+		position:absolute;
+		top:13px;
+		right:13px;
+	}
+	._parts_leftMenu dl.active .title_icon{
+		background:url(../img/parts/_parts_ui_manual_title_arrow.png) no-repeat bottom left;
+	}
+	
+	
+	
+	._parts_leftMenu .accordion ._parts_ui_title001{
+		cursor:pointer;
+	}
+	._parts_leftMenu .accordion ._parts_ui_title001:hover{
+		opacity:0.6;
+		filter: alpha(opacity=60);
+		-ms-filter: "alpha(opacity=60)"; 
+	}
+	._parts_leftMenu .accordion dd ul.submenu{
+		overflow:hidden;
+		height:0px;
+	}
+	._parts_leftMenu .accordion dd ul a{
+		padding:3px 0 3px 49px;
+		font-size:12px;
+		background:url(../img/icon_page.png) no-repeat 24px center;
+	}
+	
+._parts_leftMenu dd ul a.active{background:url(../img/icon_pageopen.png) no-repeat 22px center;}
+._parts_leftMenu dd ul a:hover{background:url(../img/icon_page.png) no-repeat 24px center;}
+._parts_leftMenu dd ul a.active:hover{background:url(../img/icon_pageopen.png) no-repeat 22px center;}
+#spMenuLeft ._parts_leftMenu dd .submenu  a{
+	font-size:90%;
+	padding-left:50px;
+}
+#spMenuLeft ._parts_leftMenu dd .submenu a:hover{
+	color: #a39a72;
+	background:url(../img/icon_page.png) no-repeat 24px center;
+}
+#spMenuLeft ._parts_leftMenu dd  .submenu a.active:hover{
+	background:url(../img/icon_pageopen.png) no-repeat 22px center;
+}
+#spMenuLeft ._parts_leftMenu dd a.active:hover{
+	color: #a39a72;
+}
+
+.title_howto{
+	background:url(../img/parts/_parts_ui_manual_title@2x.png) no-repeat;
+	background-position:15px 0;
+	background-size:250px 120px;
+}
+.title_adventure{
+	background:url(../img/parts/_parts_ui_manual_title@2x.png) no-repeat;
+	background-position:15px -20px;
+	background-size:250px 120px;
+}
+.title_combat{
+	background:url(../img/parts/_parts_ui_manual_title@2x.png) no-repeat;
+	background-position:15px -40px;
+	background-size:250px 120px;
+}
+.title_party{
+	background:url(../img/parts/_parts_ui_manual_title@2x.png) no-repeat;
+	background-position:15px -60px;
+	background-size:250px 120px;
+}
+.title_support{
+	background:url(../img/parts/_parts_ui_manual_title@2x.png) no-repeat;
+	background-position:15px -80px;
+	background-size:250px 120px;
+}
+.title_manual{
+	background:url(../img/parts/_parts_ui_manual_title@2x.png) no-repeat;
+	background-position:15px -100px;
+	background-size:250px 120px;
+}
+/*レトロ対応*/
+.isRetroBrowser .title_howto{
+	background:url(../img/parts/_parts_ui_manual_title.png) no-repeat;
+	background-position:15px 0;
+}
+.isRetroBrowser .title_adventure{
+	background:url(../img/parts/_parts_ui_manual_title.png) no-repeat;
+	background-position:15px -20px;
+}
+.isRetroBrowser .title_combat{
+	background:url(../img/parts/_parts_ui_manual_title.png) no-repeat;
+	background-position:15px -40px;
+}
+.isRetroBrowser .title_party{
+	background:url(../img/parts/_parts_ui_manual_title.png) no-repeat;
+	background-position:15px -60px;
+}
+.isRetroBrowser .title_support{
+	background:url(../img/parts/_parts_ui_manual_title.png) no-repeat;
+	background-position:15px -80px;
+}
+.isRetroBrowser .title_manual{
+	background:url(../img/parts/_parts_ui_manual_title.png) no-repeat;
+	background-position:15px -100px;
+}
+/*================================================================================================*/
+/*
+ *
+ *   メインカラム
+ *
+*/
+/*================================================================================================*/
+#contents{
+}
+
+
+
+
+
+
+/* ================================= */
+#manualController{
+	width:670px;
+	margin:0 auto;
+	padding:10px 9px;
+	box-sizing:border-box;
+	height:52px;
+}
+
+	#manualController .selectPlatform{
+		width:340px;
+		padding:0 15px 0 0;
+		float:left;
+	}
+		#manualController .selectPlatform > p{
+			color:#e5e3e3;
+			padding:10px 0 0 5px;
+			font-size:90%;
+			float:left;
+		}
+		
+		#manualController .selectPlatform #manual_select{
+			width:190px;
+			float:right;
+		}
+		
+	#manualController .selectController{
+		width:270px;
+		padding:0 0 0 15px;
+		float:left;
+		border:2px solid #333;
+		border-width:0 0 0 2px;
+	}
+	
+		#manualController .selectController p{
+			color:#e5e3e3;
+			padding:10px 0 0 0;
+			font-size:90%;
+			float:left;
+		}
+		
+		#manualController .selectController #controller_select{
+			width:140px;
+			height:32px;
+			float:right;
+			overflow:hidden;
+		}
+			#manualController .selectController #controller_select.left{
+				background:url(../../common/img/parts/_parts_form_radio_dec.jpg) no-repeat left top;
+			}
+			#manualController .selectController #controller_select.right{
+				background:url(../../common/img/parts/_parts_form_radio_dec.jpg) no-repeat left bottom;
+			}
+			
+		#manualController .selectController #controller_select li{
+			width:70px;
+			float:left;
+		}
+		#manualController .selectController #controller_select li a{
+			width:70px;
+			height:32px;
+			display:block;
+			position:relative;
+		}
+		
+			#manualController .selectController #controller_select.left .pad a img,
+			#manualController .selectController #controller_select.right .keyboard a img{
+				opacity:0.5;
+				filter: alpha(opacity=50);
+				-ms-filter: "alpha(opacity=50)";
+			}
+			
+		
+		#manualController .selectController #controller_select li a img{
+			position:absolute;
+			top:0;
+			bottom:0;
+			left:0;
+			right:0;
+			margin:auto;
+		}
+	
+
+/* 横幅 700px以下 */
+@media screen and (max-width: 700px) {
+	#manualController{
+		width:100%;
+		height:90px;
+	}
+	
+	#manualController .selectPlatform{
+		width:310px;
+		height:38px;
+		padding:0;
+		float:none;
+		margin:0 auto;
+	}
+		#manualController .selectPlatform > p{
+			font-size:11px;
+			padding:10px 0 0 0;
+		}
+	#manualController .selectController{
+		width:235px;
+		height:38px;
+		float:none;
+		border:0;
+		margin:0 auto;
+	}
+		#manualController .selectController p{
+			font-size:11px;
+			padding:10px 0 0 0;
+		}
+}
+
+
+
+
+	
+/* ================================= */
+
+
+._parts_informationListFooter .prevBtn{
+		float:left;
+		font-size:85%;
+		float:left;
+		padding:20px 0px 0 15px;
+	}
+		._parts_informationListFooter .prevBtn a{
+			color:#a39a72;
+			padding:2px 0 0 15px;
+			background:url(../../common/img/parts/_parts_ui_breadcrumb_prev.png) no-repeat left center;
+		}
+		._parts_informationListFooter .prevBtn a:hover{
+			color:#fff;
+		}
+	._parts_informationListFooter .nextBtn{
+		float:right;
+		color:#a9a8a6;
+		font-size:85%;
+		float:right;
+		padding:20px 15px 0 0px;
+		
+	}
+		._parts_informationListFooter .nextBtn a{
+			text-align:right;
+			color:#a39a72;
+			padding:2px 15px 0 0;
+			background:url(../../common/img/parts/_parts_ui_breadcrumb_next.png) no-repeat right center;
+		}
+		._parts_informationListFooter .nextBtn a:hover{
+			color:#fff;
+		}
+.info-footerBtn{
+	width:160px;
+	height:37px;
+	margin:10px auto 0;
+}

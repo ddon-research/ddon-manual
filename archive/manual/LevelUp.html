@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<title>覚者の成長｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
+	<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript">
+$(function(){
+	var data, fileName;
+	data = $.ajax({
+		type: 'GET',
+		url: 'menu.html',
+		dataType: 'html',
+		async: false
+	}).responseText;
+	$('div.slidemenu-content').html(data);
+
+	fileName = $('nav.subnav a').eq(0).attr('href');
+	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
+});
+</script>
+	<script type="text/javascript" src="js/main.js"></script>
+
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+</head>
+<body>
+
+
+
+<div class="wrapper">
+
+	<div class="slidemenu">
+		<div class="slidemenu-header">
+			<div>
+<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
+			</div>
+		</div>
+		<div class="slidemenu-body">
+			<div class="slidemenu-content">
+			<!-- ###menu### -->
+			<!-- ./slidemenu-content --></div>
+		<!-- ./slidemenu-body --></div>
+	<!-- ./slidemenu --></div>
+
+
+
+	<div class="main">
+		<header>
+			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
+
+			<span class="slidebutton"></span>
+
+		</header>
+
+		<nav class="breadcrumbs">
+<p>基本的な遊び方 &gt; <span class="current">覚者の成長</span></p>
+		</nav>
+
+		<nav class="subnav">
+<ul>
+<li><a href="BasicAbility.html">覚者の基本能力</a></li>
+<li class="current"><a href="LevelUp.html">レベルアップ</a></li>
+</ul>
+		</nav>
+
+
+		<div class="contents">
+
+<nav class="subnav_sp">
+<form name="subnav">
+<select name="selectpage">
+<option value="BasicAbility.html">覚者の基本能力</option>
+<option value="LevelUp.html" selected="selected">レベルアップ</option>
+</select>
+</form>
+</nav>
+
+
+
+<section id="LevelUp">
+	<header>
+	<h2>レベルアップ</h2>
+	</header>
+
+<div>
+	<div class="fig"><img src="img/fig/BasicAbility010.jpg" alt="レベルアップ" /></div>
+	<p>
+		敵を倒したりクエストをクリアすることで、覚者は経験値(XP)を得ます。<br />
+		それが一定に達するとレベル（ジョブレベル）が上昇します。
+	</p>
+	<ul class="note">
+		<li>
+			※レベルはジョブごとに存在し、能力は現在ジョブのレベルに依存します。<br />
+			転職する場合は、能力の変化に注意しましょう。
+		</li>
+	</ul>
+	<div class="table">
+		<dl>
+			<dt>レベルアップによる変化</dt>
+			<dd>
+				<p>レベルが上昇すると、下記の要素が成長します。</p>
+				<ul>
+					<li>基本ステータスの上昇</li>
+					<li>新しいカスタムスキル、アビリティが習得可能</li>
+					<li>装備可能な武器防具の増加</li>
+					<li>レベル制限クエストが受注可能になる</li>
+				</ul>
+			</dd>
+		</dl>
+		<dl>
+			<dt>ジョブポイント</dt>
+			<dd>
+				<p>
+					レベルの上昇、または一部コンテンツの報酬としてジョブポイントを得ることができます。<br />
+					ジョブポイントはジョブ別に蓄積され、これを消費してスキルやアビリティの習得・強化が行なえます。 
+				</p>
+			</dd>
+		</dl>
+	</div>
+</div>
+<div class="Topic">
+	<h3>レベルによる制限</h3>
+	<p>
+		一部のクエストでは一定以上のレベルに達しないと受注できないものが存在します。<br />
+		また、装備品にも装備可能レベルが設定されており、条件を満たさないと装備することができません。<br />
+		装備品により、攻撃力や防御力だけではなく、最大体力やスタミナも増加するためレベルに応じた装備品を身に付けるよう心がけましょう。
+	</p>
+	<ul class="reference">
+		<li><a href="./Equip.html">装備について</a></li>
+	</ul>
+</div>
+<div class="Topic">
+	<h3>スキルとアビリティ</h3>
+	<p>
+		それぞれのジョブでは、ジョブポイントと引き換えにスキルやアビリティを習得することができます。<br />
+		レベルアップした際は、神殿のアーチボルトや各拠点の戦技補佐のもとを訪れてみましょう。<br />
+		また、スキルとアビリティにはそれぞれレベルが存在し、ジョブポイントと引き換えにレベルアップさせていくことができます。
+	</p>
+</div>
+</section>
+
+		<!-- /.contents --></div>
+
+		<footer>
+			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+
+			<div class="bar"></div>
+		</footer>
+
+	<!-- /.main --></div>
+
+<div class="btn_top"></div>
+
+<!-- ./wrapper --></div>
+
+<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+</body>
+</html>

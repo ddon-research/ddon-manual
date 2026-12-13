@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<title>コミュニケーション｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
+	<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript">
+$(function(){
+	var data, fileName;
+	data = $.ajax({
+		type: 'GET',
+		url: 'menu.html',
+		dataType: 'html',
+		async: false
+	}).responseText;
+	$('div.slidemenu-content').html(data);
+
+	fileName = $('nav.subnav a').eq(0).attr('href');
+	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
+});
+</script>
+	<script type="text/javascript" src="js/main.js"></script>
+
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+</head>
+<body>
+
+
+
+<div class="wrapper">
+
+	<div class="slidemenu">
+		<div class="slidemenu-header">
+			<div>
+<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
+			</div>
+		</div>
+		<div class="slidemenu-body">
+			<div class="slidemenu-content">
+			<!-- ###menu### -->
+			<!-- ./slidemenu-content --></div>
+		<!-- ./slidemenu-body --></div>
+	<!-- ./slidemenu --></div>
+
+
+
+	<div class="main">
+		<header>
+			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
+
+			<span class="slidebutton"></span>
+
+		</header>
+
+		<nav class="breadcrumbs">
+<p>パーティープレイ &gt; <span class="current">コミュニケーション</span></p>
+		</nav>
+
+		<nav class="subnav">
+<ul>
+<li><a href="Chat.html">チャット</a></li>
+<li><a href="Emote.html">エモート</a></li>
+<li><a href="NetworkStatus.html">ネットワークステータス</a></li>
+<li><a href="Profile.html">覚者プロフィール</a></li>
+<li class="current"><a href="GroupChat.html">グループチャット</a></li>
+</ul>
+		</nav>
+
+
+		<div class="contents">
+
+<nav class="subnav_sp">
+<form name="subnav">
+<select name="selectpage">
+<option value="Chat.html">チャット</option>
+<option value="Emote.html">エモート</option>
+<option value="NetworkStatus.html">ネットワークステータス</option>
+<option value="Profile.html">覚者プロフィール</option>
+<option value="GroupChat.html" selected="selected">グループチャット</option>
+</select>
+</form>
+</nav>
+
+
+
+<section id="GroupChat">
+	<header>
+	<h2>グループチャット</h2>
+	</header>
+
+<div>
+<p>パーティーなどの枠組みにとらわれず、ユーザーが自由なメンバーでグループを設定しコミュニケーションをとることができる機能です。</p>
+<div class="table"><dl> 			<dt>作成と招待</dt> 			<dd>
+<p>グループチャットの&ldquo;グループ&rdquo;は、作成者が招待することによってのみメンバーを増やすことができます。<br />
+ゲームメニュー&ldquo;パーティー&rdquo;の&ldquo;グループチャット&rdquo;で参加メンバーの確認と編集が行えます。</p>
+<ul class="note">
+    <li>※最大100名のプレイヤーを招待することが可能です。</li>
+</ul>
+<h5>メンバーの招待方法</h5>
+<ol>
+    <li>ゲームメニュー&ldquo;パーティー&rdquo;の&ldquo;プレイヤー検索&rdquo;から招待したいプレイヤーを選択し、&ldquo;グループチャットに誘う&rdquo;を選びます。</li>
+    <li>白竜神殿にいる他プレイヤー、パーティーの他プレイヤーに〔 <img src="img/ctrl/maru.png" alt="○" width="24" height="24" class="FLT_PS" />｜<img src="img/key/e.png" alt="Eキー" width="32" height="15" /> 〕で話しかけて&ldquo;グループチャットに誘う&rdquo;を選びます。</li>
+</ol>
+</dd> 		</dl> 		<dl> 			<dt>グループチャットからの退室</dt> 			<dd> 				グループに参加しているメンバーは、他のメンバーを強制的に退室させることができます。<br />
+&ldquo;グループチャットメンバー&rdquo;のリストで退出させたいプレイヤーを選択し、&ldquo;グループチャットから外す&rdquo;を選ぶことでそのプレイヤーをグル―プから外します。 			</dd> 		</dl> 		<dl> 			<dt>退室と解散</dt> 			<dd>
+<p>&ldquo;グループチャット&rdquo;画面のウィンドウ下にある&ldquo;グループから退室&rdquo;を選択することで、グループチャットから抜けることができます。<br />
+また、グループは参加メンバー全員が&ldquo;退室&rdquo;することで解散します。</p>
+<ul class="note">
+    <li>※ログアウトした場合、自動的にグループから退室します。</li>
+</ul>
+</dd> 		</dl></div>
+</div>
+</section>
+
+		<!-- /.contents --></div>
+
+		<footer>
+			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+
+			<div class="bar"></div>
+		</footer>
+
+	<!-- /.main --></div>
+
+<div class="btn_top"></div>
+
+<!-- ./wrapper --></div>
+
+<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+</body>
+</html>

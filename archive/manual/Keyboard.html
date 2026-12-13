@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<title>操作方法｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
+	<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript">
+$(function(){
+	var data, fileName;
+	data = $.ajax({
+		type: 'GET',
+		url: 'menu.html',
+		dataType: 'html',
+		async: false
+	}).responseText;
+	$('div.slidemenu-content').html(data);
+
+	fileName = $('nav.subnav a').eq(0).attr('href');
+	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
+});
+</script>
+	<script type="text/javascript" src="js/main.js"></script>
+
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+</head>
+<body>
+
+
+
+<div class="wrapper">
+
+	<div class="slidemenu">
+		<div class="slidemenu-header">
+			<div>
+<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
+			</div>
+		</div>
+		<div class="slidemenu-body">
+			<div class="slidemenu-content">
+			<!-- ###menu### -->
+			<!-- ./slidemenu-content --></div>
+		<!-- ./slidemenu-body --></div>
+	<!-- ./slidemenu --></div>
+
+
+
+	<div class="main">
+		<header>
+			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
+
+			<span class="slidebutton"></span>
+
+		</header>
+
+		<nav class="breadcrumbs">
+<p>基本的な遊び方 &gt; <span class="current">操作方法</span></p>
+		</nav>
+
+		<nav class="subnav">
+<ul>
+<li><a href="Controller.html">ワイヤレスコントローラ操作</a></li>
+<li class="current"><a href="Keyboard.html">マウス・キーボード操作</a></li>
+</ul>
+		</nav>
+
+
+		<div class="contents">
+
+<nav class="subnav_sp">
+<form name="subnav">
+<select name="selectpage">
+<option value="Controller.html">ワイヤレスコントローラ操作</option>
+<option value="Keyboard.html" selected="selected">マウス・キーボード操作</option>
+</select>
+</form>
+</nav>
+
+
+
+<section id="Keyboard">
+	<header>
+	<h2>マウス・キーボード操作</h2>
+	</header>
+
+<div>
+	<h3>戦闘・探索時の基本操作</h3>
+	<div class="fig switch"><img data-src="img/fig/Keyboard010.png" data-sp="img/fig/Keyboard010s.png" alt="" /></div>
+	<div class="table t200">
+		<dl>
+			<dt><img src="img/key/e.png" alt="Eキー" width="32" height="15" /></dt>
+			<dd>タッチアクション/調べる/行動不能の味方を助ける/しがみつき</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/lclick.png" alt="左クリック" width="19" height="18" /></dt>
+			<dd>ノーマルスキル（ジョブ固有の攻撃）</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/rclick.png" alt="右クリック" width="19" height="18" /></dt>
+			<dd>ノーマルスキル（ジョブ固有の攻撃）</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/space.png" alt="Spaceキー" width="32" height="15" /></dt>
+			<dd>ジャンプ／イベントのスキップ</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/shift.png" alt="Shiftキー" width="32" height="15" /></dt>
+			<dd><img src="img/key/lclick.png" alt="左クリック" width="19" height="18" />/<img src="img/key/rclick.png" alt="右クリック" width="19" height="18" />との組み合わせでカスタムスキル</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/ctrl.png" alt="Ctrlキー" width="32" height="15" /></dt>
+			<dd><img src="img/key/lclick.png" alt="左クリック" width="19" height="18" />/<img src="img/key/rclick.png" alt="右クリック" width="19" height="18" />との組み合わせでカスタムスキル</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/f1.png" alt="F1キー" width="32" height="15" />～<img src="img/key/f12.png" alt="F12キー" width="32" height="15" /></dt>
+			<dd><a href="./MultiShortcut.html">ショートカット</a></dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/w.png" alt="Wキー" width="32" height="15" /><img src="img/key/a.png" alt="Aキー" width="32" height="15" /><img src="img/key/s.png" alt="Sキー" width="32" height="15" /><img src="img/key/d.png" alt="Dキー" width="32" height="15" /></dt>
+			<dd>移動</dd>
+		</dl>
+		<dl>
+			<dt>
+				<img src="img/key/w.png" alt="Wキー" width="32" height="15" /><img src="img/key/a.png" alt="Aキー" width="32" height="15" /><img src="img/key/s.png" alt="Sキー" width="32" height="15" /><img src="img/key/d.png" alt="Dキー" width="32" height="15" /> 2回押し
+			</dt>
+			<dd>ダッシュ</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/mousemove.png" alt="マウス移動" width="19" height="18" /></dt>
+			<dd>カメラ操作</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/wheelclick.png" alt="マウスホイールボタン" width="19" height="18" /></dt>
+			<dd>カメラリセット</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/wheelroll.png" alt="マウスホイール前後" width="19" height="18" /></dt>
+			<dd>プレイヤーからの視点距離を切替</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/esc.png" alt="Escキー" width="32" height="15" /></dt>
+			<dd>ゲームメニュー呼び出し/イベントのスキップ</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/bs.png" alt="BackSpaceキー" width="32" height="15" /></dt>
+			<dd>
+				<p>チャット操作に移る/チャット操作を終了</p>
+				<ul class="note">
+					<li>※<img src="img/key/enter.png" alt="Enterキー" width="32" height="15" />で直接文字入力が可能です。</li>
+				</ul>
+			</dd>
+		</dl>
+	</div>
+</div>
+<div>
+	<h3>敵にしがみつき時の操作</h3>
+	<div class="fig switch"><img data-src="img/fig/Keyboard020.png" data-sp="img/fig/Keyboard020s.png" alt="" /></div>
+	<p>
+		中型以上の敵に対して近づき、<img src="img/key/e.png" alt="Eキー" width="32" height="15" />を押すことでしがみつくことができます。<br />
+		しがみつき時は通常時とは異なるアクションになります。
+	</p>
+	<div class="table t200">
+		<dl>
+			<dt><img src="img/key/e.png" alt="Eキー" width="32" height="15" /></dt>
+			<dd>
+				<p>耐える</p>
+				<ul class="note">
+					<li>※押している間は耐え、離すと耐えを止めます。</li>
+				</ul>
+			</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/lclick.png" alt="左クリック" width="19" height="18" /></dt>
+			<dd>しがみつき時専用ノーマルスキル</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/rclick.png" alt="右クリック" width="19" height="18" /></dt>
+			<dd>ゆさぶる</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/space.png" alt="Spaceキー" width="32" height="15" /></dt>
+			<dd>ジャンプ離脱</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/w.png" alt="Wキー" width="32" height="15" /><img src="img/key/a.png" alt="Aキー" width="32" height="15" /><img src="img/key/s.png" alt="Sキー" width="32" height="15" /><img src="img/key/d.png" alt="Dキー" width="32" height="15" /></dt>
+			<dd>移動（上下左右）</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/mousemove.png" alt="マウス移動" width="19" height="18" /></dt>
+			<dd>カメラ操作</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/wheelclick.png" alt="マウスホイールボタン" width="19" height="18" /></dt>
+			<dd>カメラリセット</dd>
+		</dl>
+	</div>
+</div>
+<div>
+	<h3>各メニュー画面での操作</h3>
+	<div class="fig switch"><img data-src="img/fig/Keyboard030.png" data-sp="img/fig/Keyboard030s.png" alt="" /></div>
+	<div class="table t200">
+		<dl>
+			<dt><img src="img/key/e.png" alt="Eキー" width="32" height="15" /></dt>
+			<dd>決定</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/hidari.png" alt="←キー" width="32" height="15" /><img src="img/key/migi.png" alt="→キー" width="32" height="15" /></dt>
+			<dd>次ページへ送る（会話）</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/lclick.png" alt="左クリック" width="19" height="18" /></dt>
+			<dd>サブメニュー</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/esc.png" alt="Escキー" width="32" height="15" /></dt>
+			<dd>キャンセル/戻る</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/up.png" alt="PageUpキー" width="32" height="15" /><img src="img/key/down.png" alt="PageDownキー" width="32" height="15" /></dt>
+			<dd>タブの切り替え</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/ue.png" alt="↑キー" width="32" height="15" /><img src="img/key/sita.png" alt="↓キー" width="32" height="15" /><img src="img/key/hidari.png" alt="←キー" width="32" height="15" /><img src="img/key/migi.png" alt="→キー" width="32" height="15" /></dt>
+			<dd>カーソルの移動</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/bs.png" alt="BackSpaceキー" width="32" height="15" /></dt>
+			<dd>チャット操作に移る/チャット操作を終了</dd>
+		</dl>
+		<dl>
+			<dt><img src="img/key/enter.png" alt="Enterキー" width="32" height="15" /></dt>
+			<dd>
+				<p>チャット入力開始/文字確定に使います</p>
+				<ul class="note">
+					<li>※<img src="img/key/enter.png" alt="Enterキー" width="32" height="15" />で直接文字入力が可能です。</li>
+				</ul>
+			</dd>
+		</dl>
+	</div>
+</div>
+</section>
+
+		<!-- /.contents --></div>
+
+		<footer>
+			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+
+			<div class="bar"></div>
+		</footer>
+
+	<!-- /.main --></div>
+
+<div class="btn_top"></div>
+
+<!-- ./wrapper --></div>
+
+<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<title>装備｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
+	<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript">
+$(function(){
+	var data, fileName;
+	data = $.ajax({
+		type: 'GET',
+		url: 'menu.html',
+		dataType: 'html',
+		async: false
+	}).responseText;
+	$('div.slidemenu-content').html(data);
+
+	fileName = $('nav.subnav a').eq(0).attr('href');
+	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
+});
+</script>
+	<script type="text/javascript" src="js/main.js"></script>
+
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+</head>
+<body>
+
+
+
+<div class="wrapper">
+
+	<div class="slidemenu">
+		<div class="slidemenu-header">
+			<div>
+<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
+			</div>
+		</div>
+		<div class="slidemenu-body">
+			<div class="slidemenu-content">
+			<!-- ###menu### -->
+			<!-- ./slidemenu-content --></div>
+		<!-- ./slidemenu-body --></div>
+	<!-- ./slidemenu --></div>
+
+
+
+	<div class="main">
+		<header>
+			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
+
+			<span class="slidebutton"></span>
+
+		</header>
+
+		<nav class="breadcrumbs">
+<p>戦闘 &gt; <span class="current">装備</span></p>
+		</nav>
+
+		<nav class="subnav">
+<ul>
+<li class="current"><a href="Equip.html">装備とは？</a></li>
+<li><a href="Weapon.html">武器</a></li>
+<li><a href="Protector.html">防具</a></li>
+</ul>
+		</nav>
+
+
+		<div class="contents">
+
+<nav class="subnav_sp">
+<form name="subnav">
+<select name="selectpage">
+<option value="Equip.html" selected="selected">装備とは？</option>
+<option value="Weapon.html">武器</option>
+<option value="Protector.html">防具</option>
+</select>
+</form>
+</nav>
+
+
+
+<section id="Equip">
+	<header>
+	<h2>装備とは？</h2>
+	</header>
+
+<div>
+	<div class="fig"><img src="img/fig/Equip000.jpg" alt="装備とは" /></div>
+	<p>
+		ゲームメニュー“キャラクター”の“ステータス・装備”から、装備品の付け替えや詳細確認ができます。<br />
+		装備品は頭や腕、胴など部位ごとに装着でき、あなたの強さや体力に大きく影響します。
+	</p>
+	<p>
+		装備できるアイテムはジョブとレベル、性別により制限がありますので、ジョブとレベルに見合った武器や防具を身に付けることが重要です。<br />
+		各アイテムのパラメータをよく確認し、万全の装備で冒険に出かけましょう。
+	</p>
+</div>
+<div class="Caution">
+	<h3>装備重量</h3>
+	<p>
+		武器・防具には重量があり、装備している武器・防具の合計重量が一定以上になるとスタミナを消費しやすくなり、回復も遅くなってしまいます。<br />
+		逆に重量が軽い場合はスタミナ消費が少なくなり、回復も早くなります。
+	</p>
+	<div class="table">
+		<dl>
+			<dt>Very Light/Light</dt>
+			<dd>スタミナ消費縮小・回復速度加速</dd>
+		</dl>
+		<dl>
+			<dt>Middle</dt>
+			<dd>通常</dd>
+		</dl>
+		<dl>
+			<dt>Heavy/Very Heavy</dt>
+			<dd>スタミナ消費増大・回復速度遅延</dd>
+		</dl>
+	</div>
+	<p>性能とのバランスをみながら、プレイスタイルに合わせた装備を心掛けましょう。</p>
+</div>
+</section>
+
+		<!-- /.contents --></div>
+
+		<footer>
+			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+
+			<div class="bar"></div>
+		</footer>
+
+	<!-- /.main --></div>
+
+<div class="btn_top"></div>
+
+<!-- ./wrapper --></div>
+
+<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+</body>
+</html>

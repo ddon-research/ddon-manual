@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<title>覚者の成長｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
+	<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript">
+$(function(){
+	var data, fileName;
+	data = $.ajax({
+		type: 'GET',
+		url: 'menu.html',
+		dataType: 'html',
+		async: false
+	}).responseText;
+	$('div.slidemenu-content').html(data);
+
+	fileName = $('nav.subnav a').eq(0).attr('href');
+	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
+});
+</script>
+	<script type="text/javascript" src="js/main.js"></script>
+
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+</head>
+<body>
+
+
+
+<div class="wrapper">
+
+	<div class="slidemenu">
+		<div class="slidemenu-header">
+			<div>
+<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
+			</div>
+		</div>
+		<div class="slidemenu-body">
+			<div class="slidemenu-content">
+			<!-- ###menu### -->
+			<!-- ./slidemenu-content --></div>
+		<!-- ./slidemenu-body --></div>
+	<!-- ./slidemenu --></div>
+
+
+
+	<div class="main">
+		<header>
+			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
+
+			<span class="slidebutton"></span>
+
+		</header>
+
+		<nav class="breadcrumbs">
+<p>基本的な遊び方 &gt; <span class="current">覚者の成長</span></p>
+		</nav>
+
+		<nav class="subnav">
+<ul>
+<li class="current"><a href="BasicAbility.html">覚者の基本能力</a></li>
+<li><a href="LevelUp.html">レベルアップ</a></li>
+</ul>
+		</nav>
+
+
+		<div class="contents">
+
+<nav class="subnav_sp">
+<form name="subnav">
+<select name="selectpage">
+<option value="BasicAbility.html" selected="selected">覚者の基本能力</option>
+<option value="LevelUp.html">レベルアップ</option>
+</select>
+</form>
+</nav>
+
+
+
+<section id="BasicAbility">
+	<header>
+	<h2>覚者の基本能力</h2>
+	</header>
+
+<div>
+	<div class="fig"><img src="img/fig/BasicAbility000.jpg" alt="覚者の基本能力" /></div>
+	<div class="table">
+		<dl>
+			<dt>体力(HP)</dt>
+			<dd>
+				<p>敵の攻撃を受けると減少し、アイテムや治癒の魔法で回復できます。</p>
+				<ul class="note">
+					<li>※0になると行動不能（または死亡状態）になります。</li>
+				</ul>
+			</dd>
+		</dl>
+		<dl>
+			<dt>スタミナ(ST)</dt>
+			<dd>
+				<p>激しいアクションにより消費し、アクションを控えると自然回復します。</p>
+				<ul class="note">
+					<li>0になると、息切れを起こしスキが発生します。</li>
+				</ul>
+			</dd>
+		</dl>
+		<dl>
+			<dt>レベル(ジョブレベル)</dt>
+			<dd>
+				<p>
+					上がることでステータスが上昇し、使える戦技や装備が増えます。<br />
+					また、特定のクエスト受注条件などにもなります。
+				</p>
+			</dd>
+		</dl>
+		<dl>
+			<dt>筋力</dt>
+			<dd><p>キャラクター自身の力の強さです。高いほど敵に与える物理ダメージが大きくなります。</p></dd>
+		</dl>
+		<dl>
+			<dt>物理攻撃力</dt>
+			<dd><p>武器の物理的な強さです。高いほど敵に与える物理ダメージが大きくなります。</p></dd>
+		</dl>
+		<dl>
+			<dt>物理防御力</dt>
+			<dd><p>高いほど敵から受けた物理ダメージが軽減されます。</p></dd>
+		</dl>
+		<dl>
+			<dt>魔力</dt>
+			<dd><p>キャラクター自身の魔力の強さです。魔法における能力の高さに関わります。</p></dd>
+		</dl>
+		<dl>
+			<dt>魔法攻撃力</dt>
+			<dd><p>武器の持つ魔力の強さです。魔法における能力の高さに関わります。</p></dd>
+		</dl>
+		<dl>
+			<dt>魔法防御力</dt>
+			<dd><p>高いほど敵から受けた魔法・属性ダメージが軽減されます。</p></dd>
+		</dl>
+		<dl>
+			<dt>吹き飛ばし力</dt>
+			<dd><p>敵をのけぞらせたり、吹き飛ばす力の強さです。高いほどダウンを奪いやすくなります。</p></dd>
+		</dl>
+		<dl>
+			<dt>チャンス攻力</dt>
+			<dd><p>大型敵などの体勢を崩す、チャンスを生みやすくする力です。</p></dd>
+		</dl>
+		<dl>
+			<dt>疲労攻力</dt>
+			<dd><p>敵を疲れさせる力です。怒った大型敵の“敵スタミナ”ゲージを奪いやすくなります。</p></dd>
+		</dl>
+		<dl>
+			<dt>気絶攻力</dt>
+			<dd><p>敵を気絶させやすくする力です。</p></dd>
+		</dl>
+		<dl>
+			<dt>耐久力</dt>
+			<dd><p>敵からの攻撃に耐える力です。高いほどのけぞったり吹き飛ばされにくくなります。</p></dd>
+		</dl>
+		<dl>
+			<dt>生命治癒力</dt>
+			<dd><p>高いほど魔法で回復可能な最大体力（治癒上限値）が維持されます。</p></dd>
+		</dl>
+		<dl>
+			<dt>盾ガード値</dt>
+			<dd>
+				<p>敵の攻撃を盾で受ける力です。高いほど吹き飛ばし力の強い敵の攻撃を受けられるようになります。</p>
+				<ul class="note">
+					<li>※ファイター、シールドセージなど一部ジョブ用の、盾が持つ装備側性能値です。</li>
+				</ul>
+			</dd>
+		</dl>
+		<dl>
+			<dt>フォース蓄積上限</dt>
+			<dd>
+				<p>大盾で受けた敵の攻撃を、フォースに転化し溜めておけるゲージの量です。1000でゲージ１本分に相当します。</p>
+				<ul class="note">
+					<li>※シールドセージ専用の、大盾が持つ装備側性能値です。</li>
+				</ul>
+			</dd>
+		</dl>
+	</div>
+</div>
+<div class="Topic">
+	<h3>レベルによる制限</h3>
+	<p>
+		一部のクエストでは一定以上のレベルに達しないと受注できないものが存在します。<br />
+		また、装備品にも装備可能レベルが設定されており、条件を満たさないと装備することができません。
+	</p>
+</div>
+<div>
+	<h3>ジョブ</h3>
+	<div class="fig"><img src="img/fig/BasicAbility010.jpg" alt="ジョブ" /></div>
+	<p>
+		覚者は必ずいずれかのジョブに就いて冒険をすることになります。<br />
+		いくつかの能力やポイントはジョブ毎に経験を積んでいくことになるので注意しましょう。<br />
+		また、転職は神殿のアーチボルトに話しかけることで自由に行なうことができます。<br />
+		プレイに応じていろんなジョブを試してみましょう。
+	</p>
+	<div class="Topic">
+		<h3>スキルとアビリティ</h3>
+		<p>
+			それぞれのジョブでは、ジョブポイントと引き換えにスキルやアビリティを習得することができます。<br />
+			また、スキルとアビリティにはそれぞれレベルが存在し、ジョブポイントと引き換えにレベルアップさせていくことができます。
+		</p>
+		<p>
+			まずは神殿のアーチボルトや各拠点の戦技補佐のもとを訪れてみましょう。
+		</p>
+	</div>
+	<ul class="reference">
+		<li><a href="./Job.html">ジョブについて</a></li>
+	</ul>
+</div>
+</section>
+
+		<!-- /.contents --></div>
+
+		<footer>
+			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+
+			<div class="bar"></div>
+		</footer>
+
+	<!-- /.main --></div>
+
+<div class="btn_top"></div>
+
+<!-- ./wrapper --></div>
+
+<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+</body>
+</html>

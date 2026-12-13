@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<title>ゲームの始め方｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
+	<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript">
+$(function(){
+	var data, fileName;
+	data = $.ajax({
+		type: 'GET',
+		url: 'menu.html',
+		dataType: 'html',
+		async: false
+	}).responseText;
+	$('div.slidemenu-content').html(data);
+
+	fileName = $('nav.subnav a').eq(0).attr('href');
+	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
+});
+</script>
+	<script type="text/javascript" src="js/main.js"></script>
+
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+</head>
+<body>
+
+
+
+<div class="wrapper">
+
+	<div class="slidemenu">
+		<div class="slidemenu-header">
+			<div>
+<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
+			</div>
+		</div>
+		<div class="slidemenu-body">
+			<div class="slidemenu-content">
+			<!-- ###menu### -->
+			<!-- ./slidemenu-content --></div>
+		<!-- ./slidemenu-body --></div>
+	<!-- ./slidemenu --></div>
+
+
+
+	<div class="main">
+		<header>
+			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
+
+			<span class="slidebutton"></span>
+
+		</header>
+
+		<nav class="breadcrumbs">
+<p>基本的な遊び方 &gt; <span class="current">ゲームの始め方</span></p>
+		</nav>
+
+		<nav class="subnav">
+<ul>
+<li><a href="TitleScreen.html">タイトル画面</a></li>
+<li><a href="CharacterCreate.html">キャラクターの新規作成/選択/削除</a></li>
+<li><a href="PlayerEdit.html">プレイヤーエディット</a></li>
+<li><a href="WorldLobbySelect.html">ワールド・ロビーを選択</a></li>
+<li class="current"><a href="ExitGame.html">ゲームを終了する</a></li>
+</ul>
+		</nav>
+
+
+		<div class="contents">
+
+<nav class="subnav_sp">
+<form name="subnav">
+<select name="selectpage">
+<option value="TitleScreen.html">タイトル画面</option>
+<option value="CharacterCreate.html">キャラクターの新規作成/選択/削除</option>
+<option value="PlayerEdit.html">プレイヤーエディット</option>
+<option value="WorldLobbySelect.html">ワールド・ロビーを選択</option>
+<option value="ExitGame.html" selected="selected">ゲームを終了する</option>
+</select>
+</form>
+</nav>
+
+
+
+<section id="ExitGame">
+	<header>
+	<h2>ゲームを終了する</h2>
+	</header>
+
+<div>
+<div class="fig"><img src="img/fig/ExitGame000.jpg" alt="ゲームを終了する" /></div>
+<p>ゲームを終了するにはゲームメニューの「オプション」から「ゲーム中断」を選択します。</p>
+<ul class="note">
+    <li>※再開時は最後に居た場所ではなく、白竜神殿&ldquo;中央広場&rdquo;からスタートします。</li>
+</ul>
+<div class="table"><dl> 			<dt>タイトルに戻る</dt> 			<dd>進行状況が自動的に保存され、タイトル画面へ戻ります。</dd> 		</dl> 		<dl> 			<dt>ログアウトしてランチャーに戻る</dt> 			<dd>進行状況が自動的に保存され、ランチャー画面へ戻ります。</dd> 		</dl> 		<dl> 			<dt>戻る</dt> 			<dd>ゲームメニューへ戻ります。</dd> 		</dl></div>
+</div>
+</section>
+
+		<!-- /.contents --></div>
+
+		<footer>
+			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+
+			<div class="bar"></div>
+		</footer>
+
+	<!-- /.main --></div>
+
+<div class="btn_top"></div>
+
+<!-- ./wrapper --></div>
+
+<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+</body>
+</html>

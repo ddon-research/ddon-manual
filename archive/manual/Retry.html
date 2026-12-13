@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<title>冒険中のリトライ｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
+	<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript">
+$(function(){
+	var data, fileName;
+	data = $.ajax({
+		type: 'GET',
+		url: 'menu.html',
+		dataType: 'html',
+		async: false
+	}).responseText;
+	$('div.slidemenu-content').html(data);
+
+	fileName = $('nav.subnav a').eq(0).attr('href');
+	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
+});
+</script>
+	<script type="text/javascript" src="js/main.js"></script>
+
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+</head>
+<body>
+
+
+
+<div class="wrapper">
+
+	<div class="slidemenu">
+		<div class="slidemenu-header">
+			<div>
+<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
+			</div>
+		</div>
+		<div class="slidemenu-body">
+			<div class="slidemenu-content">
+			<!-- ###menu### -->
+			<!-- ./slidemenu-content --></div>
+		<!-- ./slidemenu-body --></div>
+	<!-- ./slidemenu --></div>
+
+
+
+	<div class="main">
+		<header>
+			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
+
+			<span class="slidebutton"></span>
+
+		</header>
+
+		<nav class="breadcrumbs">
+<p>基本的な遊び方 &gt; <span class="current">冒険中のリトライ</span></p>
+		</nav>
+
+		<nav class="subnav">
+<ul>
+<li class="current"><a href="Retry.html">リトライ方法とその種類</a></li>
+</ul>
+		</nav>
+
+
+		<div class="contents">
+
+<nav class="subnav_sp">
+<form name="subnav">
+<select name="selectpage">
+<option value="Retry.html" selected="selected">リトライ方法とその種類</option>
+</select>
+</form>
+</nav>
+
+
+
+<section id="Retry">
+	<header>
+	<h2>リトライ方法とその種類</h2>
+	</header>
+
+<div>
+	<div class="fig"><img src="img/fig/Retry000.jpg" alt="リトライ方法とその種類" /></div>
+	<p>
+		冒険中、プレイヤーの体力がゼロになると、その場に崩れ伏して“行動不能”となります。<br />
+		その場合、下記の手段で復帰することができます。
+	</p>
+</div>
+<div class="table t200">
+	<dl>
+		<dt>仲間に助け起こしてもらう</dt>
+		<dd>
+			“行動不能”になった場合、一定時間内であれば、パーティー内の覚者に助け起こしてもらうことで、その場復帰が可能です。
+			<ul class="note">
+				<li>※覚者はポーンを助け起こせますが、ポーンは覚者を助け起こすことができません。</li>
+			</ul>
+		</dd>
+	</dl>
+	<dl>
+		<dt>仲間を助け起こす</dt>
+		<dd>
+			“行動不能”に陥ったパーティーメンバーに対して近づき、〔 <img src="img/ctrl/maru.png" alt="○" width="24" height="24" class="FLT_PS" />｜<img src="img/key/e.png" alt="Eキー" width="32" height="15" /> 〕を押すことで助け起こしを開始します。<br />
+			助け起こしには一定時間かかりますが、複数人で行なうことで素早く助け起こすことができます。<br />
+			行動不能のメンバー位置はミニマップに表示されます。
+		</dd>
+	</dl>
+</div>
+<div id="SoloPlay">
+	<h3>１人プレイ時／助け起こしが間に合わなかったら</h3>
+	<div class="fig"><div class="fig"><img src="img/fig/Retry010.jpg" alt="１人プレイ時／助け起こしが間に合わなかったら" /></div></div>
+	<p>
+		１人プレイ時やポーンとのプレイ時、または助け起こしが間に合わなった場合は、復活力を使う／黄金石を使う／拠点に戻る のいずれかを選択しリトライすることになります。
+	</p>
+	<div class="table">
+		<dl>
+			<dt>復活力を使う</dt>
+			<dd>
+				復活力を消費することで、体力全快でその場復活することができます。
+			</dd>
+		</dl>
+		<dl>
+			<dt>黄金石を使う</dt>
+			<dd>
+				黄金石を1個消費して体力全快でその場復活することができます。<br />
+				黄金石で起き上がった場合は“強化”の効果が付与されます。
+			</dd>
+		</dl>
+		<dl>
+			<dt>拠点に戻る</dt>
+			<dd>
+				“拠点に戻る”を選択した場合、表示されている拠点で復活することができます。<br />
+				ただし、“弱化”の状態異常となり、基本能力が一定時間低くなってしまいます。<br />
+				また、何も選択せずに一定時間経過すると自動的に“拠点に戻る”が選択されますので注意しましょう。
+			</dd>
+		</dl>
+	</div>
+</div>
+<div id="Resurrection">
+	<h3>復活力</h3>
+	<div class="table">
+		<dl>
+			<dt>復活力の回復</dt>
+			<dd>
+				復活力は白竜神殿に居るオフィリアから受け取ることができます。<br />
+				受け取れるのは1日1回、最大3つまでとなっています。
+				<ul class="note">
+					<li>※その日の授与分は毎日、現実時間（日本時間）正午12:00にリセットされ、再び受け取れるようになります。</li>
+				</ul>
+			</dd>
+		</dl>
+		<dl>
+			<dt>復活力回復制限の解除</dt>
+			<dd>“オプションコース”に加入することで、1日1回の回数制限が解除され、何度でも回復可能になります。</dd>
+		</dl>
+	</div>
+</div>
+</section>
+
+		<!-- /.contents --></div>
+
+		<footer>
+			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+
+			<div class="bar"></div>
+		</footer>
+
+	<!-- /.main --></div>
+
+<div class="btn_top"></div>
+
+<!-- ./wrapper --></div>
+
+<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+</body>
+</html>

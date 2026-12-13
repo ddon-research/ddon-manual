@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<title>チュートリアル｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
+	<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript">
+$(function(){
+	var data, fileName;
+	data = $.ajax({
+		type: 'GET',
+		url: 'menu.html',
+		dataType: 'html',
+		async: false
+	}).responseText;
+	$('div.slidemenu-content').html(data);
+
+	fileName = $('nav.subnav a').eq(0).attr('href');
+	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
+});
+</script>
+	<script type="text/javascript" src="js/main.js"></script>
+
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+</head>
+<body>
+
+
+
+<div class="wrapper">
+
+	<div class="slidemenu">
+		<div class="slidemenu-header">
+			<div>
+<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
+			</div>
+		</div>
+		<div class="slidemenu-body">
+			<div class="slidemenu-content">
+			<!-- ###menu### -->
+			<!-- ./slidemenu-content --></div>
+		<!-- ./slidemenu-body --></div>
+	<!-- ./slidemenu --></div>
+
+
+
+	<div class="main">
+		<header>
+			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
+
+			<span class="slidebutton"></span>
+
+		</header>
+
+		<nav class="breadcrumbs">
+<p>基本的な遊び方 &gt; <span class="current">チュートリアル</span></p>
+		</nav>
+
+		<nav class="subnav">
+<ul>
+<li class="current"><a href="TutorialGuide.html">チュートリアルガイド</a></li>
+</ul>
+		</nav>
+
+
+		<div class="contents">
+
+<nav class="subnav_sp">
+<form name="subnav">
+<select name="selectpage">
+<option value="TutorialGuide.html" selected="selected">チュートリアルガイド</option>
+</select>
+</form>
+</nav>
+
+
+
+<section id="TutorialGuide">
+	<header>
+	<h2>チュートリアルガイド</h2>
+	</header>
+
+<div>
+	<div class="fig"><img src="img/fig/TutorialGuide000.jpg" alt="チュートリアルガイド" /></div>
+	<p>
+		ゲームを進行していくと、チュートリアルガイドが解放されていきます。<br />
+		チュートリアルガイドには解放されたタイミングでの基本的な操作や遊び方が記されており、読むことでゲームの遊び方を自然と覚えていくことができます。<br />
+		内容を確認して効率よくプレイを進めましょう。
+	</p>
+</div>
+<div>
+	<h3>ポップアップから確認</h3>
+	<div class="fig"><img src="img/fig/TutorialGuide010.jpg" alt="ポップアップから確認" /></div>
+	<p>
+		画面中央にチュートリアルガイド解放のメッセージが表示されたら、〔 <img src="img/ctrl/start.png" alt="START" width="26" height="15" class="FLT_PS3" /><img src="img/ctrl/option.png" alt="OPTION" width="24" height="24" class="FLT_PS4" />｜<img src="img/key/esc.png" alt="Escキー" width="32" height="15" /> 〕で開きましょう。
+	</p>
+</div>
+<div>	
+	<h3>後から確認</h3>
+	<div class="fig"><img src="img/fig/TutorialGuide020.jpg" alt="後から確認" /></div>
+	<ol>
+		<li>ゲームメニューのワールドからチュートリアルガイドを選択します。</li>
+		<li>チュートリアルガイド一覧が開き、ジャンル別にこれまでに解放されたガイドを確認することができます。</li>
+	</ol>
+</div>
+</section>
+
+		<!-- /.contents --></div>
+
+		<footer>
+			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+
+			<div class="bar"></div>
+		</footer>
+
+	<!-- /.main --></div>
+
+<div class="btn_top"></div>
+
+<!-- ./wrapper --></div>
+
+<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+</body>
+</html>

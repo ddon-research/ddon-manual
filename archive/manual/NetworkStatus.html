@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<title>コミュニケーション｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
+	<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript">
+$(function(){
+	var data, fileName;
+	data = $.ajax({
+		type: 'GET',
+		url: 'menu.html',
+		dataType: 'html',
+		async: false
+	}).responseText;
+	$('div.slidemenu-content').html(data);
+
+	fileName = $('nav.subnav a').eq(0).attr('href');
+	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
+});
+</script>
+	<script type="text/javascript" src="js/main.js"></script>
+
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+</head>
+<body>
+
+
+
+<div class="wrapper">
+
+	<div class="slidemenu">
+		<div class="slidemenu-header">
+			<div>
+<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
+			</div>
+		</div>
+		<div class="slidemenu-body">
+			<div class="slidemenu-content">
+			<!-- ###menu### -->
+			<!-- ./slidemenu-content --></div>
+		<!-- ./slidemenu-body --></div>
+	<!-- ./slidemenu --></div>
+
+
+
+	<div class="main">
+		<header>
+			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
+
+			<span class="slidebutton"></span>
+
+		</header>
+
+		<nav class="breadcrumbs">
+<p>パーティープレイ &gt; <span class="current">コミュニケーション</span></p>
+		</nav>
+
+		<nav class="subnav">
+<ul>
+<li><a href="Chat.html">チャット</a></li>
+<li><a href="Emote.html">エモート</a></li>
+<li class="current"><a href="NetworkStatus.html">ネットワークステータス</a></li>
+<li><a href="Profile.html">覚者プロフィール</a></li>
+<li><a href="GroupChat.html">グループチャット</a></li>
+</ul>
+		</nav>
+
+
+		<div class="contents">
+
+<nav class="subnav_sp">
+<form name="subnav">
+<select name="selectpage">
+<option value="Chat.html">チャット</option>
+<option value="Emote.html">エモート</option>
+<option value="NetworkStatus.html" selected="selected">ネットワークステータス</option>
+<option value="Profile.html">覚者プロフィール</option>
+<option value="GroupChat.html">グループチャット</option>
+</select>
+</form>
+</nav>
+
+
+
+<section id="NetworkStatus">
+	<header>
+	<h2>ネットワークステータス</h2>
+	</header>
+
+<div>
+<p>ネットワークステータスは、プレイヤーの状況を各種アイコンで他のプレイヤーに知らせる仕組みです。<br />
+他のプレイヤーに表示したいステータスは、ゲームメニュー&ldquo;オプション&rdquo;の&ldquo;ゲーム設定&rdquo;で「オンライン」「オフライン」「離席中」「取り込み中」の中から選択することができます。</p>
+<p>また、それ以外のステータスは、プレイヤーが置かれている状況により自動で変化します。</p>
+</div>
+<div>
+<h3>ステータス一覧</h3>
+<div>
+<h4>プレイヤーのステータス一覧</h4>
+<div class="table t240"><dl> 				<dt><img src="img/status/online.png" alt="オンライン" width="24" height="24" /> オンライン</dt> 				<dd>オンライン状態の時に表示されます。</dd> 			</dl> 			<dl> 				<dt><img src="img/status/offline.png" alt="オフライン" width="24" height="24" /> オフライン</dt> 				<dd> 					オフライン状態の時に表示されます。<br />
+<ul class="note">
+    <li>※オンライン状態の場合でも、任意に設定することができます。</li>
+</ul>
+</dd> 			</dl> 			<dl> 				<dt><img src="img/status/away.png" alt="離席中" width="24" height="24" /> 離席中</dt> 				<dd> 					任意に設定した場合のみ表示されるステータスです。 				</dd> 			</dl> 			<dl> 				<dt><img src="img/status/busy.png" alt="取り込み中" width="24" height="24" /> 取り込み中</dt> 				<dd>任意に設定した場合のみ表示されるステータスです。</dd> 			</dl> 			<dl> 				<dt><img src="img/status/entryBoard.png" alt="エントリーボード登録中" width="24" height="24" /> エントリーボード登録中</dt> 				<dd>エントリーボードに登録している状態です。</dd> 			</dl> 			<dl> 				<dt><img src="img/status/facility.png" alt="イベント中" width="24" height="24" /> イベント中</dt> 				<dd>イベントシーン中の状態です。</dd> 			</dl> 			<dl> 				<dt><img src="img/status/contents.png" alt="コンテンツ中" width="24" height="24" /> コンテンツ中</dt> 				<dd>グランドミッションなど、特定のコンテンツに参加している時に表示されます。</dd> 			</dl> 			<dl> 				<dt><img src="img/status/leader.png" alt="パーティー参加中（リーダー）" width="24" height="24" /> パーティー参加中（リーダー）</dt> 				<dd>パーティーリーダーとしてパーティーに参加している状態です。</dd> 			</dl> 			<dl> 				<dt><img src="img/status/party.png" alt="パーティー参加中（メンバー）" width="24" height="24" /> パーティー参加中（メンバー）</dt> 				<dd>パーティーメンバーとしてパーティーに参加している状態です。</dd> 			</dl></div>
+</div>
+<div>
+<h4>ポーンのステータス一覧</h4>
+<div class="table t240"><dl> 				<dt>待機中</dt> 				<dd>パーティーに参加していない状態です。</dd> 			</dl> 			<dl> 				<dt>パーティー中</dt> 				<dd>パーティーに参加している状態です。</dd> 			</dl> 			<dl> 				<dt>ロスト中</dt> 				<dd>死亡後、救助できず&ldquo;異界の狭間&rdquo;に送られて一切の呼び出しができない状態です。</dd> 			</dl></div>
+<ul class="note">
+    <li>※ゲームメニューから確認できるポーンのステータスにはアイコン表示がありません。</li>
+</ul>
+</div>
+</div>
+</section>
+
+		<!-- /.contents --></div>
+
+		<footer>
+			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+
+			<div class="bar"></div>
+		</footer>
+
+	<!-- /.main --></div>
+
+<div class="btn_top"></div>
+
+<!-- ./wrapper --></div>
+
+<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+</body>
+</html>

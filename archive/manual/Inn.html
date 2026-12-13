@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<title>ロビー紹介｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
+	<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript">
+$(function(){
+	var data, fileName;
+	data = $.ajax({
+		type: 'GET',
+		url: 'menu.html',
+		dataType: 'html',
+		async: false
+	}).responseText;
+	$('div.slidemenu-content').html(data);
+
+	fileName = $('nav.subnav a').eq(0).attr('href');
+	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
+});
+</script>
+	<script type="text/javascript" src="js/main.js"></script>
+
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+</head>
+<body>
+
+
+
+<div class="wrapper">
+
+	<div class="slidemenu">
+		<div class="slidemenu-header">
+			<div>
+<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
+			</div>
+		</div>
+		<div class="slidemenu-body">
+			<div class="slidemenu-content">
+			<!-- ###menu### -->
+			<!-- ./slidemenu-content --></div>
+		<!-- ./slidemenu-body --></div>
+	<!-- ./slidemenu --></div>
+
+
+
+	<div class="main">
+		<header>
+			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
+
+			<span class="slidebutton"></span>
+
+		</header>
+
+		<nav class="breadcrumbs">
+<p>冒険 &gt; <span class="current">ロビー紹介</span></p>
+		</nav>
+
+		<nav class="subnav">
+<ul>
+<li><a href="Temple.html">白竜神殿レーゼ</a></li>
+<li><a href="Chamber.html">謁見の間</a></li>
+<li><a href="Square.html">中央広場</a></li>
+<li><a href="Shop.html">商店区</a></li>
+<li class="current"><a href="Inn.html">宿場区</a></li>
+</ul>
+		</nav>
+
+
+		<div class="contents">
+
+<nav class="subnav_sp">
+<form name="subnav">
+<select name="selectpage">
+<option value="Temple.html">白竜神殿レーゼ</option>
+<option value="Chamber.html">謁見の間</option>
+<option value="Square.html">中央広場</option>
+<option value="Shop.html">商店区</option>
+<option value="Inn.html" selected="selected">宿場区</option>
+</select>
+</form>
+</nav>
+
+
+
+<section id="Inn">
+	<header>
+	<h2>宿場区</h2>
+	</header>
+
+<div>
+	<h3>宿</h3>
+	<div class="fig"><img src="img/fig/Inn010.jpg" alt="宿" /></div>
+	<p>
+		休息すると、傷ついた体を癒すことができる施設です。<br />
+		体力やスタミナは最大値まで回復し、状態異常も解消します。<br />
+		拠点によって宿泊費は異なります。<br />
+		また、死亡状態になった後、拠点から再出発した時におこる状態異常“弱化”の治療もすることができます。
+	</p>
+	<p>
+		オプションコース加入によりいつでも無料で利用できるようになります。
+	</p>
+</div>
+<div id="Assistant">
+	<h3>転職・戦技補佐</h3>
+	<div class="fig"><img src="img/fig/Inn020.jpg" alt="戦技補佐・転職" /></div>
+	<p>
+		他のジョブへの転職と、スキル・アビリティの習得・装備を行ってくれる人物です。
+	</p>
+	<p>
+		“ジョブポイント”を支払うことで、レベルに応じた“スキル”や“アビリティ”を身につけることができます。<br />
+		レベルアップした時は、新しく使える技がないか見に行くといいでしょう。
+	</p>
+	<p>
+		また、今のジョブが不向きだなと感じた場合も、他のジョブにすぐに転職できます。
+	</p>
+</div>
+<div id="Harbor">
+	<h3>港洞</h3>
+	<div class="fig"><img src="img/fig/Inn040.jpg" alt="港洞" /></div>
+	<p>
+		海洋任務のための“洋撃船”が停泊している港です。<br />
+		外洋の島々へ向かう玄関でもあります。
+	</p>
+</div>
+</section>
+
+		<!-- /.contents --></div>
+
+		<footer>
+			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+
+			<div class="bar"></div>
+		</footer>
+
+	<!-- /.main --></div>
+
+<div class="btn_top"></div>
+
+<!-- ./wrapper --></div>
+
+<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+</body>
+</html>

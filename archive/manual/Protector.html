@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<title>装備｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
+	<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript">
+$(function(){
+	var data, fileName;
+	data = $.ajax({
+		type: 'GET',
+		url: 'menu.html',
+		dataType: 'html',
+		async: false
+	}).responseText;
+	$('div.slidemenu-content').html(data);
+
+	fileName = $('nav.subnav a').eq(0).attr('href');
+	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
+});
+</script>
+	<script type="text/javascript" src="js/main.js"></script>
+
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+</head>
+<body>
+
+
+
+<div class="wrapper">
+
+	<div class="slidemenu">
+		<div class="slidemenu-header">
+			<div>
+<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
+			</div>
+		</div>
+		<div class="slidemenu-body">
+			<div class="slidemenu-content">
+			<!-- ###menu### -->
+			<!-- ./slidemenu-content --></div>
+		<!-- ./slidemenu-body --></div>
+	<!-- ./slidemenu --></div>
+
+
+
+	<div class="main">
+		<header>
+			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
+
+			<span class="slidebutton"></span>
+
+		</header>
+
+		<nav class="breadcrumbs">
+<p>戦闘 &gt; <span class="current">装備</span></p>
+		</nav>
+
+		<nav class="subnav">
+<ul>
+<li><a href="Equip.html">装備とは？</a></li>
+<li><a href="Weapon.html">武器</a></li>
+<li class="current"><a href="Protector.html">防具</a></li>
+</ul>
+		</nav>
+
+
+		<div class="contents">
+
+<nav class="subnav_sp">
+<form name="subnav">
+<select name="selectpage">
+<option value="Equip.html">装備とは？</option>
+<option value="Weapon.html">武器</option>
+<option value="Protector.html" selected="selected">防具</option>
+</select>
+</form>
+</nav>
+
+
+
+<section id="Protector">
+	<header>
+	<h2>防具</h2>
+	</header>
+
+<div>
+	<div class="fig"><img src="img/fig/Protector000.jpg" alt="防具" /></div>
+	<p>
+		防具を装備することで、【物理防御力】、【魔法防御力】、【耐久力】などが上昇します。<br />
+		また、部位によって他のパラメータも上昇するほか、性能面だけではなく見た目も大きく変化するので、自分だけの組み合わせを探してみましょう。
+	</p>
+	<div class="table">
+		<dl>
+			<dt>頭防具</dt>
+			<dd>頭に装備する、兜や帽子などの防具です。</dd>
+		</dl>
+		<dl>
+			<dt>胴アーマー</dt>
+			<dd>
+				<p>胴に装備する、鎧やコートなどの防具です。</p>
+				<ul class="note">
+					<li>※【最大体力】も上昇します。</li>
+				</ul>
+			</dd>
+		</dl>
+		<dl>
+			<dt>腕防具</dt>
+			<dd>腕に装備する、篭手や腕輪などの防具です。</dd>
+		</dl>
+		<dl>
+			<dt>脚アーマー</dt>
+			<dd>
+				<p>脚に装備する、鎧やブーツなどの防具です。</p>
+				<ul class="note">
+					<li>※【最大スタミナ】も上昇します。</li>
+				</ul>
+			</dd>
+		</dl>
+		<dl>
+			<dt>胴ウェア</dt>
+			<dd>
+				<p>胴に装備する、鎧やコートなどの下に着込む防具です。</p>
+				<ul class="note">
+					<li>※【最大体力】も上昇します。</li>
+				</ul>
+			</dd>
+		</dl>
+		<dl>
+			<dt>脚ウェア</dt>
+			<dd>
+				<p>脚に装備する、鎧やブーツなどの下に着込む防具です。</p>
+				<ul class="note">
+					<li>※【最大スタミナ】も上昇します。</li>
+				</ul>
+			</dd>
+		</dl>
+		<dl>
+			<dt>オーバーウェア</dt>
+			<dd>
+				<p>マントなどの防具です。</p>
+				<ul class="note">
+					<li>※装備の強化により、【最大体力】／【最大スタミナ】も上昇します。</li>
+				</ul>
+			</dd>
+		</dl>
+		<dl>
+			<dt>ジュエリー</dt>
+			<dd>
+				<p>指輪やイヤリングなどの防具です。</p>
+				<ul class="note">
+					<li>※各種パラメータや属性／状態異常耐性など、ジュエリーにより異なります。</li>
+				</ul>
+			</dd>
+		</dl>
+		<dl>
+			<dt>ランタン</dt>
+			<dd>
+				腰に装着する照明器具です。<br />
+				種類によって見た目だけでなく、燃費などが異なります。<br />
+				<ul class="note">
+					<li>※点火には使用アイテムの“ランタン火種”を使用します。また、時関経過や状態異常“水濡れ”、ランタンを装備から外すことにより消灯します。</li>
+				</ul>
+			</dd>
+		</dl>
+	</div>
+	<ul class="note">
+		<li>※また、中には上記以外のパラメータや特性を持つ装備も存在します。</li>
+	</ul>
+	<div class="Caution">
+		<h3>装備制限</h3>
+		<p>
+			武器同様、防具にも装備できるジョブ/レベルが定められています。<br />
+			また一部の防具では、性別により装備制限を受ける場合があります。
+		</p>
+		<p>
+			これらの情報は“アイテム詳細ウィンドウ”に表示されるため、防具購入時や装備変更時に確認するようにしましょう。
+		</p>
+	</div>
+</div>
+</section>
+
+		<!-- /.contents --></div>
+
+		<footer>
+			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+
+			<div class="bar"></div>
+		</footer>
+
+	<!-- /.main --></div>
+
+<div class="btn_top"></div>
+
+<!-- ./wrapper --></div>
+
+<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+</body>
+</html>

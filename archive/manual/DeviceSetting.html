@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<title>ゲームメニュー｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
+	<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript">
+$(function(){
+	var data, fileName;
+	data = $.ajax({
+		type: 'GET',
+		url: 'menu.html',
+		dataType: 'html',
+		async: false
+	}).responseText;
+	$('div.slidemenu-content').html(data);
+
+	fileName = $('nav.subnav a').eq(0).attr('href');
+	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
+});
+</script>
+	<script type="text/javascript" src="js/main.js"></script>
+
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+</head>
+<body>
+
+
+
+<div class="wrapper">
+
+	<div class="slidemenu">
+		<div class="slidemenu-header">
+			<div>
+<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
+			</div>
+		</div>
+		<div class="slidemenu-body">
+			<div class="slidemenu-content">
+			<!-- ###menu### -->
+			<!-- ./slidemenu-content --></div>
+		<!-- ./slidemenu-body --></div>
+	<!-- ./slidemenu --></div>
+
+
+
+	<div class="main">
+		<header>
+			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
+
+			<span class="slidebutton"></span>
+
+		</header>
+
+		<nav class="breadcrumbs">
+<p>基本的な遊び方 &gt; <span class="current">ゲームメニュー</span></p>
+		</nav>
+
+		<nav class="subnav">
+<ul>
+<li><a href="GameMenu.html">ゲームメニュー</a></li>
+<li class="current"><a href="DeviceSetting.html">デバイス設定</a></li>
+<li><a href="GameSetting.html">ゲーム設定</a></li>
+</ul>
+		</nav>
+
+
+		<div class="contents">
+
+<nav class="subnav_sp">
+<form name="subnav">
+<select name="selectpage">
+<option value="GameMenu.html">ゲームメニュー</option>
+<option value="DeviceSetting.html" selected="selected">デバイス設定</option>
+<option value="GameSetting.html">ゲーム設定</option>
+</select>
+</form>
+</nav>
+
+
+
+<section id="DeviceSetting">
+	<header>
+	<h2>デバイス設定</h2>
+	</header>
+
+<div>
+	<div class="fig"><img src="img/fig/DeviceSetting000.jpg" alt="デバイス設定" /></div>
+	<div class="table">
+		<dl>
+			<dt>ディスプレイ設定</dt>
+			<dd><p class="FLT_PS3">ガンマ補正の設定を変更できます。</p><p class="FLT_PS4 FLT_Windows">解像度やガンマ補正など、ディスプレイに関わる設定を変更できます。</p></dd>
+		</dl>
+		<dl>
+			<dt>サウンド設定</dt>
+			<dd>サウンドの音量設定を変更できます。</dd>
+		</dl>
+		<dl>
+			<dt>入力機器設定</dt>
+			<dd><span class="FLT_PS">ワイヤレスコントローラ</span><span class="FLT_Windows">パッド</span>/マウス・キーボードの設定を変更できます。</dd>
+		</dl>
+	</div>
+</div>
+</section>
+
+		<!-- /.contents --></div>
+
+		<footer>
+			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+
+			<div class="bar"></div>
+		</footer>
+
+	<!-- /.main --></div>
+
+<div class="btn_top"></div>
+
+<!-- ./wrapper --></div>
+
+<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+</body>
+</html>

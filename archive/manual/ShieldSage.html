@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<title>ジョブ｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
+	<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript">
+$(function(){
+	var data, fileName;
+	data = $.ajax({
+		type: 'GET',
+		url: 'menu.html',
+		dataType: 'html',
+		async: false
+	}).responseText;
+	$('div.slidemenu-content').html(data);
+
+	fileName = $('nav.subnav a').eq(0).attr('href');
+	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
+});
+</script>
+	<script type="text/javascript" src="js/main.js"></script>
+
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+</head>
+<body>
+
+
+
+<div class="wrapper">
+
+	<div class="slidemenu">
+		<div class="slidemenu-header">
+			<div>
+<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
+			</div>
+		</div>
+		<div class="slidemenu-body">
+			<div class="slidemenu-content">
+			<!-- ###menu### -->
+			<!-- ./slidemenu-content --></div>
+		<!-- ./slidemenu-body --></div>
+	<!-- ./slidemenu --></div>
+
+
+
+	<div class="main">
+		<header>
+			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
+
+			<span class="slidebutton"></span>
+
+		</header>
+
+		<nav class="breadcrumbs">
+<p>戦闘 &gt; <span class="current">ジョブ</span></p>
+		</nav>
+
+		<nav class="subnav">
+<ul>
+<li><a href="Job.html">ジョブとは？</a></li>
+<li><a href="Fighter.html">ファイター</a></li>
+<li><a href="Hunter.html">ハンター</a></li>
+<li><a href="Priest.html">プリースト</a></li>
+<li class="current"><a href="ShieldSage.html">シールドセージ</a></li>
+</ul>
+		</nav>
+
+
+		<div class="contents">
+
+<nav class="subnav_sp">
+<form name="subnav">
+<select name="selectpage">
+<option value="Job.html">ジョブとは？</option>
+<option value="Fighter.html">ファイター</option>
+<option value="Hunter.html">ハンター</option>
+<option value="Priest.html">プリースト</option>
+<option value="ShieldSage.html" selected="selected">シールドセージ</option>
+</select>
+</form>
+</nav>
+
+
+
+<section id="ShieldSage">
+	<header>
+	<h2>シールドセージ</h2>
+	</header>
+
+<div>
+	<div class="fig"><img src="img/fig/ShieldSage000.jpg" alt="シールドセージ" /></div>
+	<p>
+		敵の注目を一手に集め反撃する、強固なタンクです。<br />
+		大盾で受けた敵の力を攻撃・支援の術に変換、５属性を操り、仲間を属性面でもフォローします。 
+	</p>
+</div>
+<div>
+	<h3>ノーマルスキル</h3>
+	<div class="table t200">
+		<dl>
+			<dt>シールドロック（ガード）</dt>
+			<dd>
+				<table class="column2">
+					<tr>
+						<td><img src="img/ctrl/l1.png" alt="L1" width="26" height="15" class="FLT_PS" /></td>
+						<td><img src="img/key/shift.png" alt="Shiftキー" width="32" height="15" /></td>
+					</tr>
+				</table>
+				<ul class="note">
+					<li>※ガード成功時にスタミナゲージ消費</li>
+				</ul>
+			</dd>
+		</dl>
+		<dl>
+			<dt>シールドブロウ（盾連撃）</dt>
+			<dd>
+				<table class="column2">
+					<tr>
+						<td><img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" /></td>
+						<td><img src="img/key/lclick.png" alt="左クリック" width="19" height="18" /></td>
+					</tr>
+				</table>
+				<ul class="note">
+					<li>※連続押しで２連撃まで可能</li>
+				</ul>
+			</dd>
+		</dl>
+		<dl>
+			<dt>アトラクト（敵の注目を集める）</dt>
+			<dd>
+				<table class="column2">
+					<tr>
+						<td><img src="img/ctrl/r1.png" alt="R1" width="26" height="15" class="FLT_PS" />長押し</td>
+						<td><img src="img/key/ctrl.png" alt="Ctrlキー" width="32" height="15" />長押し</td>
+					</tr>
+				</table>
+			</dd>
+		</dl>
+	</div>
+	<h4>盾による特殊アクション</h4>
+	<div class="table t200">
+		<dl>
+			<dt>オートガード</dt>
+			<dd>
+				操作なし　（武器抜刀中。ただしスキル中、ダメージリアクション中以外）<br />
+				<ul class="note">
+					<li>※ガード成功時にスタミナゲージ消費</li>
+				</ul>
+			</dd>
+		</dl>
+		<dl>
+			<dt>フォースゲイン</dt>
+			<dd>
+				<table class="column2">
+					<tr>
+						<td>敵の攻撃に合わせて<img src="img/ctrl/l1.png" alt="L1" width="26" height="15" class="FLT_PS" /></td>
+						<td>敵の攻撃に合わせて<img src="img/key/shift.png" alt="Shiftキー" width="32" height="15" /></td>
+					</tr>
+				</table>
+				<ul class="note">
+					<li>※ガード成功時にスタミナ消費なし</li>
+				</ul>
+			</dd>
+		</dl>
+	</div>
+	<h4>フォースによる属性攻撃／支援</h4>
+	<div class="table t200">
+		<dl>
+			<dt>エレメントチェンジ（属性切替）</dt>
+			<dd>
+				<table class="column2">
+					<tr>
+						<td><img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" /> → <span class="FLT_PS">左スティック</span> で選択後、<img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" />で決定</td>
+						<td><img src="img/key/rclick.png" alt="右クリック" width="19" height="18" /> → <img src="img/key/mousemove.png" alt="マウス移動" width="19" height="18" /> で選択後、<img src="img/key/rclick.png" alt="右クリック" width="19" height="18" />で決定</td>
+					</tr>
+				</table>
+			</dd>
+		</dl>
+		<dl>
+			<dt>フォースバースト（属性攻撃）</dt>
+			<dd>
+				<table class="column2">
+					<tr>
+						<td><img src="img/ctrl/l1.png" alt="L1" width="26" height="15" class="FLT_PS" /> ＋ <img src="img/ctrl/maru.png" alt="○" width="24" height="24" class="FLT_PS" /></td>
+						<td><img src="img/key/q.png" alt="Qキー" width="32" height="15" /></td>
+					</tr>
+				</table>
+				<ul class="note">
+					<li>※フォースゲージを一本消費　（不足時は不発）</li>
+				</ul>
+			</dd>
+		</dl>
+		<dl>
+			<dt>フォースエンチャント（属性付与）</dt>
+			<dd>
+				<table class="column2">
+					<tr>
+						<td><img src="img/ctrl/r1.png" alt="R1" width="26" height="15" class="FLT_PS" /> ＋ <img src="img/ctrl/maru.png" alt="○" width="24" height="24" class="FLT_PS" /></td>
+						<td><img src="img/key/f.png" alt="Fキー" width="32" height="15" /></td>
+					</tr>
+				</table>
+				<ul class="note">
+					<li>※フォースゲージを一本消費　（不足時は不発）</li>
+				</ul>
+			</dd>
+		</dl>
+	</div>
+	<h4>しがみつき時専用ノーマルスキル</h4>
+	<div class="table t200">
+		<dl>
+			<dt>ウィークライト</dt>
+			<dd>
+				<table class="column2">
+					<tr>
+						<td>敵にしがみつき中<img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" /></td>
+						<td>敵にしがみつき中<img src="img/key/lclick.png" alt="左クリック" width="19" height="18" /></td>
+					</tr>
+				</table>
+			</dd>
+		</dl>
+	</div>
+</div>
+<div>
+	<h3>戦闘時のポイント①　フォースゲージの残量確認を</h3>
+	<div class="fig"><img src="img/fig/ShieldSage010.jpg" alt="フォースゲージの残量確認" /></div>
+	<p>
+		大盾で受けた敵の攻撃は“フォース”に変換され、体力ゲージ下の“フォースゲージ”に溜まっていきます。<br />
+		また、フォースゲージはシールドロック中に攻撃を受けたり、自分の選択属性と同じ攻撃を受けることで、より多く溜まります。
+	</p>
+	<p>
+		フォースバーストやフォースエンチャントは、“フォースゲージ”を１本消費して発動する技です。<br />
+		ゲージがないと発動できないため、残量には注意を払っておきましょう。
+	</p>
+</div>
+<div>
+	<h3>戦闘時のポイント②　敵の注目を集めるために</h3>
+	<div class="fig"><img src="img/fig/ShieldSage020.jpg" alt="敵の注目を集める" /></div>
+	<p>
+		タンク職を狙っている敵には、敵の体力ゲージ右側に“タンクアイコン”が表示されます。
+	</p>
+	<p>
+		また、アトラクトなど挑発スキルを使った場合、敵の注目度の上昇に応じて敵の体力ゲージ左側に強調アイコンが表示されます。<br />
+		敵の注意を向けたい場合はそれらのアイコンを確認しながら行うとよいでしょう。
+	</p>
+</div>
+<div class="Topic">
+	<h3>戦術</h3>
+	<p>
+		シールドセージにとって大盾は自身の身を守るものではなく、仲間を守り味方の攻撃チャンスを得るための武器です。<br />
+		敵の数が多い時や、仲間が敵に狙われた時には率先して踏み込み、敵の注目を奪いましょう。
+	</p>
+	<p>
+		大盾で受けたダメージは、攻力に変換し“フォースゲージ”にストックすることができます。<br />
+		フォースを魔法属性に変化させることで味方にエンチャントを施したり、敵の弱点をついた魔法攻撃を行なうこともできます。
+	</p>
+	<p>シールドセージにとって、防御こそ攻撃なのです。</p>
+</div>
+</section>
+
+		<!-- /.contents --></div>
+
+		<footer>
+			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+
+			<div class="bar"></div>
+		</footer>
+
+	<!-- /.main --></div>
+
+<div class="btn_top"></div>
+
+<!-- ./wrapper --></div>
+
+<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<title>ロビー紹介｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
+	<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript">
+$(function(){
+	var data, fileName;
+	data = $.ajax({
+		type: 'GET',
+		url: 'menu.html',
+		dataType: 'html',
+		async: false
+	}).responseText;
+	$('div.slidemenu-content').html(data);
+
+	fileName = $('nav.subnav a').eq(0).attr('href');
+	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
+});
+</script>
+	<script type="text/javascript" src="js/main.js"></script>
+
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+</head>
+<body>
+
+
+
+<div class="wrapper">
+
+	<div class="slidemenu">
+		<div class="slidemenu-header">
+			<div>
+<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
+			</div>
+		</div>
+		<div class="slidemenu-body">
+			<div class="slidemenu-content">
+			<!-- ###menu### -->
+			<!-- ./slidemenu-content --></div>
+		<!-- ./slidemenu-body --></div>
+	<!-- ./slidemenu --></div>
+
+
+
+	<div class="main">
+		<header>
+			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
+
+			<span class="slidebutton"></span>
+
+		</header>
+
+		<nav class="breadcrumbs">
+<p>冒険 &gt; <span class="current">ロビー紹介</span></p>
+		</nav>
+
+		<nav class="subnav">
+<ul>
+<li><a href="Temple.html">白竜神殿レーゼ</a></li>
+<li><a href="Chamber.html">謁見の間</a></li>
+<li><a href="Square.html">中央広場</a></li>
+<li class="current"><a href="Shop.html">商店区</a></li>
+<li><a href="Inn.html">宿場区</a></li>
+</ul>
+		</nav>
+
+
+		<div class="contents">
+
+<nav class="subnav_sp">
+<form name="subnav">
+<select name="selectpage">
+<option value="Temple.html">白竜神殿レーゼ</option>
+<option value="Chamber.html">謁見の間</option>
+<option value="Square.html">中央広場</option>
+<option value="Shop.html" selected="selected">商店区</option>
+<option value="Inn.html">宿場区</option>
+</select>
+</form>
+</nav>
+
+
+
+<section id="Shop">
+	<header>
+	<h2>商店区</h2>
+	</header>
+
+<div>
+	<h3>商店</h3>
+	<div class="fig"><img src="img/fig/Shop000.jpg" alt="商店" /></div>
+	<p>
+		様々なアイテムの売買ができます。<br />
+		武具や道具、素材を取り扱う専門店や、なんでも扱うよろず屋など、様々な種類がありますので一度訪れてみると良いでしょう。
+	</p>
+</div>
+</section>
+
+		<!-- /.contents --></div>
+
+		<footer>
+			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+
+			<div class="bar"></div>
+		</footer>
+
+	<!-- /.main --></div>
+
+<div class="btn_top"></div>
+
+<!-- ./wrapper --></div>
+
+<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+</body>
+</html>

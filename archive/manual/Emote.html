@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<title>コミュニケーション｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
+	<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript">
+$(function(){
+	var data, fileName;
+	data = $.ajax({
+		type: 'GET',
+		url: 'menu.html',
+		dataType: 'html',
+		async: false
+	}).responseText;
+	$('div.slidemenu-content').html(data);
+
+	fileName = $('nav.subnav a').eq(0).attr('href');
+	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
+});
+</script>
+	<script type="text/javascript" src="js/main.js"></script>
+
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+</head>
+<body>
+
+
+
+<div class="wrapper">
+
+	<div class="slidemenu">
+		<div class="slidemenu-header">
+			<div>
+<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
+			</div>
+		</div>
+		<div class="slidemenu-body">
+			<div class="slidemenu-content">
+			<!-- ###menu### -->
+			<!-- ./slidemenu-content --></div>
+		<!-- ./slidemenu-body --></div>
+	<!-- ./slidemenu --></div>
+
+
+
+	<div class="main">
+		<header>
+			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
+
+			<span class="slidebutton"></span>
+
+		</header>
+
+		<nav class="breadcrumbs">
+<p>パーティープレイ &gt; <span class="current">コミュニケーション</span></p>
+		</nav>
+
+		<nav class="subnav">
+<ul>
+<li><a href="Chat.html">チャット</a></li>
+<li class="current"><a href="Emote.html">エモート</a></li>
+<li><a href="NetworkStatus.html">ネットワークステータス</a></li>
+<li><a href="Profile.html">覚者プロフィール</a></li>
+<li><a href="GroupChat.html">グループチャット</a></li>
+</ul>
+		</nav>
+
+
+		<div class="contents">
+
+<nav class="subnav_sp">
+<form name="subnav">
+<select name="selectpage">
+<option value="Chat.html">チャット</option>
+<option value="Emote.html" selected="selected">エモート</option>
+<option value="NetworkStatus.html">ネットワークステータス</option>
+<option value="Profile.html">覚者プロフィール</option>
+<option value="GroupChat.html">グループチャット</option>
+</select>
+</form>
+</nav>
+
+
+
+<section id="Emote">
+	<header>
+	<h2>エモート</h2>
+	</header>
+
+<div>
+<div class="fig"><img src="img/fig/Emote000.jpg" alt="エモート" /></div>
+<p>エモートでキャラクターに特殊な動きをさせ、他のプレイヤーとのコミュニケーションに利用することができます。<br />
+エモートには様々な動きが登録されており、ゲームメニュー&ldquo;コミュニケーション&rdquo;の&ldquo;エモート&rdquo;から呼び出すことができます。<br />
+エモートで感情を動作で表して、仲間との絆を深めましょう。</p>
+<ul class="reference">
+    <li><a href="./SimpleCommunication.html">簡易コミュニケーションについて</a></li>
+</ul>
+<div>
+<h4>エモートの例</h4>
+<ul>
+    <li>あいさつ</li>
+    <li>おじぎ</li>
+    <li>応援</li>
+</ul>
+<p>この他にも複数のエモートがありますので、試してみましょう。</p>
+</div>
+</div>
+</section>
+
+		<!-- /.contents --></div>
+
+		<footer>
+			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+
+			<div class="bar"></div>
+		</footer>
+
+	<!-- /.main --></div>
+
+<div class="btn_top"></div>
+
+<!-- ./wrapper --></div>
+
+<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<title>クエスト｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
+	<link rel="stylesheet" type="text/css" href="css/reset.css" />
+
+	<script type="text/javascript" src="/common/js/ga.js"></script>
+	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript">
+$(function(){
+	var data, fileName;
+	data = $.ajax({
+		type: 'GET',
+		url: 'menu.html',
+		dataType: 'html',
+		async: false
+	}).responseText;
+	$('div.slidemenu-content').html(data);
+
+	fileName = $('nav.subnav a').eq(0).attr('href');
+	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
+});
+</script>
+	<script type="text/javascript" src="js/main.js"></script>
+
+	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+</head>
+<body>
+
+
+
+<div class="wrapper">
+
+	<div class="slidemenu">
+		<div class="slidemenu-header">
+			<div>
+<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
+			</div>
+		</div>
+		<div class="slidemenu-body">
+			<div class="slidemenu-content">
+			<!-- ###menu### -->
+			<!-- ./slidemenu-content --></div>
+		<!-- ./slidemenu-body --></div>
+	<!-- ./slidemenu --></div>
+
+
+
+	<div class="main">
+		<header>
+			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
+
+			<span class="slidebutton"></span>
+
+		</header>
+
+		<nav class="breadcrumbs">
+<p>冒険 &gt; <span class="current">クエスト</span></p>
+		</nav>
+
+		<nav class="subnav">
+<ul>
+<li><a href="Quest.html">クエスト</a></li>
+<li class="current"><a href="QuestLog.html">クエストログ</a></li>
+<li><a href="QuestReward.html">クエスト報酬</a></li>
+</ul>
+		</nav>
+
+
+		<div class="contents">
+
+<nav class="subnav_sp">
+<form name="subnav">
+<select name="selectpage">
+<option value="Quest.html">クエスト</option>
+<option value="QuestLog.html" selected="selected">クエストログ</option>
+<option value="QuestReward.html">クエスト報酬</option>
+</select>
+</form>
+</nav>
+
+
+
+<section id="QuestLog">
+	<header>
+	<h2>クエストログ</h2>
+	</header>
+
+<div>
+	<div class="fig"><img src="img/fig/QuestLog000.jpg" alt="クエストログ" /></div>
+	<p>
+		クエストの詳細はゲームメニュー内のクエストログに記録されます。<br />
+		概要や報酬、進行状況はここで確認しましょう。
+	</p>
+	<div class="table">
+		<dl>
+			<dt>地図で確認</dt>
+			<dd>
+				クエストの現在の目標位置を、地図で確認することができます。
+			</dd>
+		</dl>
+		<dl>
+			<dt>優先クエスト</dt>
+			<dd>
+				最大３つのクエストを、“優先クエスト”に設定することができます。<br />
+				また、優先設定を解除する事もできます。
+			</dd>
+		</dl>
+		<dl>
+			<dt>クエスト破棄</dt>
+			<dd>
+				<p>
+					選択したクエストを破棄する事ができます。<br />
+					なお、破棄したクエストは、拠点を出入りする事で元の場所に発生します。
+				</p>
+				<ul class="note">
+					<li>※重要なクエストは破棄することができません。
+</li>
+				</ul>
+			</dd>
+		</dl>
+	</div>
+	<div class="Topic">
+		<h3>優先クエストの設定効果</h3>
+		<p>優先クエストに設定すると、以下の効果が得られます。</p>
+		<ul>
+			<li>クエスト小目的が常に画面表示されます。</li>
+			<li>クエストマーカーが変化し、他のクエストと区別しやすくなります。</li>
+		</ul>
+		<p>集中して取り組みたいクエストがある場合は設定してみましょう。</p>
+	</div>
+	<div class="Topic">
+		<h3>マイクエストとパーティークエスト</h3>
+		<p>
+			クエストログは、"マイクエスト"と"パーティークエスト情報"を切り替える事ができます。
+		</p>
+		<ul>
+			<li>マイクエスト：自分の受注したクエスト状況を確認できます。</li>
+			<li>パーティークエスト情報：パーティー中、パーティーリーダーが受注しているクエスト状況を確認できます。（ソロクエストを除く）</li>
+		</ul>
+	</div>
+</div>
+</section>
+
+		<!-- /.contents --></div>
+
+		<footer>
+			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+
+			<div class="bar"></div>
+		</footer>
+
+	<!-- /.main --></div>
+
+<div class="btn_top"></div>
+
+<!-- ./wrapper --></div>
+
+<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+</body>
+</html>
