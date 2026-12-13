@@ -13,8 +13,12 @@ preservation.
   `readme.md`);
 - `archive/manual/`: the folder `manual/` whole, once at <https://members.dd-on.jp/manual/>;
 - `archive/common/`: the files of <https://members.dd-on.jp/common/> the manual's pages load;
+- `archive/search/`: the three images of <https://members.dd-on.jp/search/> the manual's
+  stylesheet names;
 - `archive/SOURCES.tsv`: each file's original URL and the newest Wayback capture the archive's
-  index (`members-dd-on-files.json`) lists for it.
+  index (`members-dd-on-files.json`) lists for it. The 29 files added on 2026-12-13 came from a
+  check of every capture of each missing file (members.dd-on.jp up to 2019-12-20), each the
+  newest good capture's raw `id_` copy, its SHA-1 equal to the index's digest.
 
 ## The port: a Docusaurus site
 

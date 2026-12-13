@@ -243,6 +243,11 @@
               "label": "エリアマスター"
             }
           ]
+        },
+        {
+          "type": "doc",
+          "id": "Achievement",
+          "label": "アチーブメント"
         }
       ]
     },
@@ -436,7 +441,8 @@
         "FriendSignUp",
         "Labyrinth",
         "PhotoMode",
-        "ResetTime"
+        "ResetTime",
+        "SpecialItem"
       ]
     }
   ]

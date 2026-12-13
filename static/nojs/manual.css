@@ -496,15 +496,15 @@ p.pagenation {
 .inputBox p.name{font-size:12px;color:#dad7d7;display:none;}
 .inputBox input[type="text"]{width:100%;vertical-align: middle;box-sizing: border-box;padding: 5px 10px 5px 30px;outline:none;}
 .inputBox .text-wrap{position: relative;margin:0 0 5px;}
-.inputBox .text-wrap:before{content:'';width:21px;height:20px;background:none no-repeat top left;position: absolute;top:5px;left:5px;}
+.inputBox .text-wrap:before{content:'';width:21px;height:20px;background:url(../img/search/img/glass.jpg) no-repeat top left;position: absolute;top:5px;left:5px;}
 .inputBox ul{padding:0 0 0;}
 .inputBox li {position: relative;margin: 0 0 3px 0;padding: 0;font-size:12px;color:#dad7d7;}
-.inputBox li.no{padding:5px 0 0 30px;background: none no-repeat left center;background-size: 20px 20px;color:#5b5a5b;}
+.inputBox li.no{padding:5px 0 0 30px;background: url(../img/search/img/checkbox_off.jpg) no-repeat left center;background-size: 20px 20px;color:#5b5a5b;}
 .inputBox li:hover{color:#a39a72;}
 .inputBox li.no:hover{color:#5b5a5b;}
 .inputBox input[type="checkbox"] {position: absolute;top: 0;opacity: 0;width: 100%;  height: 100%;cursor:pointer;}
-.inputBox input[type="checkbox"] + label {display: block;background-image: none;background-size: 20px 20px;background-position: left center;background-repeat: no-repeat;padding: 5px 0 0 30px;min-height:20px;box-sizing: border-box;}
-.inputBox input[type="checkbox"]:checked + label {background-image: none;background-size: 20px 20px;}
+.inputBox input[type="checkbox"] + label {display: block;background-image: url(../img/search/img/checkbox_off.jpg);background-size: 20px 20px;background-position: left center;background-repeat: no-repeat;padding: 5px 0 0 30px;min-height:20px;box-sizing: border-box;}
+.inputBox input[type="checkbox"]:checked + label {background-image: url(../img/search/img/checkbox_on.jpg);background-size: 20px 20px;}
 #input1 .submit{padding:5px 0 0;width:200px;margin:0 auto;}
 .contents .submit a{color:#cac8c8;text-decoration: none;}
 .contents .inputBox{margin:8px 0 0;}

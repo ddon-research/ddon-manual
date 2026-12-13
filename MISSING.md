@@ -1,33 +1,23 @@
 # What the port could not carry
 
-Written by `npm run port` (tools/port.mjs); the archive never captured these, and the Wayback index (`members-dd-on-files.json`) lists none of them.
+Written by `npm run port` (tools/port.mjs); the archive never captured these. Every Wayback capture of each (members.dd-on.jp up to 2019-12-20, www.dd-on.jp and dd-on.jp up to 2020-11-30, all statuses) was checked on 2026-12-13: none holds the file, only redirects, errors or a later owner's pages.
 
-## Missing images (247)
+## Missing images (221)
 
 | target | referenced by |
 | --- | --- |
-| `/common/img/icon/icon-menu.png` | index.html |
 | `/manual/img/QR_MemberSite.gif` | PhotoMode.html |
 | `/manual/img/QR_PlayManual.gif` | index.html |
 | `/manual/img/btn_menu.gif` | index.html |
-| `/manual/img/ctrl/4.png` | Event.html, FriendSignUp.html, PhotoMode.html |
-| `/manual/img/ctrl/8.png` | PhotoMode.html |
-| `/manual/img/ctrl/9.png` | PhotoMode.html |
 | `/manual/img/ctrl/houkou.png` | Controller.html |
 | `/manual/img/ctrl/jouge.png` | Chat.html, PlayerEdit.html, ViewMap.html |
 | `/manual/img/ctrl/l2.png` | AutoRun.html, Chat.html, Controller.html, GameMenu.html, Hunter.html, PlayerEdit.html, SimpleCommunication.html, ViewMap.html, ViewScreen.html |
 | `/manual/img/ctrl/l3.png` | AutoRun.html, Controller.html, Search.html |
 | `/manual/img/ctrl/option.png` | Controller.html, PlayerEdit.html, TutorialGuide.html, ViewMap.html |
-| `/manual/img/ctrl/r2.png` | Chat.html, Controller.html, GameMenu.html, Hunter.html, MultiShortcut.html, PhotoMode.html, PlayerEdit.html, ViewMap.html, ViewScreen.html |
 | `/manual/img/ctrl/r3.png` | Controller.html, StorageBox.html, ViewMap.html |
 | `/manual/img/ctrl/sankaku.png` | Controller.html, Fighter.html, Hunter.html, MultiShortcut.html, PlayerEdit.html, Priest.html, ShieldSage.html, SimpleCommunication.html, Weapon.html |
 | `/manual/img/ctrl/sayuu.png` | PlayerEdit.html |
-| `/manual/img/ctrl/select.png` | Chat.html, Controller.html, PhotoMode.html |
-| `/manual/img/ctrl/shikaku.png` | Chat.html, Controller.html, Event.html, Fighter.html, FriendSignUp.html, GameMenu.html, Hunter.html, MultiShortcut.html, Party.html, PhotoMode.html, PlayerEdit.html, Priest.html, Profile.html, ShieldSage.html, SimpleCommunication.html |
 | `/manual/img/ctrl/start.png` | Controller.html, PlayerEdit.html, TutorialGuide.html, ViewMap.html |
-| `/manual/img/ctrl/touchpad.png` | PhotoMode.html |
-| `/manual/img/ctrl/w_lstick.png` | PhotoMode.html |
-| `/manual/img/ctrl/w_rstick.png` | PhotoMode.html |
 | `/manual/img/ctrl/zenhoukou.png` | SimpleCommunication.html |
 | `/manual/img/element/da.png` | Attribute.html |
 | `/manual/img/element/honoo.png` | Attribute.html |
@@ -37,6 +27,8 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these, an
 | `/manual/img/element/sha.png` | Attribute.html |
 | `/manual/img/element/yami.png` | Attribute.html |
 | `/manual/img/element/zan.png` | Attribute.html |
+| `/manual/img/fig/Achievement000.jpg` | Achievement.html |
+| `/manual/img/fig/Achievement010.jpg` | Achievement.html |
 | `/manual/img/fig/AutoRun000.jpg` | AutoRun.html |
 | `/manual/img/fig/BasicAbility000.jpg` | BasicAbility.html |
 | `/manual/img/fig/BasicAbility010.jpg` | BasicAbility.html, LevelUp.html |
@@ -89,9 +81,6 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these, an
 | `/manual/img/fig/Party030.jpg` | Party.html |
 | `/manual/img/fig/Party040.jpg` | Party.html |
 | `/manual/img/fig/Party050.jpg` | Party.html |
-| `/manual/img/fig/Photo000.jpg` | PhotoMode.html |
-| `/manual/img/fig/Photo010.jpg` | PhotoMode.html |
-| `/manual/img/fig/Photo015.jpg` | PhotoMode.html |
 | `/manual/img/fig/PlayerEdit000.jpg` | PlayerEdit.html |
 | `/manual/img/fig/Priest000.jpg` | Priest.html |
 | `/manual/img/fig/Priest010.jpg` | Priest.html |
@@ -130,15 +119,9 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these, an
 | `/manual/img/fig/ViewScreen070.jpg` | ViewScreen.html |
 | `/manual/img/fig/Weapon010.jpg` | Weapon.html |
 | `/manual/img/fig/WorldLobbySelect000.jpg` | WorldLobbySelect.html |
-| `/manual/img/key/a.png` | Keyboard.html, PhotoMode.html, Search.html |
-| `/manual/img/key/alt.png` | MultiShortcut.html, PhotoMode.html, SimpleCommunication.html |
-| `/manual/img/key/bs.png` | Chat.html, Keyboard.html, PhotoMode.html |
 | `/manual/img/key/ctrl.png` | Keyboard.html, Priest.html, ShieldSage.html |
-| `/manual/img/key/d.png` | Keyboard.html, PhotoMode.html, Search.html |
-| `/manual/img/key/down.png` | Chat.html, Keyboard.html, PhotoMode.html |
 | `/manual/img/key/end.png` | Chat.html |
 | `/manual/img/key/enter.png` | Chat.html, Keyboard.html |
-| `/manual/img/key/esc.png` | Keyboard.html, PhotoMode.html, TutorialGuide.html |
 | `/manual/img/key/f1.png` | Keyboard.html, MultiShortcut.html, SimpleCommunication.html |
 | `/manual/img/key/f10.png` | SimpleCommunication.html |
 | `/manual/img/key/f12.png` | Keyboard.html, MultiShortcut.html |
@@ -148,20 +131,14 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these, an
 | `/manual/img/key/home.png` | Chat.html |
 | `/manual/img/key/lclick.png` | Fighter.html, Hunter.html, Keyboard.html, Priest.html, ShieldSage.html |
 | `/manual/img/key/migi.png` | Keyboard.html |
-| `/manual/img/key/mousemove.png` | Keyboard.html, PhotoMode.html, ShieldSage.html, ViewMap.html |
 | `/manual/img/key/q.png` | Hunter.html, Priest.html, ShieldSage.html, Weapon.html |
 | `/manual/img/key/r.png` | Hunter.html |
 | `/manual/img/key/rclick.png` | Fighter.html, Hunter.html, Keyboard.html, Priest.html, ShieldSage.html, StorageBox.html, ViewMap.html |
-| `/manual/img/key/s.png` | Keyboard.html, PhotoMode.html, Search.html |
-| `/manual/img/key/shift.png` | Chat.html, Event.html, Fighter.html, FriendSignUp.html, Keyboard.html, Party.html, PhotoMode.html, Priest.html, Profile.html, ShieldSage.html |
 | `/manual/img/key/sita.png` | Chat.html, Keyboard.html |
 | `/manual/img/key/tab.png` | ViewMap.html, ViewScreen.html |
 | `/manual/img/key/ue.png` | Chat.html, Keyboard.html |
-| `/manual/img/key/up.png` | Chat.html, Keyboard.html, PhotoMode.html |
 | `/manual/img/key/v.png` | AutoRun.html |
-| `/manual/img/key/w.png` | Keyboard.html, PhotoMode.html, Search.html |
 | `/manual/img/key/wheelclick.png` | Keyboard.html, ViewMap.html |
-| `/manual/img/key/wheelroll.png` | Hunter.html, Keyboard.html, PhotoMode.html, ViewMap.html |
 | `/manual/img/logo_access.jpg` | Right.html |
 | `/manual/img/logo_dolby.jpg` | Right.html |
 | `/manual/img/logo_netfront.jpg` | Right.html |
@@ -250,15 +227,11 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these, an
 | `/manual/img/statusicon/46.png` | State.html |
 | `/manual/img/statusicon/47.png` | State.html |
 | `/manual/img/statusicon/48.png` | State.html |
-| `/search/img/checkbox_off.jpg` | css/contents_pc.css |
-| `/search/img/checkbox_on.jpg` | css/contents_pc.css |
-| `/search/img/glass.jpg` | css/contents_pc.css |
 
-## Missing pages (links kept as text) (27)
+## Missing pages (links kept as text) (25)
 
 | target | referenced by |
 | --- | --- |
-| `Achievement.html` | menu.html |
 | `Alchemist.html` | index.html |
 | `Bazaar.html` | menu.html |
 | `BenefitsOfClan.html` | WithdrawalClan.html, index.html |
@@ -280,7 +253,6 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these, an
 | `ShieldSage_SA.html` | menu.html |
 | `SkillForce.html` | Battle.html |
 | `Skill_Ability.html` | index.html, menu.html |
-| `SpecialItem.html` | Labyrinth.html, index.html |
 | `TrainingPawn.html` | Pawn.html (submenu) |
 | `TreasuresLot.html` | OnlineShop.html, menu.html |
 | `WarMission.html` | ExtremeMission.html (submenu), index.html |
@@ -291,7 +263,7 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these, an
 | target | referenced by |
 | --- | --- |
 
-## Pages not in the original menu (6)
+## Pages not in the original menu (7)
 
 - ClanHome.html
 - Event.html
@@ -299,3 +271,4 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these, an
 - Labyrinth.html
 - PhotoMode.html
 - ResetTime.html
+- SpecialItem.html

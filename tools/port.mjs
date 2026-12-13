@@ -8,7 +8,6 @@ import { parse } from 'parse5';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..');
 const archive = path.join(root, 'archive', 'manual');
-const common = path.join(root, 'archive', 'common');
 const docsDir = path.join(root, 'docs');
 const staticImg = path.join(root, 'static', 'img');
 const nojsDir = path.join(root, 'static', 'nojs');
@@ -56,9 +55,12 @@ function resolveLink(href, from) {
 function resolveImage(src) {
   if (!src) return null;
   let p = src.split('?')[0];
-  if (p.startsWith('../common/')) {
-    const rel = p.slice('../common/'.length);
-    return fs.existsSync(path.join(common, rel)) ? { rel: 'common/' + rel, from: path.join(common, rel) } : { missing: '/common/' + rel };
+  // The site's other folders, named relative (../common/) or from the host's root (/common/, /search/).
+  const sibling = /^(?:\.\.\/|\/)(common|search)\/(.+)$/.exec(p);
+  if (sibling) {
+    const [, dir, rel] = sibling;
+    const from = path.join(root, 'archive', dir, rel);
+    return fs.existsSync(from) ? { rel: dir + '/' + rel, from } : { missing: '/' + dir + '/' + rel };
   }
   p = p.replace(/^\/manual\//, '').replace(/^\.\//, '');
   if (/^(https?:)?\/\//.test(p) || p.startsWith('/')) return { missing: src };
@@ -379,7 +381,7 @@ fs.writeFileSync(path.join(nojsDir, 'manual.css'),
   localCss('../img/') + '\n' + fs.readFileSync(path.join(root, 'tools', 'nojs.css'), 'utf8'));
 
 // ---- the report ---------------------------------------------------------------------------
-const lines = ['# What the port could not carry', '', 'Written by `npm run port` (tools/port.mjs); the archive never captured these, and the Wayback index (`members-dd-on-files.json`) lists none of them.', ''];
+const lines = ['# What the port could not carry', '', 'Written by `npm run port` (tools/port.mjs); the archive never captured these. Every Wayback capture of each (members.dd-on.jp up to 2019-12-20, www.dd-on.jp and dd-on.jp up to 2020-11-30, all statuses) was checked on 2026-12-13: none holds the file, only redirects, errors or a later owner\'s pages.', ''];
 const table = (title, map) => {
   lines.push(`## ${title} (${map.size})`, '', '| target | referenced by |', '| --- | --- |');
   for (const [k, v] of [...map].sort()) lines.push(`| \`${k}\` | ${[...v].sort().join(', ')} |`);
