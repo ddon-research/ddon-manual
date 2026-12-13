@@ -1,0 +1,192 @@
+# Adventure > Extreme Missions, Items, Storage Box, Craft.
+d742e7f8	In the "Craft Room" of the White Dragon Temple, you can craft by asking your Main Pawns.<1/> Crafting not only produces new items but also lets you customise equipment, enhancing it or changing its colour.
+5ca49084	Crafting also raises your pawn's craft level and earns "Craft Points", which improve its crafting skills.
+f5d5845c	Craft Item
+79963667	Spend materials and a work fee to produce a new item.<1/> Crafting must always be requested from a Main Pawn, and the item takes a certain time to finish.<2/> If the pawn doing the work is in your party, it leaves the party when it starts work, so take care.
+6efdc94a	* If no Main Pawn is left in the party and only Support Pawns remain, the party is disbanded.
+a739bdc2	* "Golden Gemstones" can produce an item instantly.
+809369dd	Creating High-Quality Equipment
+89191e0a	When producing main equipment (main weapon, head armor, body armor, arm armor, leg armor), adding the special material "Refining Material" can create "high-quality equipment".<1/> Its quality is shown as a number such as "+1"; the higher it is, the more "Crests" the equipment can hold, widening your options to customise it.
+d944c402	Basic-grade "Refining Material" can be bought at the material shop, so try it when you produce equipment. The finer the Refining Material, the higher the quality.
+132993bf	* Mounting Crests is explained in detail below.
+07c65c43	Creating Weapons with Additional Status
+114bde1c	When producing a main weapon, adding the special material "Slayer Stone" can create a weapon with an "Additional Status".<1/> It can add a status that gives you an edge in combat, such as "bonus damage against certain enemies".
+fd8c21df	Producing Consumables and Materials in Bulk
+28c957e3	Consumables and materials alone can be produced several at a time, up to 10 per craft.<1/> Bulk production still needs the materials and work fee for every item, but producing in bulk makes better use of a pawn with a high Production Speed craft skill.
+481a581f	Change Quality
+a20086b3	Spend materials and a work fee to change the quality of equipment you own.
+956210de	Raise your equipment's quality with "Refining Material", or add an Additional Status to a main weapon with a "Slayer Stone", to make your equipment more useful.
+18349511	Enhance Equipment
+49164b49	Spend materials and a work fee to raise the grade of equipment you own.<1/> Each enhancement adds enhancement points, and each time they reach a set value the grade goes up.<2/> The grade is shown by the number of <3/> marks.<4/> Equipment with a higher grade has higher performance values.
+5cbd275a	Mount Crest
+a4a2fffe	Mounting the special material "Crests" on weapons or armor gives the equipment a magick attribute or a status-ailment effect, or raises a particular performance value.<1/> Which weapons and armor can hold Crests is fixed as shown below, and the number of Crests can be increased by adding "Refining Material" when you use "Craft Item".<2/> Crests come from some quest rewards, or in exchange for "Blood Orbs" from Alvar in the "Pawn Cathedral" or Flannan in "Dana Centrum", so make use of them.
+8a886e3c	Equipment That Can Hold Crests, and How Many
+221e872e	The number of Crests depends on the equipment.<1/> So does the maximum number that adding "Refining Material" can reach.
+850d80e0	Initial
+6cfc6f16	Maximum
+0d4f380a	Main Weapon
+224c8b86	Head Armor
+9b08c77a	Body Armor
+10f875ce	Arm Armor
+a21dd500	Leg Armor
+b029da3d	* Equipment from the Treasure Lot or obtained in special ways may start with more.
+c66bf242	Destroying Crests
+039a0905	A mounted Crest can only be removed by destroying it.<1/> Decide which Crest goes on which equipment with your play style and your targets in mind.
+238a3f72	Change Color
+59795628	Using a certain item on equipment whose grade has been raised by enhancement changes the colour of its appearance.<1/> Change it to the colour you like and enjoy your own outfits.
+20d3a866	Leader and Assistants
+5cc29ccd	A craft has a leader, who directs the work, and assistants, who support it.<1/> Only Main Pawns can be named craft leader, so you can run as many crafts at once as you have contracted Main Pawns.
+037cba6e	A craft can also take assistants from your Main Pawns and hired Support Pawns.<1/> Crafting goes more efficiently than with the leader alone, so add them while checking the balance of their abilities.
+a70116d8	* Clearing the "Crafting Level Test" increases the number of assistants who can join.
+ad95ed3c	Main Pawns' Crafting Abilities
+2f804a4a	As a Main Pawn's craft level rises, its following crafting abilities, its "Craft Skills", grow.
+69b94cde	Production Speed
+0617b7e1	Crafting goes faster when producing items, shortening the time until the item is done.
+32eda6dd	Equipment Enhancement
+84706d53	Enhancement becomes more efficient, so less work is needed to enhance.
+d24b5e7b	Equipment Quality
+059791a7	Raises the chance of creating equipment of higher "quality" when producing it with Refining Material.
+76242213	Consumable Quantity
+21376ea4	On a great craft success, more consumable items are produced.
+2287d711	Cost Performance
+da1218e0	Lowers the cost (Gold) of crafting.
+04a51915	Craft Points
+f14966a2	A pawn that leads a craft earns craft experience and its craft level rises.<1/> Each level up gives Craft Points, which can be allocated to the abilities above.<2/> Choose the ability you want to grow from "Pawn Status".
+128f1d4d	Crafting Level Test
+cae6a096	A pawn that reaches a certain craft level can take the "Crafting Level Test".<1/> If it succeeds in crafting the item set, its craft level cap is raised and it can do more advanced crafting.<2/> Clearing it also increases the number of assistants who can join.
+8218e0e5	* Once a pawn reaches that craft level, it earns no craft experience until it passes the test.
+1685bc9d	Difficult content for up to 8 players that only chosen Arisen who have mastered their strength can take on.<1/> The goal is to defeat the given enemies within the time limit.<2/> Many powerful enemies lie in wait, so prepare your equipment, custom skills and augments well before you go.
+ed461421	Some Extreme Missions also require an "average Item Rank (IR)" to take part.
+c35f5563	* IR is the average Item Rank of the items you have equipped, not counting the lantern, sub-weapon, vocation-specific items and jewelry.
+1fb7c221	Rewards
+9234bc70	Clearing an Extreme Mission gives a "Result Reward".<1/> Running out of time gives no reward, so watch the time left.
+3184f33b	Result Reward
+5d2195e2	Clearing the mission gives, once a day, special materials found nowhere else.<1/> From the second clear on, the reward is a set item until the reset, so check the reward on the screen when you enter the mission.<2/> Result Rewards are sent to the Storage Box automatically after the mission is cleared.
+4d374a09	<1>About the reset times</1>
+e12e0951	First Clear Reward
+bacbb03a	If even one party member is clearing it for the first time, every party member gets an additional reward.
+ca1a1c48	* A message is shown when a member who has not cleared it joins.
+e225eaa9	* With the "Reward Support Course" active, you get twice as many.
+12d0149e	Bonus Reward
+a9e8ba1b	Some Extreme Missions have a "Bonus Reward", which changes the reward when certain conditions are met.
+b39177ba	* The "Bonus Reward" is not covered by the "Reward Support Course"'s benefit.
+573c9260	Mission Items
+4dc4cdf4	When a mission starts, consumable items are issued to your Item Bag as "mission items".<1/> The same number are issued every time, so use them freely to clear the mission.
+96ff89dd	* No consumable items other than the "mission items" can be brought in.
+e5bcdb24	* The consumable items you had before are returned to your Item Bag when the mission ends.
+86b8b156	How to Join an Extreme Mission (Multiplayer)
+c06929ae	For an Extreme Mission you form a party of up to 8 and sortie.<1/> You join the same way as for War Missions.
+bd7c957a	1. Entry
+78b46be5	Talk to the person at the desk and choose "Extreme Missions" to register.<1/> On the Entryboard you can lead and create a new entry yourself, or find an entry that suits your play style and join it.<2/> After registering you are free to do as you like, and you can check the entry's state from "Entryboard" in the Game Menu.
+ed5160b5	2. Party Creation
+a5452bb4	When the entry reaches 8 members, or someone chooses "Form Small Party" in the Entryboard's menu, everyone is notified: choose "Ready".<1/> When everyone is "Ready", you are moved to the White Dragon Temple automatically and the mission's party is formed.
+4020fe7e	* Members who do not choose "Ready" within a set time leave the Entryboard automatically.
+936d942f	* When the party is formed you return automatically to the vocation you had when you registered on the Entryboard, so take care.
+e7738bf9	* While in a mission's party you cannot go out to combat areas and the like.
+008824cc	3. Sortie
+e4881199	Sortie button
+511c5e74	With the whole party gathered, choose "Extreme Missions" again; when everyone chooses "Sortie", the mission starts.
+a1f0de8d	* After the mission ends you can join the same mission again and again.
+181d923e	How to Join an Extreme Mission (Solo Play)
+2ebee62c	Some Extreme Missions let you sortie together with your Main Pawns.<1/> The steps to the sortie differ from multiplayer.
+13ee8725	Talk to the person at the desk, choose "Extreme Missions" and register for a mission that offers "Solo Play".
+98428670	Choose the Main Pawns to take as party members.
+532ec6e6	* If you do not choose "Ready" within a set time, you leave the Entryboard automatically.
+eda8d9c0	Choose "Extreme Missions" again and choose "Sortie" to start the mission.
+99436e55	EXM: Season 1
+63e1e3dd	Unlocked by clearing the personal quest "Whirls of Dragon Force", which can be accepted after clearing the main quest "White Dragon Eternal".<1/> The person at the desk is Seneka in the Central Plaza.<2/> Talk to Seneka to enter.
+dbd61b1b	Extreme Missions: Season 1
+8f9d0357	EXM: Season 2
+82a2bb3a	Unlocked by clearing the personal quest "Dangerous Footsteps", which can be accepted after clearing the main quest "The Fate of Lestania".<1/> The person at the desk is Isaac in the Central Plaza.<2/> Talk to Isaac to enter.
+92645b57	Extreme Missions: Season 2
+ea4bdfc2	EXM: Season 3, Roar of Despair and Tragedy (Limit Zone)
+cc4761bc	Unlocked by clearing the area missions of the Rathnite Foothills area of the Acre Selund continent to the end.<1/> The person at the desk is Endale, the Area Master of the Rathnite Foothills.<2/> Talk to Endale to enter.
+967af32d	Extreme Missions: Season 3, Roar of Despair and Tragedy (Limit Zone)
+17deec96	Extreme Missions for 8 Players
+f3ed2aaf	Content for earning experience, for Arisen of level 40 to 80.<1/> It has no unlock condition.<2/> The person at the desk is Alan in the Central Plaza.<3/> Talk to Alan to enter.
+84735a3b	The items you get on adventures and as quest rewards come in many categories, each with its use.<1/> Make good use of them to get ahead in your adventures.
+10fe9c8d	<1/> Item type
+0df88003	The item's type. The type decides how many you can carry and its properties.
+08bdccf0	* See below for the item types.
+b4dff404	<1/> Item name
+f6fcbd1f	The item's name.
+269eb739	<1/> Owned
+f36061f9	How many of the item you have: left in the Item Bag, right in the Storage Box.
+c36f0999	<1/> Item Rank
+54f155b5	The item's rank. The higher it is, the stronger its effect, and the higher the recommended level and difficulty for obtaining it.
+d08f3ef8	<1/> Description
+a62d9789	The item's effects or a description of it.
+d175b1a6	<1/> Parameters
+79bb4ba5	The item's actual effects and parameters.
+bf814272	<1/> Sell price
+53e7de58	The price it sells for at a shop.
+dcfcd1e2	Item Types
+f7e52d87	Items you obtain are sorted automatically by category.
+67258b09	Usable Items
+153b26c4	Used up when used, giving effects such as restoring health or granting a beneficial status.<1/> There are also special items such as "Lantern Kindling", which lights your lantern.
+e6dd91e3	Materials
+69b34884	Items used as crafting materials.<1/> Besides finding them on adventures, some can apparently be produced by crafting.
+708306c8	Equipment
+53de7805	Besides buying it at shops or getting it as a reward, some can only be produced by crafting.<1/> If you feel your abilities fall short, first make sure your equipment suits your level.
+f7754e02	<1>About equipment</1>
+bd9f2525	Vocation-Specific Items
+3994d313	Items for one vocation only, such as the Hunter's special arrows.<1/> They are equipped from "Status / Equipment", like equipment.
+60879b6f	<1>About vocation-specific items</1>
+367b89e4	Special items needed to progress the main quest.<1/> They cannot be discarded or sold.
+2409fa69	Obtaining Items
+d86e9cd3	There are many ways to obtain items on your adventures.
+839547f7	Buy items for Gold at the shops found everywhere. You can also sell items you do not need.<1/> What is sold differs by place, so visit the shop whenever you reach somewhere new.
+3b3ac170	Quest clear rewards give items.<1/> Visit the Storage Box regularly to collect your reward items.
+a03c3d0c	<1>About quest rewards</1>
+15701636	Enemy Drops
+36f19ba8	Defeated enemies sometimes drop items.<1/> Examine a dropped item with [ <2/> | <3/> ] to obtain it.
+8ceedcc2	* The same enemy may drop different items depending on its enemy level.
+87577160	Gathering
+1d729654	Examine grass, clusters of mushrooms, glittering spots and the like with [ <1/> | <2/> ] to obtain items.
+826ae17f	Mining
+b90ad04d	Examine rock walls with [ <1/> | <2/> ] to obtain items.<3/> Mining needs a "Pickaxe", which can break while mining, so check your belongings before setting out.
+d25ea03c	Logging
+13707fef	Examine fallen trees with [ <1/> | <2/> ] to obtain items.<3/> Logging needs a "Lumber Knife", which can break while logging, so check your belongings before setting out.
+e3687653	Treasure Chests
+217515be	Examine a treasure chest with [ <1/> | <2/> ] to obtain items.<3/> Some chests are locked and need a "Lockpick".
+648016f8	Trading Goods
+1b731472	This world has several currencies; the two main ones are below.
+717944e2	Gold
+0c72a557	The common currency for buying and selling items and equipment.
+220d46f1	Rift Crystals
+d71fdaef	The currency of the Rift, used for Rift Teleport and for lending and hiring pawns.
+c705fcbd	There are also special currencies for special trades.
+18df6378	Used for revival and the various Option Courses.
+75dc30d7	<1>About Golden Gemstones</1>
+2b029515	Item Limits
+1cf0acfb	There is a limit to how many items you can carry.<1/> At the limit you cannot obtain new items. Sell or dispose of what you do not need, and move what you want to keep to the "Storage Box".
+4b82bd58	At the Storage Boxes found everywhere you can deposit and withdraw the items you carry.<1/> When your Item Bag fills up on an adventure or expedition, stop by a Storage Box.
+7a6c47ad	Storage Box Functions
+b9295f4e	Deposit / Withdraw Items
+c93b83b7	Manage items between the Item Bag and the Storage Box.<1/> Use the following functions to manage them efficiently.
+5fd44627	Send
+2a1a5cf6	Choose an item and press [ <1/> | <2/> ] to choose "Send".<3/> Send moves the whole stack in that slot at once.<4/> Choosing "Specify Quantity" lets you move only as many as you choose.
+955acac9	Sell
+0baba9f9	Sell the item at its base price.
+7ca67446	Discard
+240ef6ac	Throw away the chosen item.
+426bc8ca	Grab
+0286b22c	Choose "Grab" from the menu or press [ <1/> | <2/> ] to enter "Move" mode.<3/> In this mode you can move the item to any slot; finish with [ <4/> | <5/> ] or the cancel button.
+fb9f3474	Quest Rewards
+4449debb	Quest Rewards lets you collect the rewards of cleared quests from the Storage Box.
+ac18a3a8	Kinds of Reward
+b5081e99	Rewards include basic rewards, select rewards and bonus rewards.<1/> Of these, for select rewards you choose just one to receive.<2/> Choose the reward that suits how you play.
+e419ad8e	Stock Limit
+73e1f018	The Storage Box can hold up to 100 rewards.<1/> Past 100, the oldest disappear first,<2/> so collect your rewards regularly.
+14cfe352	Change Equipment
+1d08e994	Change equipment between what is in the Storage Box and what you carry.
+35a60065	Expanding the Storage Box / Using Camp Storage Boxes
+ddcc57d6	An Option Course subscription makes the "Storage Box" even more convenient.<1/> It adds item slots, and lets you use the "Camp Storage Box" at regional locations.
+14ad440d	More Item Slots
+1fe39e28	Every Storage Box gives 120 extra slots on top of the usual 120.
+6f2b3785	* When the Option Course expires, nothing more can be put in the extra slots you used (items can still be taken out).
+7e3cc35e	Camp Storage Boxes Become Available
+362f1c7a	The gold "Camp Storage Boxes" at locations across Lestania become available.
+7bec791f	* The "Camp Storage Box" can only be used while you subscribe to an Option Course.
+756bed78	Camp Storage Box
+b23e401a	The "Camp Storage Box" stands at locations across Lestania and is very handy for storing items on your travels.
