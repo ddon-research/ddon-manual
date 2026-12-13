@@ -1,21 +1,466 @@
-/* The site's own rules; the pages' content keeps the original contents stylesheet
-   (contents.generated.css, from archive/manual/css/contents_pc.css). */
+/* The site's frame, ported from the original's stylesheets: the members site's backdrop, global
+   navigation and left menu (archive/common/css/common.css, parts.css), the manual's menu titles
+   and switches (archive/manual/css/manual.layout.css) and its content panel (style_pc.css). The
+   pages' content keeps the original contents stylesheet (contents.generated.css, from
+   archive/manual/css/contents_pc.css). Every image is the archive's, served from static/img. */
 :root {
-  --ifm-color-primary: #884444;
-  --ifm-color-primary-dark: #7a3d3d;
-  --ifm-color-primary-darker: #733a3a;
-  --ifm-color-primary-darkest: #5f3030;
-  --ifm-color-primary-light: #964b4b;
-  --ifm-color-primary-lighter: #9d4e4e;
-  --ifm-color-primary-lightest: #b15a5a;
+  --ifm-color-primary: #a39a72;
+  --ifm-color-primary-dark: #958b62;
+  --ifm-color-primary-darker: #8c835c;
+  --ifm-color-primary-darkest: #736c4c;
+  --ifm-color-primary-light: #ada584;
+  --ifm-color-primary-lighter: #b3ab8c;
+  --ifm-color-primary-lightest: #c3bda3;
   --ifm-font-family-base: 'Hiragino Kaku Gothic ProN', Meiryo, 'Yu Gothic', sans-serif;
+  --ifm-background-color: transparent;
+  --ifm-navbar-height: 62px;
+  --doc-sidebar-width: 285px !important;
+  --pm-serif: 'Hiragino Mincho ProN', 'Yu Mincho', 'YuMincho', 'MS PMincho', serif;
+  --pm-gold: #a39a72;
+  --pm-text-light: #dad7d7;
 }
 
-/* The original pages set their own list and spacing: keep Infima's from doubling them. */
-.contents { padding: 15px 0; min-height: 0; background-size: auto; }
-.contents ul { padding-left: 0; }
+/* ---- the backdrop (common.css #wrap .wrap_inr) ------------------------------------------- */
+html {
+  background: url(/img/common/img/bg/common.jpg) no-repeat center top #dcdcdc;
+  background-size: max(100%, 1920px) auto;
+}
+body { background: transparent; }
 
-/* The platform and device switches (PlatformSelect). */
+/* ---- the global navigation (parts.css ._parts_ui_globalnavi) ------------------------------ */
+.navbar {
+  position: relative;
+  background: transparent;
+  box-shadow: none;
+  height: auto;
+  padding: 26px 0 0;
+}
+.navbar__inner {
+  max-width: 1020px;
+  height: 62px;
+  margin: 0 auto;
+  padding: 0 46px 8px;
+  background: url(/img/common/img/parts/_parts_ui_globalnavi_bg.png) no-repeat center top;
+}
+.navbar__items { height: 100%; }
+.navbar__item { padding: 0; }
+.gnavi-tab,
+.navbar__link.gnavi-tab {
+  display: block;
+  padding: 0 22px;
+  font-family: var(--pm-serif);
+  font-size: 15px;
+  font-weight: bold;
+  line-height: 50px;
+  letter-spacing: 0.02em;
+  color: #a8a291;
+  text-shadow: 0 0 2px #000, 0 1px 1px #000;
+  background: url(/img/common/img/parts/_parts_ui_globalnavi_border.png) no-repeat right center;
+  white-space: nowrap;
+}
+.navbar__link.gnavi-current,
+.navbar__link.gnavi-current:hover {
+  color: #f2e7c4;
+  text-shadow: 0 0 6px #b98a2a, 0 1px 1px #000;
+}
+.navbar__link.gnavi-current { position: relative; }
+.navbar__link.gnavi-current::after {
+  content: '';
+  position: absolute;
+  left: 18%;
+  right: 18%;
+  bottom: 8px;
+  height: 3px;
+  background: radial-gradient(ellipse at center, #e8c66e 0%, rgba(232, 198, 110, 0) 70%);
+}
+.navbar__link.gnavi-simple { font-size: 13px; color: #c9c09a; background: none; }
+.navbar__link.gnavi-simple:hover { color: #fff; text-decoration: none; }
+/* The breadcrumb row under the navigation (parts.css ._parts_ui_globalnavi pankuzu). */
+.pm-crumbs {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 990px;
+  margin: -14px auto 0;
+  padding: 4px 40px 7px;
+  background: linear-gradient(#161514, #262421);
+  border-radius: 0 0 4px 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  font-size: 13px;
+  position: relative;
+}
+.pm-crumbs ol { display: flex; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; }
+.pm-crumbs li { color: #dad7d7; }
+.pm-crumbs li + li::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 10px;
+  margin: 0 10px 0 12px;
+  background: url(/img/common/img/parts/_parts_ui_globalnavi_pankuzu_arrow.png) no-repeat center;
+}
+.pm-crumbs li:not(:last-child) span,
+.pm-crumbs a { color: var(--pm-gold); }
+.pm-crumbs li:only-child span { color: var(--pm-gold); }
+
+/* ---- the column of about 1000 px ------------------------------------------------------- */
+.main-wrapper {
+  max-width: 1010px;
+  width: 100%;
+  margin: 12px auto 0;
+}
+[class*='docsWrapper'] { padding-bottom: 24px; }
+.theme-doc-sidebar-container {
+  margin-top: 0 !important;
+  margin-right: 10px;
+  border-right: 0 !important;
+  background: #1b1a1a;
+  border-radius: 6px 6px 0 0;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
+}
+.theme-doc-sidebar-container [class^='sidebar_'] { padding-top: 0 !important; }
+main[class*='docMainContainer'] > .container { padding: 0 !important; max-width: none !important; }
+main[class*='docMainContainer'] > .container > .row { margin: 0; }
+main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-width: 100% !important; }
+
+/* ---- the left menu (parts.css ._parts_leftMenu, manual.layout.css) ----------------------- */
+.pm-sidebar-head {
+  padding: 10px 0 12px;
+  background: url(/img/common/img/parts/_parts_border.gif) repeat-x bottom left #212021;
+  border-top: 1px solid #343334;
+  border-radius: 6px 6px 0 0;
+}
+.pm-sidebar-head .leftClm_head { display: block; margin: 0 0 0 14px; }
+.pm-sidebar-head .cat_head_border {
+  height: 2px;
+  margin: 5px 0 12px;
+  background: url(/img/common/img/parts/_parts_border.gif) repeat-x;
+}
+.pm-sidebar-head .cat_head_border .inr {
+  height: 6px;
+  padding-top: 2px;
+  background: url(/img/common/img/parts/_deco_lightingHead2.jpg) no-repeat center bottom;
+}
+.pm-search { position: relative; padding: 0 14px; }
+.pm-searchbox input {
+  width: 100%;
+  height: 30px;
+  padding: 0 8px 0 30px;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  background: url(/img/search/img/glass.jpg) no-repeat 6px center #fff;
+  color: #333;
+  font-size: 14px;
+}
+/* The 検索 button (parts.css ._parts_ui_btn): its three slices of _parts_ui_btn.png. */
+._parts_ui_btn { position: relative; display: block; width: 100%; height: 33px; overflow: hidden; font-size: 95%; color: #cac8c8; }
+._parts_ui_btn a { display: block; width: 100%; height: 33px; color: #cac8c8; text-decoration: none; }
+._parts_ui_btn .ui_btn_inr { position: relative; z-index: 2; display: block; width: 100%; height: 33px; padding: 0 25px; box-sizing: border-box; }
+._parts_ui_btn .ui_btn_center {
+  display: block;
+  height: 33px;
+  padding: 8px 0 0;
+  box-sizing: border-box;
+  overflow: hidden;
+  text-align: center;
+  line-height: 1.3;
+  background: url(/img/common/img/parts/_parts_ui_btn.png) repeat-x;
+}
+._parts_ui_btn .ui_btn_left,
+._parts_ui_btn .ui_btn_right {
+  position: absolute;
+  top: 0;
+  z-index: 1;
+  display: block;
+  width: 33px;
+  height: 33px;
+  background: url(/img/common/img/parts/_parts_ui_btn.png) no-repeat;
+}
+._parts_ui_btn .ui_btn_left { left: 0; background-position: 0 -33px; }
+._parts_ui_btn .ui_btn_right { right: 0; background-position: -33px -33px; }
+._parts_ui_btn:hover .ui_btn_left { background-position: 0 -99px; }
+._parts_ui_btn:hover .ui_btn_right { background-position: -33px -99px; }
+._parts_ui_btn:hover .ui_btn_center { background-position: 0 -66px; }
+.contents .submit,
+.pm-search-button { width: 210px; margin: 12px auto 0; }
+.pm-search-button { padding: 0; border: 0; background: none; cursor: pointer; }
+.pm-search-results {
+  position: absolute;
+  z-index: 20;
+  left: 14px;
+  right: -260px;
+  top: 34px;
+  max-height: 70vh;
+  overflow: auto;
+  padding: 8px 12px;
+  background: url(/img/bg_main.jpg) #eed;
+  border: 2px solid #3d1a0b;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+  font-size: 13px;
+}
+.pm-search-results p { display: flex; justify-content: space-between; margin: 0 0 6px; font-weight: bold; }
+.pm-search-results p button { border: 0; background: none; font-size: 16px; cursor: pointer; }
+.pm-search-results ul { margin: 0; padding: 0; list-style: none; }
+.pm-search-results li { padding: 5px 0 5px 22px; border-top: 1px solid #c8c0b0; background: url(/img/icon_page.png) no-repeat 0 8px; }
+.pm-search-results li a { font-weight: bold; color: #5a3410; }
+.pm-search-results li span { display: block; color: #444; font-size: 12px; }
+.theme-doc-sidebar-menu { padding: 0 0 10px; }
+.theme-doc-sidebar-container .menu { padding: 0 !important; }
+.theme-doc-sidebar-container .menu__link {
+  padding: 5px 0 5px 18px;
+  border-radius: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--pm-text-light);
+}
+.theme-doc-sidebar-container .menu__link:hover {
+  background: url(/img/common/img/parts/_parts_leftMenu_over.jpg) no-repeat 10px 22px;
+  color: var(--pm-gold);
+}
+.theme-doc-sidebar-container .menu__link--active,
+.theme-doc-sidebar-container .menu__link--active:hover {
+  background: #323028;
+  color: var(--pm-gold);
+}
+.theme-doc-sidebar-container .menu__list .menu__list { margin: 0; padding-left: 0; }
+.theme-doc-sidebar-item-link-level-1 > .menu__link { padding: 10px 0 10px 18px; }
+/* A section head (manual.layout.css .title_howto …): its serif English title and Japanese
+   subtitle are one image row of _parts_ui_manual_title@2x.png, with the arrow at its end. */
+.menu__list-item.section { margin-top: 0; }
+.menu__list-item.section > .menu__list-item-collapsible {
+  border-top: 1px solid #343334;
+  border-radius: 0;
+  background: url(/img/common/img/parts/_parts_border.gif) repeat-x bottom left #212021;
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.4);
+}
+.theme-doc-sidebar-container .menu__list-item.section > .menu__list-item-collapsible > .menu__link,
+.theme-doc-sidebar-container .menu__list-item.section > .menu__list-item-collapsible > .menu__link:hover {
+  height: 40px;
+  padding: 10px 0;
+  color: transparent;
+  overflow: hidden;
+  /* Over Infima's active and hover backgrounds of a sublist link. */
+  background-color: transparent !important;
+  background-image: url(/img/parts/_parts_ui_manual_title@2x.png) !important;
+  background-repeat: no-repeat !important;
+  background-size: 250px 120px !important;
+  background-origin: content-box !important;
+  background-clip: content-box !important;
+}
+.theme-doc-sidebar-container .menu__list-item.section > .menu__list-item-collapsible > .menu__link:hover { opacity: 0.6; }
+.section.title_howto > .menu__list-item-collapsible > .menu__link { background-position: 15px 0 !important; }
+.section.title_adventure > .menu__list-item-collapsible > .menu__link { background-position: 15px -20px !important; }
+.section.title_combat > .menu__list-item-collapsible > .menu__link { background-position: 15px -40px !important; }
+.section.title_party > .menu__list-item-collapsible > .menu__link { background-position: 15px -60px !important; }
+.section.title_support > .menu__list-item-collapsible > .menu__link { background-position: 15px -80px !important; }
+.menu__list-item.section > .menu__list-item-collapsible > .menu__link::after {
+  position: absolute;
+  right: 13px;
+  top: 14px;
+  width: 12px;
+  min-width: 12px;
+  height: 12px;
+  background: url(/img/parts/_parts_ui_manual_title_arrow.png) no-repeat left bottom;
+  filter: none;
+  transform: none;
+}
+.menu__list-item.section.menu__list-item--collapsed > .menu__list-item-collapsible > .menu__link::after {
+  background-position: left top;
+}
+.menu__list-item.section > .menu__list-item-collapsible > .menu__link { position: relative; }
+.menu__list-item.section > .menu__list { padding: 6px 0 10px; }
+/* A menu entry with its own submenu: the entry links its page, the submenu opens under it. */
+.theme-doc-sidebar-item-category-level-2 > .menu__list-item-collapsible { border-radius: 0; }
+.theme-doc-sidebar-item-category-level-2 > .menu__list-item-collapsible:hover { background: none; }
+.theme-doc-sidebar-item-category-level-2 .menu__caret { display: none; }
+.theme-doc-sidebar-item-category-level-2 > .menu__list-item-collapsible > .menu__link--sublist-caret::after { display: none; }
+.theme-doc-sidebar-item-category-level-2 > .menu__list-item-collapsible--active { background: #323028; }
+.theme-doc-sidebar-item-category-level-2 > .menu__list-item-collapsible--active > .menu__link { color: var(--pm-gold); }
+/* The submenu's pages: the book icon, open on the current page (manual.layout.css). */
+.theme-doc-sidebar-item-link-level-3 > .menu__link,
+.theme-doc-sidebar-item-link-level-3 > .menu__link:hover {
+  padding: 3px 0 3px 49px;
+  font-size: 12px;
+  background: url(/img/icon_page.png) no-repeat 24px center;
+}
+.theme-doc-sidebar-item-link-level-3 > .menu__link--active,
+.theme-doc-sidebar-item-link-level-3 > .menu__link--active:hover {
+  background: url(/img/icon_pageopen.png) no-repeat 22px center;
+}
+.theme-doc-sidebar-item-link-level-3 > .menu__link:hover { color: var(--pm-gold); }
+
+/* ---- the content panel (manual.layout.css #manualController, style_pc.css .main) ---------- */
+.pm-panel {
+  padding: 0 8px 8px;
+  background: #1b1a1a;
+  border-radius: 6px 6px 0 0;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
+}
+.pm-panel-head { color: #e5e3e3; }
+.pm-panel-title {
+  height: 40px;
+  margin: 0 -8px;
+  padding: 10px 0;
+  color: transparent;
+  overflow: hidden;
+  background: url(/img/common/img/parts/_parts_border.gif) repeat-x bottom left #212021;
+  border-top: 1px solid #343334;
+  border-radius: 6px 6px 0 0;
+}
+.pm-panel-title::before {
+  content: '';
+  display: block;
+  height: 20px;
+  background: url(/img/parts/_parts_ui_manual_title@2x.png) no-repeat 15px -100px;
+  background-size: 250px 120px;
+}
+.platform-select {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 10px 9px;
+  font-size: 90%;
+}
+.platform-select .select-platform,
+.platform-select .select-device { display: flex; align-items: center; justify-content: space-between; flex: 1; gap: 12px; }
+.platform-select .select-device { padding-left: 15px; border-left: 2px solid #333; }
+.platform-select .select-platform > span,
+.platform-select .select-device > span { white-space: nowrap; }
+.platform-select select {
+  width: 190px;
+  height: 32px;
+  padding: 0 34px 0 10px;
+  appearance: none;
+  border: 0;
+  border-radius: 2px;
+  background: url(/img/common/img/parts/_parts_form_select_dec.jpg) no-repeat right top #1a1918;
+  box-shadow: inset 0 0 0 1px #3b3a37;
+  color: #e5e3e3;
+  font-size: 14px;
+  cursor: pointer;
+}
+.platform-select select option { color: #000; background: #fff; }
+.device-toggle {
+  display: flex;
+  width: 140px;
+  height: 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow: hidden;
+  background: url(/img/common/img/parts/_parts_form_radio_dec.jpg) no-repeat left top;
+}
+.device-toggle.right { background-position: left bottom; }
+.device-toggle li { width: 70px; }
+.device-toggle button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.device-toggle button img { height: 16px; width: auto; }
+.device-toggle button[aria-pressed='false'] img { opacity: 0.5; }
+
+/* The parchment fills the whole panel (style_pc.css .main, .main>header, nav.*, footer). */
+.pm-main {
+  position: relative;
+  background: url(/img/bg_main.jpg) left top repeat #eed;
+  color: #000;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.pm-main article { margin: 0; }
+.pm-strip {
+  height: 39px;
+  background: url(/img/header_title.png) left top no-repeat #c8c0b8;
+  border-bottom: 1px solid #aaa;
+}
+.pm-strip p { display: none; }
+.pm-breadcrumbs {
+  padding: 10px 16px;
+  background: url(/img/bg_breadcrumbs.jpg) left top #333;
+  color: #fff;
+  text-align: center;
+}
+.pm-breadcrumbs p { margin: 0; }
+.pm-breadcrumbs span.current { font-size: 1.2em; }
+.pm-breadcrumbs span.current::after { content: '\25bc'; margin-left: 4px; font-size: 14px; color: #888; }
+.pm-subnav {
+  margin: -4px 20px 24px;
+  padding: 0 0 4px 12px;
+  overflow: hidden;
+  background: url(/img/bg_breadcrumbs.jpg) left top #333;
+  border-radius: 0 0 6px 6px;
+}
+.pm-subnav ul { margin: 0; padding: 0; list-style: none; }
+.pm-subnav li {
+  float: left;
+  padding: 3px 12px 3px 26px;
+  background: url(/img/icon_page.png) no-repeat 4px center;
+}
+.pm-subnav li.current { background: url(/img/icon_pageopen.png) no-repeat 0 center; }
+.pm-subnav a,
+.pm-subnav .missing-link { font-size: 12px; text-decoration: underline; color: #ddd; }
+.pm-subnav a:hover { color: #fc6; }
+.pm-subnav li.current a { text-decoration: none; color: #fc6; cursor: default; }
+.pm-footer {
+  position: relative;
+  margin-top: 16px;
+  padding: 136px 0 8px;
+  background: url(/img/footer_logo.gif) center top no-repeat;
+  text-align: center;
+}
+.pm-footer p { margin: 0; color: #000; }
+.pm-footer .btn_prev,
+.pm-footer .btn_next {
+  position: absolute;
+  top: 20px;
+  width: 80px;
+  height: 54px;
+  border-radius: 6px;
+  background-color: #c8c0b0;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+.pm-footer .btn_prev span,
+.pm-footer .btn_next span { display: none; }
+.pm-footer .btn_prev { left: 20px; background-image: url(/img/btn_prev.png); }
+.pm-footer .btn_next { right: 20px; background-image: url(/img/btn_next.png); }
+.pm-footer .btn_prev:hover,
+.pm-footer .btn_next:hover { background-color: #fffff0; }
+
+/* ---- the original contents stylesheet, against Infima's defaults ----------------------- */
+.markdown > .contents { margin: 0; }
+.contents { min-height: 0; }
+.contents ul { padding-left: 0; }
+.contents h2,
+.contents h3,
+.contents h4 { --ifm-h2-font-size: inherit; }
+.markdown .contents h2 { margin: 16px 54px; font-size: 20px; line-height: 56px; }
+.markdown .contents h3 { margin: 40px 20px 12px; font-size: 16px; line-height: 40px; }
+.contents table { display: table; overflow: visible; border-collapse: collapse; }
+.contents table tr { background: none; border: 0; }
+.contents table th,
+.contents table td {
+  /* The text is Japanese with English words: break between characters, never inside a word. */
+  word-break: normal;
+  overflow-wrap: normal;
+  line-break: strict;
+}
+/* The site shows the PC copy, as the original did on PC: not the phone (SET_sp) or in-game
+   (SET_nf) blocks, which the in-game HTML copy keeps. */
+.contents .SET_sp,
+.contents .SET_nf { display: none; }
+/* The platform logo on the top page: its SVG paths draw in their own units. */
+.contents svg { fill: #000; }
+
+/* ---- the platform and device switches (PlatformSelect) ---------------------------------- */
 html[data-platform='PS3'] .FLT_PS4,
 html[data-platform='PS3'] .FLT_Windows,
 html[data-platform='PS4'] .FLT_PS3,
@@ -27,9 +472,32 @@ html[data-device='pad'] .FLT_KEYBOARD,
 html[data-device='keyboard'] .FLT_PAD {
   display: none !important;
 }
-.platform-select { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin-bottom: 1rem; font-size: 0.9rem; }
-.device-select button { margin-left: 0.25rem; border: 1px solid #aaa; background: #fff; padding: 0.1rem 0.6rem; cursor: pointer; }
-.device-select button.active { background: var(--ifm-color-primary); color: #fff; }
 
 .missing-img { display: inline-block; color: #888; font-size: 90%; border: 1px dashed #bbb; padding: 0 0.3em; }
 .missing-link { text-decoration: underline dotted; color: #888; }
+
+/* ---- the site's footer ---------------------------------------------------------------- */
+.footer { background: rgba(10, 10, 10, 0.92); }
+
+/* ---- narrow widths: no backdrop, the menu folds into the drawer as Docusaurus does --------- */
+@media (max-width: 996px) {
+  html { background: #e8e4da; }
+  .navbar { padding: 0; background: #1b1a1a; }
+  .navbar__inner { height: auto; padding: 0 12px; background: none; }
+  .navbar__items > .navbar__item:not(.navbar__toggle):not(.navbar__brand) { display: none; }
+  .pm-crumbs { margin: 0; border-radius: 0; padding: 4px 16px 6px; }
+  .main-wrapper { margin-top: 0; }
+  .pm-panel { border-radius: 0; padding: 0; }
+  .pm-panel-title { margin: 0; border-radius: 0; }
+  .platform-select { flex-direction: column; align-items: stretch; gap: 8px; }
+  .platform-select .select-device { padding-left: 0; border-left: 0; }
+  .navbar__toggle { color: #dad7d7; }
+  .navbar-sidebar { background: #1b1a1a; }
+  .navbar-sidebar .menu__link { color: var(--pm-text-light); }
+  .navbar-sidebar .menu__link--active { color: var(--pm-gold); background: #323028; }
+  .navbar-sidebar .menu__list-item.section > .menu__list-item-collapsible { border-top: 1px solid #343334; background: #212021; }
+}
+@media (max-width: 700px) {
+  .markdown .contents h2 { margin: 16px 28px; white-space: normal; line-height: 1.4; padding: 15px 0; }
+  .contents { padding: 15px 16px; }
+}

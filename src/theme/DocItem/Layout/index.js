@@ -1,0 +1,65 @@
+// The original manual's content panel (archive/manual/css/style_pc.css .main and
+// manual.layout.css #manualController): the "Play Manual" header bar with the platform and
+// device switches, then the parchment with the header strip, the breadcrumb, the page's
+// submenu, the page, and the footer with the submenu's PREV/NEXT buttons.
+import React from 'react';
+import Link from '@docusaurus/Link';
+import { useDoc } from '@docusaurus/plugin-content-docs/client';
+import ContentVisibility from '@theme/ContentVisibility';
+import DocItemContent from '@theme/DocItem/Content';
+import PlatformSelect from '@site/src/components/PlatformSelect';
+import frames from '@site/src/data/frame.generated.json';
+
+function SubnavEntry({ entry, current }) {
+  if (!entry.id) return <span className="missing-link" title={entry.page}>{entry.label}</span>;
+  if (current) return <Link to={`/${entry.id}`} aria-current="page">{entry.label}</Link>;
+  return <Link to={`/${entry.id}`}>{entry.label}</Link>;
+}
+
+export default function DocItemLayout({ children }) {
+  const { metadata } = useDoc();
+  const frame = frames[metadata.id];
+  const at = frame ? frame.subnav.findIndex((e) => e.id === metadata.id) : -1;
+  const prev = at > 0 ? frame.subnav[at - 1] : null;
+  const next = frame && at >= 0 && at < frame.subnav.length - 1 ? frame.subnav[at + 1] : null;
+  return (
+    <div className="pm-panel">
+      <div className="pm-panel-head">
+        <p className="pm-panel-title">Play Manual プレイマニュアル</p>
+        <PlatformSelect />
+      </div>
+      <div className="pm-main">
+        <ContentVisibility metadata={metadata} />
+        {frame && (
+          <>
+            <header className="pm-strip">
+              <p>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</p>
+            </header>
+            <nav className="pm-breadcrumbs">
+              <p>
+                {frame.crumbs[0]} &gt; <span className="current">{frame.crumbs[1]}</span>
+              </p>
+            </nav>
+            <nav className="pm-subnav">
+              <ul>
+                {frame.subnav.map((e) => (
+                  <li key={e.id || e.page} className={e.id === metadata.id ? 'current' : undefined}>
+                    <SubnavEntry entry={e} current={e.id === metadata.id} />
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          </>
+        )}
+        <article>
+          <DocItemContent>{children}</DocItemContent>
+        </article>
+        <footer className="pm-footer">
+          {prev?.id && <Link className="btn_prev" to={`/${prev.id}`} title={prev.label}><span>PREV</span></Link>}
+          {next?.id && <Link className="btn_next" to={`/${next.id}`} title={next.label}><span>NEXT</span></Link>}
+          <p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
+        </footer>
+      </div>
+    </div>
+  );
+}

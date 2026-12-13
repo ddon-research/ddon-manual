@@ -1,46 +1,41 @@
 import React, { useEffect, useState } from 'react';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 // The original manual's platform and device switches (manual.js `platformFilter`, the
-// `controller_select` radio): the choice is kept in localStorage and set on <html> as
-// data-platform / data-device; src/css/custom.css hides the FLT_* blocks of the other
-// platforms or device. With no choice, and with no JavaScript, every block shows.
+// `controller_select` radio, manual.layout.css #manualController): the choice is kept in
+// localStorage and set on <html> as data-platform / data-device; src/css/custom.css hides the
+// FLT_* blocks of the other platforms or device. The original showed Windows® and the pad
+// first; without JavaScript every block shows.
 const PLATFORMS = [
-  ['', 'すべて'],
   ['PS3', 'PlayStation®3'],
   ['PS4', 'PlayStation®4'],
   ['Windows', 'Windows®'],
 ];
 const DEVICES = [
-  ['', 'すべて'],
-  ['pad', 'パッド'],
-  ['keyboard', 'キーボード'],
+  ['pad', 'パッド', '/img/common/img/icon/icon-pad.png'],
+  ['keyboard', 'キーボード', '/img/common/img/icon/icon-keyboard.png'],
 ];
 
-function useStored(key) {
-  const [value, setValue] = useState('');
+function useStored(key, fallback) {
+  const [value, setValue] = useState(fallback);
   useEffect(() => {
-    setValue(window.localStorage.getItem(key) || '');
-  }, [key]);
+    setValue(window.localStorage.getItem(key) || fallback);
+  }, [key, fallback]);
   useEffect(() => {
-    const attr = `data-${key.replace('ddon-manual-', '')}`;
-    if (value) {
-      window.localStorage.setItem(key, value);
-      document.documentElement.setAttribute(attr, value);
-    } else {
-      window.localStorage.removeItem(key);
-      document.documentElement.removeAttribute(attr);
-    }
+    window.localStorage.setItem(key, value);
+    document.documentElement.setAttribute(`data-${key.replace('ddon-manual-', '')}`, value);
   }, [key, value]);
   return [value, setValue];
 }
 
 export default function PlatformSelect() {
-  const [platform, setPlatform] = useStored('ddon-manual-platform');
-  const [device, setDevice] = useStored('ddon-manual-device');
+  const [platform, setPlatform] = useStored('ddon-manual-platform', 'Windows');
+  const [device, setDevice] = useStored('ddon-manual-device', 'pad');
+  const icons = { pad: useBaseUrl(DEVICES[0][2]), keyboard: useBaseUrl(DEVICES[1][2]) };
   return (
     <div className="platform-select">
-      <label>
-        プラットフォーム選択{' '}
+      <label className="select-platform">
+        <span>プラットフォーム選択</span>
         <select value={platform} onChange={(e) => setPlatform(e.target.value)}>
           {PLATFORMS.map(([v, l]) => (
             <option key={v} value={v}>
@@ -49,14 +44,18 @@ export default function PlatformSelect() {
           ))}
         </select>
       </label>
-      <span className="device-select">
-        デバイス選択{' '}
-        {DEVICES.map(([v, l]) => (
-          <button key={v} type="button" className={device === v ? 'active' : ''} onClick={() => setDevice(v)}>
-            {l}
-          </button>
-        ))}
-      </span>
+      <div className="select-device">
+        <span>デバイス選択</span>
+        <ul className={device === 'keyboard' ? 'device-toggle right' : 'device-toggle left'}>
+          {DEVICES.map(([v, l]) => (
+            <li key={v}>
+              <button type="button" aria-pressed={device === v} title={l} onClick={() => setDevice(v)}>
+                <img src={icons[v]} alt={l} />
+              </button>
+            </li>
+          ))}
+        </ul>
+      </div>
     </div>
   );
 }

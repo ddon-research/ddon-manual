@@ -263,12 +263,10 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 | target | referenced by |
 | --- | --- |
 
-## Pages not in the original menu (7)
+## Pages not in the original menu (5)
 
 - ClanHome.html
 - Event.html
 - FriendSignUp.html
-- Labyrinth.html
 - PhotoMode.html
 - ResetTime.html
-- SpecialItem.html

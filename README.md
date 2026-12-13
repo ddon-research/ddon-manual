@@ -12,7 +12,9 @@ preservation.
   `wayback_machine_downloader -s -c 20 -t 20191128061715 members.dd-on.jp/*` (the archive's
   `readme.md`);
 - `archive/manual/`: the folder `manual/` whole, once at <https://members.dd-on.jp/manual/>;
-- `archive/common/`: the files of <https://members.dd-on.jp/common/> the manual's pages load;
+- `archive/common/`: the files of <https://members.dd-on.jp/common/> the manual's pages load,
+  and the members site's frame around them (the backdrop, the global navigation, the left
+  menu's borders and buttons), from the same archive's `reconstructed/common/`;
 - `archive/search/`: the three images of <https://members.dd-on.jp/search/> the manual's
   stylesheet names;
 - `archive/SOURCES.tsv`: each file's original URL and the newest Wayback capture the archive's
@@ -30,9 +32,16 @@ Everything outside `archive/` is the port, made from the archive by `tools/port.
   their order;
 - `static/img/`: the images the pages and the original content stylesheet use, local;
 - `src/css/contents.generated.css`: the original `contents_pc.css`, its images local;
+- `src/theme/` and `src/css/custom.css`: the original frame, from the archive's stylesheets
+  and images: the members site's backdrop and global navigation with its breadcrumb row, the
+  left menu (the Play Manual plate, the keyword search, the section titles, the book icons),
+  and the content panel (the header bar with the switches, the parchment, the header strip,
+  the page's breadcrumb and submenu, the PREV/NEXT buttons); `src/data/frame.generated.json`
+  holds each page's breadcrumb and submenu, `static/search-index.json` the search's text;
 - `src/components/`: the original jQuery interactions as React components: the platform
-  (PS3/PS4/Windows) and device (pad/keyboard) switches, kept in `localStorage`; with no choice,
-  and without JavaScript, every block shows;
+  (PS3/PS4/Windows, Windows® first as the original) and device (pad/keyboard) switches, kept
+  in `localStorage`, and the left menu's keyword search over the pages' titles and text;
+  without JavaScript every block shows;
 - `static/nojs/`: a plain HTML copy of every page (relative links, one stylesheet, no script)
   for old embedded browsers such as the game's own; every page links it as "シンプル版";
 - `MISSING.md`: what the archive never captured (images, pages) and the pages the menu lacks.

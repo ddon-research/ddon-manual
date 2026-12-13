@@ -47,9 +47,16 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       colorMode: { defaultMode: 'light', disableSwitch: true, respectPrefersColorScheme: false },
+      // The members site's global navigation (common/css/parts.css): its tabs as plain labels,
+      // the manual's own the one link; src/theme/Navbar adds the breadcrumb row under it.
       navbar: {
-        title: 'DDON プレイマニュアル',
-        items: [{ type: 'html', position: 'right', value: '<a href="nojs/index.html" target="_self">シンプル版</a>' }],
+        items: [
+          { type: 'html', position: 'left', value: '<span class="gnavi-tab">メンバーサイト</span>' },
+          { type: 'html', position: 'left', value: '<span class="gnavi-tab">レスタニアニュース</span>' },
+          { to: '/', label: 'プレイマニュアル', position: 'left', className: 'gnavi-tab gnavi-current', activeBaseRegex: '.*' },
+          { type: 'html', position: 'left', value: '<span class="gnavi-tab">ショップ＆グッズ</span>' },
+          { type: 'html', position: 'right', value: '<a class="gnavi-tab gnavi-simple" href="nojs/index.html" target="_self">シンプル版</a>' },
+        ],
       },
       footer: {
         style: 'dark',

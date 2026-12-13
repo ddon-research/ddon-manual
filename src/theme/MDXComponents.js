@@ -3,7 +3,6 @@ import MDXComponents from '@theme-original/MDXComponents';
 import Link from '@docusaurus/Link';
 import { Img, MissingImg } from '@site/src/components/Img';
 import MissingLink from '@site/src/components/MissingLink';
-import PlatformSelect from '@site/src/components/PlatformSelect';
 
 export default {
   ...MDXComponents,
@@ -11,5 +10,4 @@ export default {
   Img,
   MissingImg,
   MissingLink,
-  PlatformSelect,
 };

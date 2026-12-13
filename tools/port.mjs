@@ -114,6 +114,9 @@ function attrs(n, skip = []) {
     if (skip.includes(a.name) || DROP(a.name)) continue;
     const name = RENAME[a.name] || a.name;
     if (a.name === 'style') out.push(`style=${styleObject(a.value)}`);
+    // JSX reads no escapes in a quoted attribute: a value with a newline (the platform logos'
+    // SVG paths), a quote or a backslash goes in as a JS string, or its path breaks there.
+    else if (/[\n\r\t"\\]/.test(a.value)) out.push(`${name}={${JSON.stringify(a.value)}}`);
     else out.push(`${name}=${JSON.stringify(a.value)}`);
   }
   return out.length ? ' ' + out.join(' ') : '';
@@ -201,7 +204,10 @@ function readMenu() {
   for (const dl of walk(doc)) {
     if (dl.tagName !== 'dl' || !hasClass(dl, 'accordion')) continue;
     const dt = (dl.childNodes || []).find((x) => x.tagName === 'dt');
-    const label = textOf(find(dt, (x) => hasClass(x, 'read')) || dt).replace(/\s+/g, ' ').trim();
+    const read = find(dt, (x) => hasClass(x, 'read'));
+    const label = textOf(read || dt).replace(/\s+/g, ' ').trim();
+    // The section's title image (manual.layout.css .title_howto …): the sidebar draws it.
+    const title = (attr(read || dt, 'class') || '').split(/\s+/).find((c) => c.startsWith('title_'));
     const items = [];
     for (const dd of dl.childNodes || []) {
       if (dd.tagName !== 'dd') continue;
@@ -211,10 +217,14 @@ function readMenu() {
         const label = textOf(a).replace(/\s+/g, ' ').trim();
         const platforms = (attr(dd, 'class') || '').split(/\s+/).filter((c) => c.startsWith('FLT_'));
         if (r.kind === 'page') items.push({ file: r.file, to: r.to, label, platforms });
-        else if (r.kind === 'missing') note(report.missingPages, r.to, 'menu.html');
+        else if (r.kind === 'missing') {
+          note(report.missingPages, r.to, 'menu.html');
+          // A menu entry whose page the archive lacks still heads the pages of its submenu.
+          items.push({ file: r.to, label, platforms, missing: true });
+        }
       }
     }
-    cats.push({ label, items });
+    cats.push({ label, title, items });
   }
   return cats;
 }
@@ -234,6 +244,8 @@ for (const c of menu) for (const it of c.items) if (!seen.has(it.file)) { seen.a
 const pages = fs.readdirSync(archive).filter((f) => f.endsWith('.html') && !SKIP.has(f)).sort();
 const titles = {};
 const bodies = {};
+// The left menu's keyword search (src/components/SearchBox) reads each page's title and text.
+const search = [];
 // Each page's own submenu, [file, label] in order: the old pages' nav.subnav, the newer pages'
 // setManualSubmenu(new Array([...], ...)) call.
 const groups = {};
@@ -260,20 +272,47 @@ for (const file of pages) {
     `title: ${JSON.stringify(title)}`,
     `slug: ${JSON.stringify(slugOf(file))}`,
     file === 'index.html' ? 'sidebar_label: "トップ"' : null,
+    // The page's own h2 banner is its title, as in the original: no h1 above it.
+    'hide_title: true',
     `custom_edit_url: null`,
     '---',
   ].filter(Boolean).join('\n');
-  // The body goes on lines of its own: one JSX tree, so MDX reads no Markdown inside it.
-  const mdx = `${front}\n\n{/* Ported from archive/manual/${file} by tools/port.mjs: edit the port, not this file. */}\n\n<PlatformSelect />\n\n<div className="contents">\n${body}\n</div>\n`;
+  // The body goes on lines of its own: one JSX tree, so MDX reads no Markdown inside it. The
+  // frame (header bar, breadcrumb, submenu, footer) is the theme's (src/theme/DocItem/Layout).
+  const mdx = `${front}\n\n{/* Ported from archive/manual/${file} by tools/port.mjs: edit the port, not this file. */}\n\n<div className="contents">\n${body}\n</div>\n`;
   fs.writeFileSync(path.join(docsDir, id + '.mdx'), mdx);
   report.pages.push(file);
+  search.push({ id: id === 'index' ? '' : id, title, text: nodes.map(textOf).join(' ').replace(/\s+/g, ' ').trim() });
 }
 
 // The sidebar: the top page, then the menu's categories in its order; a menu page with a
 // submenu becomes a category of its own, its page the category's link.
 const placed = new Set(['index.html', ...seen]);
-const entry = (it) => {
-  const g = (groups[it.file] || []).filter(([f]) => f !== it.file);
+// The submenu a menu entry heads: its page's own, or for a page the archive lacks, the submenu of
+// the pages that name it first.
+const groupHeadedBy = (it) => {
+  if (!it.missing) return groups[it.file] || [];
+  const page = pages.find((f) => groups[f]?.[0]?.[0] === it.file);
+  return page ? groups[page] : [];
+};
+// Each page's place for the theme's frame (src/theme/DocItem/Layout): the breadcrumb (section,
+// menu entry) and its submenu, as the original's nav.breadcrumbs and nav.subnav drew them.
+const frame = {};
+const entry = (it, cat) => {
+  const group = groupHeadedBy(it);
+  const subnav = (group.length ? group : [[it.file, it.label]]).map(([f, label]) =>
+    pageExists(f) ? { id: f.replace(/\.html$/, ''), label } : { page: f, label });
+  for (const s of subnav) if (s.id && !frame[s.id]) frame[s.id] = { crumbs: [cat.label, it.label], subnav };
+  if (it.missing) {
+    const items = [];
+    for (const s of subnav) {
+      if (!s.id || placed.has(s.id + '.html')) continue;
+      placed.add(s.id + '.html');
+      items.push({ type: 'doc', id: s.id, label: s.label });
+    }
+    return items.length ? { type: 'category', label: it.label, collapsed: true, items } : null;
+  }
+  const g = group.filter(([f]) => f !== it.file);
   const cls = it.platforms.length ? { className: it.platforms.join(' ') } : {};
   const id = it.file.replace(/\.html$/, '');
   if (!g.length) return { type: 'doc', id, label: it.label, ...cls };
@@ -296,7 +335,8 @@ for (const c of menu) {
     label: c.label,
     collapsible: true,
     collapsed: true,
-    items: c.items.map(entry),
+    ...(c.title ? { className: `section ${c.title}` } : {}),
+    items: c.items.map((it) => entry(it, c)).filter(Boolean),
   });
 }
 report.notInMenu = pages.filter((f) => !placed.has(f));
@@ -304,6 +344,29 @@ if (report.notInMenu.length) {
   sidebar.push({ type: 'category', label: 'その他', collapsed: true, items: report.notInMenu.map((f) => f.replace(/\.html$/, '')) });
 }
 fs.writeFileSync(path.join(root, 'sidebars.generated.json'), JSON.stringify({ manual: sidebar }, null, 2) + '\n');
+fs.writeFileSync(path.join(root, 'static', 'search-index.json'), JSON.stringify(search) + '\n');
+fs.mkdirSync(path.join(root, 'src', 'data'), { recursive: true });
+fs.writeFileSync(path.join(root, 'src', 'data', 'frame.generated.json'), JSON.stringify(frame, null, 2) + '\n');
+
+// The frame's images (the members site's backdrop and navigation, the manual's sidebar plate,
+// header strip, icons and buttons), from the archive like the pages' own.
+const FRAME_IMAGES = [
+  'img/leftClm_head.jpg', 'img/parts/_parts_ui_manual_title@2x.png', 'img/parts/_parts_ui_manual_title_arrow.png',
+  'img/icon_page.png', 'img/icon_pageopen.png', 'img/bg_main.jpg', 'img/bg_breadcrumbs.jpg',
+  'img/header_title.png', 'img/footer_logo.gif', 'img/btn_next.png', 'img/btn_prev.png',
+  '/common/img/bg/common.jpg', '/common/img/parts/_parts_ui_globalnavi_bg.png',
+  '/common/img/parts/_parts_ui_globalnavi_border.png', '/common/img/parts/_parts_ui_globalnavi_pankuzu_arrow.png',
+  '/common/img/parts/_parts_border.gif', '/common/img/parts/_deco_lightingHead2.jpg',
+  '/common/img/parts/_parts_leftMenu_over.jpg', '/common/img/parts/_parts_form_select_dec.jpg',
+  '/common/img/parts/_parts_form_radio_dec.jpg', '/common/img/parts/_parts_ui_btn.png',
+  '/common/img/icon/icon-pad.png', '/common/img/icon/icon-keyboard.png', '/common/img/logo/logo_capcom.png',
+  '/search/img/glass.jpg',
+];
+for (const f of FRAME_IMAGES) {
+  const r = resolveImage(f);
+  if (!r || r.missing) throw new Error(`frame image not in the archive: ${f}`);
+  copyImage(r);
+}
 
 // ---- the no-JavaScript fallback: plain HTML, relative links, one stylesheet ----------------
 function html(n, page) {
@@ -336,7 +399,7 @@ function html(n, page) {
 const navList = ['<ul class="nav">', '<li><a href="index.html">トップ</a></li>'];
 for (const c of menu) {
   navList.push(`<li>${c.label}<ul>`);
-  for (const it of c.items) navList.push(`<li><a href="${it.file}">${it.label}</a></li>`);
+  for (const it of c.items) if (!it.missing) navList.push(`<li><a href="${it.file}">${it.label}</a></li>`);
   navList.push('</ul></li>');
 }
 navList.push('</ul>');
