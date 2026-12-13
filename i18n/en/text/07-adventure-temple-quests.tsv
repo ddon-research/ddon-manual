@@ -1,0 +1,191 @@
+# Adventure > The White Dragon Temple (Audience Chamber, Central Plaza, Shopping District, Inn District), Quests, Quest Log, Quest Rewards.
+c51a6bf3	The "Audience Chamber" is where you speak with the White Dragon, an important place where your duties as an Arisen are laid upon you.
+1022fd3f	Inn
+a74b51d7	A place to rest and heal your wounds.<1/> Health and stamina recover to their maximum, and status ailments are cured.<2/> The price of a stay differs by location.<3/> It can also cure "Weakened", the status ailment you suffer when you set out again from a location after dying.
+6a6cde6c	With an Option Course subscription it is free at any time.
+dd64ce0a	Vocation / Arts Support
+cf70a396	Arts Support / Vocation
+5fd54a69	The person who changes your vocation and teaches and equips skills and augments.
+e95ad412	Pay "Job Points" to learn the "skills" and "augments" your level allows.<1/> When you level up, it is worth checking whether new techniques have become available.
+34dc996d	If your current vocation does not suit you, you can change to another one right away.
+d7e49e01	Cave Harbor
+268f2045	The harbor where the "Western Expedition ship" for sea missions is moored.<1/> It is also the gateway to the islands of the open sea.
+f8e54312	The events of Lestania unfold through quests.<1/> There are many kinds of quests: some you can take on as a party, others you can clear on your own.
+57b35f5c	Quest Progress
+11085e56	When you progress a quest in a party, the priority quest display switches to the party leader's progress.<1/> When you adventure solo or with only pawns, your own progress log is shown on the right of the screen, but when another player leads, that player's log is shown there instead.<2/> Keep track of your own progress in the "Quest Log" of the Game Menu.
+5a657a2a	In party quests, the reward you get on clearing depends on your progress and the party leader's.
+312ba2bd	Same Progress
+41dd0d97	You get the regular reward, as the leader does.
+52c6f530	Different Progress
+9abe5bdc	You are counted as having helped, and get an Assist Reward instead of the regular reward.
+201ee5bf	The reward you receive may change when the vocation levels in the party differ widely, or when your vocation level is far below the quest's recommended level.<1/> Try to clear quests that suit you together.
+0eec15a0	Checking Progress by Quest Markers
+74a1b3c8	In a party, members whose progress matches the leader's see the sync icon below on the quest markers of the main quests and world quests the party can progress.<1/> The sync icon tells you whether you share the leader's progress or are assisting.
+c4d0fa83	Sync icon
+0f035d61	Main Quests
+2fbc734a	Main quests let you experience the story you weave as an Arisen, the story of the land of Lestania and the people who live there.
+f5d6e5b1	The details of quests in progress can be viewed at any time in the "Quest Log" under "Quest" in the Game Menu.<1/> Look there for the summary, the current objective and the reward.
+6a8f22dd	* A red quest marker shows a main quest.
+181834f8	World Quests
+677816ff	Quests you find while exploring the land of Lestania day by day.<1/> They range from requests from people to sudden encounters with monsters.
+7049b304	* A blue quest marker shows a world quest.
+a27cf749	Discovering World Quests
+3bfbc084	A world quest is either undiscovered, with its details hidden (an Undiscovered Quest), or discovered; which one depends on how many players have cleared it.<1/> A discovered quest shows quest markers in detail and is easier to take on.
+2c8189a7	An Undiscovered Quest gives no information at all, such as who offers it, but if you find and clear it you get a special reward, once only.<1/> Strong enemies can appear in world quests, so always check a quest's recommended level.
+6ee784f4	<1>What are Undiscovered Quests?</1>
+532c39b5	An adventure guide covering the many things happening across Lestania, delivered to every player.<1/> Talk to Seneka in the White Dragon Temple or check it from "Quest" in the Game Menu.<2/> Check the world quest sightings, the players' clear rates and the Grand Mission schedule every day.
+f33a470e	If you want details on a listed quest, you can Rift Teleport to the nearest location.
+16e00177	Today's Party Bonus
+73a86727	The world quests listed under "Today's Party Bonus" in Lestania News give a bonus reward when cleared by a party of two or more players.<1/> The limit on experience earned because of vocation-level differences between party members is also lifted, so they are good for raising party members with low vocation levels.<2/> The bonus quests change daily, so take them on whenever you can.
+b42818ab	World Quest Availability
+1a0308c6	Every world quest is available for a limited time.<1/> Check Lestania News daily for quests whose time is running out.<2/> While it is available, a quest can be accepted and cleared any number of times.
+2c79ff9c	Taking a quest on repeatedly can also add a bonus to its reward, so try it again and again.
+36f3913c	Area Masters and World Quest Info
+885c8324	The Area Master of each region gives information on world quests.<1/> You can see each world quest's recommended level, targets and rewards in detail.
+3011fa26	<1>What is an Area Master?</1>
+ee69e95c	Undiscovered Quests
+d5a143fa	Some world quests are "Undiscovered Quests", with no information about them made public.<1/> Clearing an Undiscovered Quest gives a special reward, the "Hidden Reward".<2/> Once a set number of players have cleared it, it becomes a "Discovered Quest".
+6bfb42dc	As a "Discovered Quest", all the information hidden while it was undiscovered is shown, but clearing it after that no longer gives the Hidden Reward.<1/> When you get information on an Undiscovered Quest, explore Lestania and try to clear it first.
+bd764f4a	What Undiscovered Quests Are Like
+b8850fd2	Their names and rewards cannot be seen in Lestania News.
+581b075c	No quest markers are shown on the map or above NPCs.
+44e8a307	No information is shown in the Area Master's "Area Information" either.
+e2f5d539	Finding Undiscovered Quests
+90bf65ff	You can buy hints on each area's Undiscovered Quests from the Area Master.<1/> With a hint, the quest's rough position is shown on the map and you can see its reward and request details, which makes it easier to find.
+fe982504	Personal Quests
+f8448679	Personal quests are quests you accept and progress on your own.
+3ea286f4	* A green quest marker shows a personal quest.
+1309174a	Board Quests
+85442bf0	Board quests are accepted at the quest boards placed across Lestania.<1/> There are hunt quests, in which you defeat monsters, and delivery quests, in which you obtain and hand in given items.
+937f3e57	A hunt quest is cleared when you defeat the given monsters, a delivery quest when you put the items in the Delivery Box.<1/> Clearing one gives a reward matching the quest's level, so take on as many as you can.<2/> A quest whose request period has passed is cancelled automatically.
+d6051b2a	Board quests titled "Area Order:" ask for more items than others but give many Area Points, so make good use of them.
+970b38e7	* Board quests reset every day at a set time.
+fc0b6fba	* Where there is an "All Clear" button, Golden Gemstones can clear every quest on the board you are viewing.
+40c821c4	<1>About the reset times</1>
+c666bf32	Tutorial Quests
+632dea59	Tutorial quests are useful personal quests that teach the basic controls and the basics of the game.<1/> They introduce many features, so we recommend clearing them before playing in parties or setting out on wider adventures.
+37ea672e	Area Quests
+19b49e57	When your "Area Rank", your reputation in an area, reaches a certain level, personal quests that involve you more deeply in the region's problems, "Area Quests", appear.<1/> To raise your reputation in the area further, you must clear these trial quests as well as earn points.<2/> Prepare well before taking on the strong enemies and sealed dungeons they set you.
+700ffc63	Personal Quests in Party Play
+05fd6a81	Personal quest progress is kept per player, but apart from some personal quests you can progress and clear them in party play too.<1/> Team up with other players to get help or to work towards the same goal.
+303b0c5b	Special Board Quests
+f1f85d08	Besides the usual quest board, the White Dragon Temple has a Special Quest Board.<1/> It offers difficult quests that give a great deal of experience when cleared.<2/> When every quest on it is cleared, its quests are reloaded.
+237d4a0f	As with the usual board quests, Golden Gemstones can clear them all at once, but each time you clear all and reload, more Golden Gemstones are needed the next time.
+504b6a3e	Quest Limits
+6497dc31	Accept Requirements
+fdb98b1d	Some quests require a level, a vocation or the like, and cannot be accepted until you meet the requirements.<1/> Check them on the screen when you accept.
+5c32f259	Quest Limit
+a9c5f17b	You can accept and progress up to 10 quests at once; at the limit, you cannot accept another.<1/> Then choose a quest you do not need and use "Cancel Quest".
+0106f3ee	* The limit can be raised by activating the "Adventure Passport".
+0bca9deb	Waiting Quests
+67e45d9b	When you accept quests past the limit, up to 5 can be kept in the Quest Log as "waiting", to accept later.<1/> Use this when you want to accept many at once, and sort them out in the Quest Log.
+4a154bb8	Handing In Items
+0471c180	Keep the following in mind when handing in items for a quest.
+e08bae6b	When you put items in the "Delivery Box" for a board quest, items both in your inventory (Item Bag) and in your Storage Box can be handed in.
+f3740091	When you hand items to an NPC for a world quest, personal quest or similar, only items in your inventory (Item Bag) can be handed in.
+3dc14d1b	* When you progress a delivery quest such as a world quest in a party with other players, the items to hand in are managed by the party.<1/> If you leave the party or quit the game partway, the items being handed in are lost, so take care.
+5fedfb9c	The details of quests are recorded in the Quest Log in the Game Menu.<1/> Check the summary, rewards and progress there.
+9fb0204b	Check Map
+e5591766	See the quest's current target position on the map.
+2a9638a7	Priority Quests
+b9e52647	Up to 3 quests can be set as "Priority Quests".<1/> The priority setting can also be removed.
+5278feea	Cancel Quest
+fb204c3c	Cancel the chosen quest.<1/> A cancelled quest appears again in its original place when you leave and re-enter a location.
+01bbb298	* Important quests cannot be cancelled.
+6e67ab9c	What Priority Quests Do
+30ceb781	A priority quest gets the following.
+077a8e09	Its current sub-objective is always shown on screen.
+254bc4ab	Its quest marker changes, so it stands out from other quests.
+e028e670	Set one when there is a quest you want to focus on.
+0a730533	My Quests and Party Quests
+ea11397d	The Quest Log switches between "My Quests" and "Party Quest Info".
+914c0cf3	My Quests: the state of the quests you have accepted.
+dbc7111c	Party Quest Info: in a party, the state of the quests the party leader has accepted (solo quests excluded).
+fe616147	Clearing a quest gives rewards such as experience and items.
+56d9d404	Regular Rewards
+1691adae	Gold, experience, Rift Crystals and the like are received on the spot.
+1750f208	Item Rewards
+cef16192	These are first put in the "Storage Box" in the White Dragon Temple.<1/> Collect them from "Quest Rewards".
+6c93edfb	<1>About the Storage Box</1>
+83eff41a	Shops
+2cf1ccc9	Buy and sell all kinds of items.<1/> There are many kinds, from specialists in equipment, tools or materials to general shops that deal in anything, so pay them a visit.
+18319330	Receiving Revival Power and Login Stamps
+6935b687	Receiving Revival Power / Login Stamps
+b649ed43	Ophelia, the "Recover Revival Power" officer in the temple, gives you Revival Power, which brings you back from "death", once a day, 3 uses at a time.<1/> She also gives you the "Login Stamp", the token earned by logging in each day, so do not forget to collect it daily.
+0a3a8379	Stamp Bonus
+dcd9795e	A seal sent each time you visit this world by logging in, once a day; depending on the number and state of your stamps you get rewards such as Rift Crystals and Silver Tickets.
+baf7dd28	The Silver Tickets from Stamp Bonuses can be used for the Treasure Lot.<1/> A day you forget to collect is missing from the day count, so be sure to collect it.
+ff9186ba	* It can be collected again after the reset time.
+3d2a0685	Kinds of Stamp Bonus
+c03baabe	There are two kinds of Stamp Bonus.
+26327cc6	Consecutive Stamp Bonus
+ffbbc102	A bonus for logging in every day.<1/> The reward changes with the number of consecutive login days.<2/> Consecutive days are counted up to the 8th day; when the run breaks, or after the 8th day, the count starts again from day 1.
+6a7b02f8	Cumulative Stamp Bonus
+4dfd54a3	A bonus for your total login days.<1/> The reward changes with the total.
+7f89ea23	Dragon's Portcrystal
+5fdd20ea	The stone pillar rising in the middle of the temple, the "Dragon's Portcrystal", is used for the instant travel called "Rift Teleport".<1/> Every Arisen can return to it from anywhere on their travels with "Rift Teleport" under "World" in the Game Menu.
+5c59d6ef	The Riftstones in each part of the temple can be reached without spending Rift Crystals, as shortcuts to its facilities.
+3b4d0da6	Across Lestania stand lesser crystals, the "Portcrystals"; once you have visited and unlocked one, you can travel to it instantly by paying "Rift Crystals".
+65b8eda8	Riftstones
+a9f5d5e5	Through the Rift, Riftstones let you hire and return other Arisen's pawns.<1/> Hiring is done from the Riftstone's menu by spending "Rift Crystals".
+e3cb5d2c	Riftstones stand wherever you can form a party.<1/> Summon pawns and change the party leader on your travels at a location with a Riftstone.
+7a7d7ba7	* Available after you make a contract with your Main Pawn.
+fcfa8a6f	Pawn Search
+9802b5bb	Besides searching for Support Pawns by conditions, you can view and hire special pawns.
+196f84db	Pawns You Can View
+2903858c	Other players' pawns
+cca1e5ce	Craft Master Pawns
+1325be9c	Official Pawns
+79d4b808	Friend Pawns
+b3fa7d47	Clan Pawns
+296dad2d	Favorites
+722a31cf	Main Pawns
+1b067de9	Check your Main Pawns' state and invite them to the party, and change the Main Pawn settings that only a Riftstone offers.
+8a00a3b5	Settings
+714c79f6	Allocate Rental Points (converted to Job Points and allocated)
+1bc4a8b0	Pawn reaction settings (assigning emotes)
+ea2d7387	Pawn's Rental History
+4bd37b0a	Pawn's rental restrictions
+0bdd7129	Reset Craft Points<1/> (available by activating the "Craft Skill Reset Right").
+fe83c6ef	Delete a pawn (only with two or more Main Pawns)
+31c8eed9	Support Pawns
+95197566	Check your Support Pawns' state and invite them to the party, and hire or return them.
+563ad3bc	Add a pawn to favorites (viewable in Pawn Search)
+32af4eaf	Return Pawn (return a hired Support Pawn)
+cf5a8475	Pawn Rescue
+d17ffe52	By paying Rift Crystals, you can rescue a lost Main Pawn directly without going to "The Rift".
+cc376f83	* Available by activating the "Adventure Passport".
+9624563e	Adventure Broker
+751a7c9d	The person who arranges party play with other players.<1/> Visit them when forming a party.
+986c85e2	Craft Room
+a3a9d9a0	The place to produce, enhance and customise items and equipment from materials.<1/> Your contracted pawns do their crafting here.
+7ad8a1e0	<1>About crafting</1>
+61b2329c	The place to manage and keep the items and equipment you obtain.<1/> You can carry only so many items, so store your belongings here.<2/> This is also where you collect the reward items from quests and other content.
+04c0307c	* Each location has a gold "Camp Storage Box", usable by activating the "Adventure Passport".
+949f7e23	Lestania News, told by Seneka beside the quest board in the Central Plaza, gives all kinds of information, such as the world quests and Grand Missions under way in this world.
+65a7fd0b	From Lestania News you can also join a Quick Party with others who want to play a listed quest, and enter a Grand Mission while one is running.<1/> Use it as a guide to your daily adventures.<2/> It also shows world quests' recommended levels and reward items, and "Today's Party Bonus", which gives a bonus for taking quests on as a party.
+f8eddf47	* Lestania News can be checked at any time by talking to Seneka or from Quest in the Game Menu.
+353e35da	<1>What are World Quests?</1>
+5438511b	Quest Board
+f7d519a6	The notice board where board quests are accepted.<1/> Requests from all kinds of residents come in daily.<2/> Choose what you want from the "hunt quests" and "delivery quests".
+87b7debf	There are quest boards at locations across the world too.<1/> Each region's board quests differ, so look for a suitable request on your travels.
+52cf2669	Delivery Box
+af62051b	The box where board quest deliveries are handed in.<1/> Come here once you have gathered what is asked for.<2/> Items both in your inventory (Item Bag) and in your Storage Box can be handed in.
+167cbec3	Grand Mission Desk
+9b43a820	Talk to a certain person to enter Grand Missions held for a limited time.<1/> When a mission starts, talk to this person to enter.
+05f8a90b	* The person at the desk depends on the mission.<1/> Check Lestania News during the mission's period to see who it is.
+6f5e4c9c	Ranking Board
+15b0f38a	When you take part in a Grand Mission with rankings, the results are posted on the Ranking Board.<1/> Interim results are announced regularly during the operation, and final results after the analysis period, so stop by to see how the missions you joined went.
+4f0e89a3	* The top 50 can also be seen in Lestania News.
+92a9e6b2	"The White Dragon Temple" is the starting point for every player.<1/> You and the other Arisen blessed by the White Dragon set out from this temple to every corner of Lestania.<2/> When you resume the game, you start in the temple's "Central Plaza", not where you were on your travels.
+b6a6d192	The White Dragon Temple is divided into several districts, each with its own role.
+35b97658	<1>Audience Chamber</1>
+2877e0be	Where you speak with the White Dragon and important figures.<1/>
+e17b9699	<1>Central Plaza</1>
+6dc385cf	The heart of the temple, where everyone gathers.<1/> It has the "Dragon's Portcrystal", the starting point of Rift Teleport, Ophelia the "Revival Power" officer, the "Quest Board" and much more.
+b0a83592	<1>Shopping District</1>
+311226bf	The district with the equipment shop, the item shop, the material shop, the Bazaar and other stores. Make your preparations here before an adventure.<1/> The "Beauty Salon" and the "White Knights' headquarters" are here too.
+8ff6ee4a	<1>Inn District</1>
+afe064d3	Home to the "Inn" and the "Vocation / Arts Support", indispensable for getting ready for battle.<1/> The entrance to the "Cave Harbor" is here too.
+e157b2e4	<1>Cave Harbor</1>
+2218311a	The anchorage where ships prepare for sea missions.
