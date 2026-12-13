@@ -1,0 +1,63 @@
+# How to Play > Controls: Controller.
+ee0caed0	Wireless Controller Controls
+3d638d50	Basic Controls in Combat and Exploration
+14fba1a9	Examine / Help an incapacitated ally / Grab
+3c71b5ee	Normal Skills (vocation-specific attacks)
+72846f25	Jump
+4eb89a8b	Custom Skills in combination with <1/>/<2/>
+4f9877de	<1>Quick Communication</1> / Vocation actions
+e9ec58d1	<1>Multi Shortcut</1> / Vocation actions
+2b68226b	Directional buttons
+16503185	Select the target of a touch action
+2ccc5151	<1>Left stick</1>
+db4bb88d	Move (walk/run)
+b33754fe	Dash while tilting the left stick / Ready or sheathe your weapon without tilting the stick
+edc67583	<1>Right stick</1>
+3681f27a	Camera
+6708aedf	Reset the camera / Press twice quickly to switch the view distance
+1ae42359	Open or close the Game Menu / Skip an event
+b71f4dca	Enter or leave chat mode
+f09d23dc	Basic Controls
+34131ccc	Moving Your Character
+7fdb92f1	Move your character with the <1>left stick</1>.<2/> You move in the direction you tilt it, and your speed goes from walking to running with how far you tilt it.<3/> Press <5/> while tilting the <4>left stick</4> to start dashing.<6/> Dashing uses stamina, so keep an eye on the stamina gauge.
+f9db652e	* The dash continues as long as you keep tilting the <1>left stick</1>, so you need not hold <2/>.
+d803bce0	Climbing
+6e5b9095	Approach a place you can climb, such as a ladder, an ivy-covered rock face or a giant tree, and you take a climbing stance and can climb up.<1/> While climbing, move with the <2>left stick</2>.<3/> Press <5/> while tilting the <4>left stick</4> to leap from hold to hold.
+84eb85e7	Jump with <1/>.<2/> Jumping lets you dodge enemy attacks and make jump attacks.
+884a6392	Press <1/> to reset the camera; press <2/> twice quickly to switch the view distance from the player.
+568683ea	* You can change the camera's rotation direction in "Device Settings".
+a3bf3aeb	Talking and Examining
+641a5325	Press <1/> while a cursor is shown on a person or object to talk to it or examine it.<2/> When several targets are close, switch between them with <3/>.
+1701516f	You attack with Normal Skills.<1/> The attacking Normal Skills differ by vocation.
+2029e612	Guarding
+c498294f	With a vocation that can equip a shield, raise your shield with <1/> to guard against enemy attacks.
+f91477dc	Sheathing and Drawing
+15b387c3	Press <2/> without tilting the <1>left stick</1> to switch between sheathed and drawn.
+9efdf004	* You cannot draw your weapon in a lobby or a base.
+566ae04f	Using Custom Skills
+857bd9c0	Use a Custom Skill by pressing <3/> or <4/> while holding <1/> or <2/>.<5/> Some Custom Skills hit harder with the right timing or extra input.<6/> Custom Skills use stamina.<7/> Assign skills to <8/> or <9/> in Skill Support.
+3b703398	<1>About Skill Support</1>
+4c232e69	Vocation-Specific Controls
+37f33f1c	In combat you fight with the controls particular to each vocation.<1/> Learn what your current vocation does and check its controls.
+e305ae76	Controls While Clinging to an Enemy
+af434132	Approach a medium or larger enemy and press <1/> "Grab" to cling to it.<2/> While clinging, your actions differ from the usual ones.
+57eb7fbe	Hold On
+51c04aeb	* You hold on while the button is held, and stop when you release it.
+fec9aa31	Shake
+f075431a	Normal Skill for clinging only
+8d205d46	Jump Off
+614b733d	Quick Communication
+ec5ec707	Multi Shortcut
+b69f6fa6	Move (up, down, left, right)
+6b0fd523	Reset camera
+38c8c8c1	Shaking an enemy is very important in fights against large enemies.<1/> Learn how the battle flows and fight to your advantage.
+9a371a6c	<1>About Fighting Large Enemies</1>
+59f82a5c	Controls in the Menu Screens
+0f8e5b4d	Confirm
+ebb5d9f2	Toggle details (items, weapons and armor)
+e4bc84e6	Submenu
+332bcc14	Cancel / Back
+2be86374	Switch tabs
+1315de67	Move the cursor
+f859c457	Switch the control window (Storage Box)
+b842b9df	Enter or leave chat controls

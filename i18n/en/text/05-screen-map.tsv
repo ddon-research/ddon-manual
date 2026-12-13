@@ -1,0 +1,89 @@
+# How to Play > Controls and Reading the Screen: Keyboard (rest), ViewMap, ViewScreen.
+3e56161a	E key
+22421540	Left click
+f13fb883	Right click
+6fc249c9	Space key
+9956fc33	Shift key
+08b2c70f	Mouse wheel forward/back
+ceaacdd0	BackSpace key
+58f365d7	Enter key
+f3a1a578	PageUp key
+54613647	PageDown key
+db2267b4	Up arrow key
+7ace1f6e	Down arrow key
+0e78dcd6	The minimap always shown on screen offers different controls depending on how it is displayed.
+ddbb88a4	Normal view
+518bd9f3	<1/> + <2/> | <3/>
+5582d72a	Tab key
+ffadaa0d	Switches the map's display size.
+e24c37d8	<1/> + <2/>
+a05c135e	Changes the scale.
+f726877d	* With mouse and keyboard, the scale of the normal minimap cannot be changed.
+dd002626	Enlarged view
+53d69e1e	* With mouse and keyboard, the minimap cannot stay enlarged.<1/> It is enlarged while <2/> is held.
+8f350f02	<1/> + <2>right stick</2> | <3/>
+7a15be1e	Move the cursor to change the area shown.<1/> Point at a quest marker to see its details.<2/>
+5b2f3b3e	* Releasing <1/> resets the view to center on your position.<2/> With mouse and keyboard, releasing <3/> resets it.
+19be1220	Places a free marker.<1/> Hold [ <2/> + <3/> | <4/> ] to remove the free marker.
+a9c16bee	<1/> + <2/><3/> | <4/> while enlarged
+9ad24e70	Locks the view. <1/> It unlocks when the area changes or when you press [ <2/><3/> | <4/> ] again.<5/> Pressing it while pointing at a quest marker opens that quest directly in the Quest Log.
+1e2c5613	What the Markers Mean
+61306789	Player position
+416c5918	Shows your position.
+f7d73d86	Party
+35e12672	Shows the positions of party members.
+b3236dee	Party member petrified
+13f7329a	Shows incapacitated party members who can be rescued.
+bea969fa	Party member lost
+ee4c43ac	Shows the positions of party members who have died.
+b0af5773	Enemies
+a05e54e9	Shows the positions of enemies.<1/> They are usually white; an enemy a quest asks you to defeat shows in that quest's color, and special enemies such as orb enemies show in a color and size by their kind.
+162bd44a	Gathering
+4cf03d1e	Shows places where you can obtain items, such as enemy drops.
+6cc47146	Dungeon entrance
+1f9c0edb	The entrance to a dungeon.
+f8dd9763	Camp house
+341309b6	A base or facility.
+18959bdb	Destination
+e5b98d20	A quest's destination.<1/> Red marks a main quest's destination, blue a World Quest's and green a solo quest's. The symbol in the icon changes with the quest's state, such as "available", "accepted" or "unavailable".
+df3543f3	* Setting a quest as a priority quest shows its number.
+30b41f0e	Reading the Screen in Combat and Exploration
+2f1aca6e	The hero of this game.<1/> This is the character you control.
+d4cd3316	Other players in the same lobby or playing in your party.
+a5cadb25	Pawns that you or other players lead.
+31e7d0ec	<1>About Pawns</1>
+09f13eaf	Shows the positions of party members, facilities, destinations and so on.<1/> Press [ <3/> while holding <2/> | <4/> ] to switch the minimap's display size.
+0cee750f	<1>About the Map</1>
+ebeeedce	The number of revivals you currently have.
+f86fc770	<1>About Revival Power</1>
+12c2bda2	Shows party members' levels and names.<1/> Pawns show a pawn icon.
+1c3c6242	Shows party members' vocation icons.<1/> The party leader's icon carries an "L" mark.
+98b28a27	Shows party members' health.<1/> It drops when you take hits; at zero you die.
+ec51b944	* With other players in the party you are "incapacitated" instead, and can get back up on the spot if someone helps you up in time.
+480836c9	Magic can restore health up to the "healing limit" (the white part of the health gauge); items can restore it beyond the healing limit.<1/> Staying at an inn restores your health and cures status ailments other than "Debilitation".
+9113e128	Shows party members' stamina.<1/> Dashing, using certain skills and similar actions use stamina.<2/> Stamina recovers by itself while you avoid actions that use it, but at zero you run out of breath and cannot move for a while.
+2d717f87	Shows party members' status ailments.
+5600eb88	<1>About Status Ailments</1>
+be3d624b	Shows the controls for the character's situation.
+dd6207b6	Shows the chat log.
+91afe3ce	<1>About Chat</1>
+c536ea34	Shows the top three quests you have accepted and their sub-objectives.<1/> Set a priority quest to show any quest you like.
+0379ee68	Shows the place name when you enter a new area or spot.
+62b9eace	Shows announcements, such as when you level up or a quest progresses.
+80e2cfef	Shows the experience points (XP) you earned.
+2cdadc1e	Shows the currency you earned.
+3d809a96	Some skills take time to activate while you chant a spell or build up power.<1/> This shows the time until it activates.
+d86ff298	Shows the enemy's name and level.
+1b7f3c0d	<1>About Enemies</1>
+8852730b	Shows the enemy's health.
+202d8216	Shown when you have drawn the enemy's attention
+171eabb0	Shows that the enemy is targeting a character with a tank vocation.
+11fa8a56	Shows the boss's name and level.
+bdba895f	Shows the boss's health.
+2f1ea938	The enemy stamina gauge shown while a boss is enraged.
+6278a52b	A special icon shown when a boss resists someone clinging to it.<1/> There are yellow "Shake Off Action" and red "Burst Action" icons.
+da8e029b	<1>About Clinging</1>
+9ee3bfb0	Shake Off Action
+edd58e72	When the "Shake Off Action" icon appears, input "Hold On" to withstand the enemy's attempt to shake you off.
+3cffd3e7	Burst Action
+eedf1e76	When the "Burst Action" icon appears, input "Jump Off" to avoid the enemy's burst action.

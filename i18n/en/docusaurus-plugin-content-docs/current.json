@@ -1,296 +1,296 @@
 {
   "sidebar.manual.doc.トップ": {
-    "message": "トップ"
+    "message": "Top"
   },
   "sidebar.manual.category.section-基本的な遊び方": {
-    "message": "基本的な遊び方"
+    "message": "How to Play"
   },
   "sidebar.manual.category.ゲームの始め方": {
-    "message": "ゲームの始め方"
+    "message": "Getting Started"
   },
   "sidebar.manual.doc.キャラクターの新規作成/選択/削除": {
-    "message": "キャラクターの新規作成/選択/削除"
+    "message": "Creating, Selecting and Deleting Characters"
   },
   "sidebar.manual.doc.プレイヤーエディット": {
-    "message": "プレイヤーエディット"
+    "message": "Player Edit"
   },
   "sidebar.manual.doc.ワールド・ロビーを選択": {
-    "message": "ワールド・ロビーを選択"
+    "message": "Selecting a World and Lobby"
   },
   "sidebar.manual.doc.ゲームを終了する": {
-    "message": "ゲームを終了する"
+    "message": "Quitting the Game"
   },
   "sidebar.manual.category.操作方法": {
-    "message": "操作方法"
+    "message": "Controls"
   },
   "sidebar.manual.doc.マウス・キーボード操作": {
-    "message": "マウス・キーボード操作"
+    "message": "Mouse and Keyboard Controls"
   },
   "sidebar.manual.category.画面の見方": {
-    "message": "画面の見方"
+    "message": "Reading the Screen"
   },
   "sidebar.manual.doc.マップの見方": {
-    "message": "マップの見方"
+    "message": "Reading the Map"
   },
   "sidebar.manual.category.ゲームメニュー": {
-    "message": "ゲームメニュー"
+    "message": "Game Menu"
   },
   "sidebar.manual.doc.デバイス設定": {
-    "message": "デバイス設定"
+    "message": "Device Settings"
   },
   "sidebar.manual.doc.ゲーム設定": {
-    "message": "ゲーム設定"
+    "message": "Game Config"
   },
   "sidebar.manual.category.ショートカット": {
-    "message": "ショートカット"
+    "message": "Shortcuts"
   },
   "sidebar.manual.doc.簡易コミュニケーション": {
-    "message": "簡易コミュニケーション"
+    "message": "Quick Communication"
   },
   "sidebar.manual.doc.冒険中のリトライ": {
-    "message": "冒険中のリトライ"
+    "message": "Retrying During an Adventure"
   },
   "sidebar.manual.doc.チュートリアル": {
-    "message": "チュートリアル"
+    "message": "Tutorial"
   },
   "sidebar.manual.category.覚者の成長": {
-    "message": "覚者の成長"
+    "message": "Growing as an Arisen"
   },
   "sidebar.manual.doc.レベルアップ": {
-    "message": "レベルアップ"
+    "message": "Leveling Up"
   },
   "sidebar.manual.doc.他のプレイヤーと遊ぶ": {
-    "message": "他のプレイヤーと遊ぶ"
+    "message": "Playing with Others"
   },
   "sidebar.manual.doc.オートラン": {
-    "message": "オートラン"
+    "message": "Auto-run"
   },
   "sidebar.manual.category.section-冒険": {
-    "message": "冒険"
+    "message": "Adventure"
   },
   "sidebar.manual.category.ロビー紹介": {
-    "message": "ロビー紹介"
+    "message": "The Lobby"
   },
   "sidebar.manual.doc.謁見の間": {
-    "message": "謁見の間"
+    "message": "Audience Chamber"
   },
   "sidebar.manual.doc.中央広場": {
-    "message": "中央広場"
+    "message": "Central Plaza"
   },
   "sidebar.manual.doc.商店区": {
-    "message": "商店区"
+    "message": "Shopping District"
   },
   "sidebar.manual.doc.宿場区": {
-    "message": "宿場区"
+    "message": "Inn District"
   },
   "sidebar.manual.category.クエスト": {
-    "message": "クエスト"
+    "message": "Quests"
   },
   "sidebar.manual.doc.クエストログ": {
-    "message": "クエストログ"
+    "message": "Quest Log"
   },
   "sidebar.manual.doc.クエスト報酬": {
-    "message": "クエスト報酬"
+    "message": "Quest Rewards"
   },
   "sidebar.manual.category.イベント": {
-    "message": "イベント"
+    "message": "Events"
   },
   "sidebar.manual.doc.ウォーミッション": {
-    "message": "ウォーミッション"
+    "message": "War Missions"
   },
   "sidebar.manual.category.アイテム": {
-    "message": "アイテム"
+    "message": "Items"
   },
   "sidebar.manual.doc.保管ボックス": {
-    "message": "保管ボックス"
+    "message": "Storage Box"
   },
   "sidebar.manual.category.クラフト": {
-    "message": "クラフト"
+    "message": "Craft"
   },
   "sidebar.manual.doc.カスタムメイド工房": {
-    "message": "カスタムメイド工房"
+    "message": "Custom-Made Workshop"
   },
   "sidebar.manual.doc.バザー": {
-    "message": "バザー"
+    "message": "Bazaar"
   },
   "sidebar.manual.category.世界の探索": {
-    "message": "世界の探索"
+    "message": "Exploring the World"
   },
   "sidebar.manual.doc.エリアマスター": {
-    "message": "エリアマスター"
+    "message": "Area Master"
   },
   "sidebar.manual.doc.アチーブメント": {
-    "message": "アチーブメント"
+    "message": "Achievements"
   },
   "sidebar.manual.category.コンテンツ紹介": {
-    "message": "コンテンツ紹介"
+    "message": "Content Guide"
   },
   "sidebar.manual.doc.サブストーリー": {
-    "message": "サブストーリー"
+    "message": "Substories"
   },
   "sidebar.manual.doc.暗黒の大竜晶破壊戦": {
-    "message": "暗黒の大竜晶破壊戦"
+    "message": "Battle for the Destruction of the Great Dragon Crystal of Darkness"
   },
   "sidebar.manual.doc.黒呪の迷宮": {
-    "message": "黒呪の迷宮"
+    "message": "Bitterblack Maze"
   },
   "sidebar.manual.doc.黒呪装具": {
-    "message": "黒呪装具"
+    "message": "Bitterblack Equipment"
   },
   "sidebar.manual.doc.リワードミッション": {
-    "message": "リワードミッション"
+    "message": "Reward Mission"
   },
   "sidebar.manual.category.section-戦闘": {
-    "message": "戦闘"
+    "message": "Combat"
   },
   "sidebar.manual.doc.ジョブ": {
-    "message": "ジョブ"
+    "message": "Vocations"
   },
   "sidebar.manual.doc.ジョブマスター": {
-    "message": "ジョブマスター"
+    "message": "Job Master"
   },
   "sidebar.manual.category.ジョブ：アタッカー": {
-    "message": "ジョブ：アタッカー"
+    "message": "Vocations: Attacker"
   },
   "sidebar.manual.doc.ハンター": {
-    "message": "ハンター"
+    "message": "Hunter"
   },
   "sidebar.manual.doc.ジョブ：ヒーラー": {
-    "message": "ジョブ：ヒーラー"
+    "message": "Vocations: Healer"
   },
   "sidebar.manual.doc.ジョブ：タンク": {
-    "message": "ジョブ：タンク"
+    "message": "Vocations: Tank"
   },
   "sidebar.manual.category.装備": {
-    "message": "装備"
+    "message": "Equipment"
   },
   "sidebar.manual.doc.武器": {
-    "message": "武器"
+    "message": "Weapons"
   },
   "sidebar.manual.doc.防具": {
-    "message": "防具"
+    "message": "Armor"
   },
   "sidebar.manual.category.戦闘": {
-    "message": "戦闘"
+    "message": "Combat"
   },
   "sidebar.manual.doc.属性/属性耐性": {
-    "message": "属性/属性耐性"
+    "message": "Attributes and Attribute Resistance"
   },
   "sidebar.manual.doc.状態異常": {
-    "message": "状態異常"
+    "message": "Status Ailments"
   },
   "sidebar.manual.doc.魔物の系統": {
-    "message": "魔物の系統"
+    "message": "Monster Families"
   },
   "sidebar.manual.doc.絶技の継承について": {
-    "message": "絶技の継承について"
+    "message": "About Special Skill Augmentation"
   },
   "sidebar.manual.doc.竜力の継承について": {
-    "message": "竜力の継承について"
+    "message": "About Dragon Force Augmentation"
   },
   "sidebar.manual.doc.カスタムスキル/アビリティ": {
-    "message": "カスタムスキル/アビリティ"
+    "message": "Custom Skills and Augments"
   },
   "sidebar.manual.doc.カスタムスキル/アビリティ：アタッカー": {
-    "message": "カスタムスキル/アビリティ：アタッカー"
+    "message": "Custom Skills and Augments: Attacker"
   },
   "sidebar.manual.doc.カスタムスキル/アビリティ：ヒーラー": {
-    "message": "カスタムスキル/アビリティ：ヒーラー"
+    "message": "Custom Skills and Augments: Healer"
   },
   "sidebar.manual.doc.カスタムスキル/アビリティ：タンク": {
-    "message": "カスタムスキル/アビリティ：タンク"
+    "message": "Custom Skills and Augments: Tank"
   },
   "sidebar.manual.doc.ドラゴンアビリティ": {
-    "message": "ドラゴンアビリティ"
+    "message": "Dragon Abilities"
   },
   "sidebar.manual.category.section-パーティープレイ": {
-    "message": "パーティープレイ"
+    "message": "Party Play"
   },
   "sidebar.manual.category.コミュニケーション": {
-    "message": "コミュニケーション"
+    "message": "Communication"
   },
   "sidebar.manual.doc.エモート": {
-    "message": "エモート"
+    "message": "Emotes"
   },
   "sidebar.manual.doc.ネットワークステータス": {
-    "message": "ネットワークステータス"
+    "message": "Online Status"
   },
   "sidebar.manual.doc.覚者プロフィール": {
-    "message": "覚者プロフィール"
+    "message": "Arisen Profile"
   },
   "sidebar.manual.doc.グループチャット": {
-    "message": "グループチャット"
+    "message": "Group Chat"
   },
   "sidebar.manual.category.ポーン": {
-    "message": "ポーン"
+    "message": "Pawns"
   },
   "sidebar.manual.doc.戦徒の契り": {
-    "message": "戦徒の契り"
+    "message": "Myrmidon's Pledge"
   },
   "sidebar.manual.doc.ポーン命令": {
-    "message": "ポーン命令"
+    "message": "Pawn Orders"
   },
   "sidebar.manual.doc.ポーン戦術育成": {
-    "message": "ポーン戦術育成"
+    "message": "Pawn Tactical Training"
   },
   "sidebar.manual.doc.パーティー編成": {
-    "message": "パーティー編成"
+    "message": "Party Creation"
   },
   "sidebar.manual.category.クラン": {
-    "message": "クラン"
+    "message": "Clans"
   },
   "sidebar.manual.doc.クランに参加する": {
-    "message": "クランに参加する"
+    "message": "Joining a Clan"
   },
   "sidebar.manual.doc.クランを作成する": {
-    "message": "クランを作成する"
+    "message": "Creating a Clan"
   },
   "sidebar.manual.doc.クラン脱退": {
-    "message": "クラン脱退"
+    "message": "Leaving a Clan"
   },
   "sidebar.manual.doc.クランのメリット": {
-    "message": "クランのメリット"
+    "message": "Benefits of a Clan"
   },
   "sidebar.manual.category.section-各種冒険サポート": {
-    "message": "各種冒険サポート"
+    "message": "Adventure Support"
   },
   "sidebar.manual.doc.黄金石": {
-    "message": "黄金石"
+    "message": "Golden Gemstones"
   },
   "sidebar.manual.doc.DLC Station": {
     "message": "DLC Station"
   },
   "sidebar.manual.doc.トレジャーズロット": {
-    "message": "トレジャーズロット"
+    "message": "Treasure Lot"
   },
   "sidebar.manual.doc.イベントコードの入力": {
-    "message": "イベントコードの入力"
+    "message": "Entering Event Codes"
   },
   "sidebar.manual.doc.プレイ環境の変更": {
-    "message": "プレイ環境の変更"
+    "message": "Changing Your Play Environment"
   },
   "sidebar.manual.doc.その他": {
-    "message": "その他"
+    "message": "Other"
   },
   "sidebar.manual.category.その他": {
-    "message": "その他"
+    "message": "Other"
   },
   "sidebar.manual.doc.アルケミスト": {
-    "message": "アルケミスト"
+    "message": "Alchemist"
   },
   "sidebar.manual.doc.COG IDとの連携のメリット": {
-    "message": "COG IDとの連携のメリット"
+    "message": "Benefits of Linking a COG ID"
   },
   "sidebar.manual.doc.カプリンク": {
-    "message": "カプリンク"
+    "message": "Caplink"
   },
   "sidebar.manual.doc.エレメントアーチャー": {
-    "message": "エレメントアーチャー"
+    "message": "Element Archer"
   },
   "sidebar.manual.doc.メール": {
-    "message": "メール"
+    "message": "Mail"
   },
   "sidebar.manual.doc.ウォリアー": {
-    "message": "ウォリアー"
+    "message": "Warrior"
   }
 }

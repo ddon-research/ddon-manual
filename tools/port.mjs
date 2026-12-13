@@ -136,9 +136,9 @@ function attrs(n, skip = []) {
 // translated whole from i18n/en/text (translateRun); the markup is the original's.
 function children(n, page) {
   const kids = n.childNodes || [];
-  if (!CTX) return kids.map((c) => jsx(c, page)).join('');
+  if (!CTX || CTX.raw) return kids.map((c) => jsx(c, page)).join('');
   if (n.tagName === 'style' || n.tagName === 'svg') return kids.map((c) => jsx(c, page)).join('');
-  return runsOf(kids).map((run) => translateRun(run, page)).join('');
+  return runsOf(kids).map((run) => (isInline(run[0]) ? translateRun(run, page) : jsx(run[0], page))).join('');
 }
 
 function jsx(n, page, override) {
@@ -209,6 +209,8 @@ for (const f of fs.existsSync(path.join(i18nDir, 'text')) ? fs.readdirSync(path.
 // The segments seen so far (key -> {src, page}) and the rendering's state: null for Japanese.
 const SEEN = new Map();
 let CTX = null;
+// Each page's untranslated segments, whichever page first had them: i18n/en/source/_missing.tsv.
+const MISSING_BY_PAGE = [];
 const seenSegment = (src, page) => {
   const key = keyOf(src);
   if (!SEEN.has(key)) SEEN.set(key, { src, page });
@@ -219,7 +221,10 @@ const seenSegment = (src, page) => {
 function translateLabel(ja, page = CTX?.page || '_labels') {
   const src = ja.replace(/\s+/g, ' ').trim();
   const en = EN.get(seenSegment(src, page));
-  if (en == null) { if (CTX) CTX.missing++; return ja; }
+  if (en == null) {
+    if (CTX) { CTX.missing++; MISSING_BY_PAGE.push(`${CTX.page}\t${keyOf(src)}\t${src}`); }
+    return ja;
+  }
   return en;
 }
 
@@ -267,9 +272,17 @@ function parseEn(en, els, key) {
 function translateRun(run, page) {
   const seg = segmentOf(run);
   if (!JA.test(seg.src)) return run.map((c) => jsx(c, page)).join('');
-  const key = seenSegment(seg.src, page);
+  const key = seenSegment(seg.src, CTX.page);
   const en = EN.get(key);
-  if (en == null) { CTX.missing++; return run.map((c) => jsx(c, page)).join(''); }
+  if (en == null) {
+    // Untranslated: the Japanese run as it is, its inner runs no segments of their own.
+    CTX.missing++;
+    MISSING_BY_PAGE.push(`${CTX.page}\t${key}\t${seg.src}`);
+    CTX.raw = true;
+    const ja = run.map((c) => jsx(c, page)).join('');
+    CTX.raw = false;
+    return ja;
+  }
   const draw = (nodes) => nodes.map((x) => {
     if (typeof x === 'string') return text(x);
     const el = seg.els[x.k - 1];
@@ -601,7 +614,12 @@ for (const line of fs.readFileSync(path.join(root, 'archive', 'SOURCES.tsv'), 'u
 }
 
 // ---- the English locale's labels, frame and search -----------------------------------------
-const labelEn = (ja) => translateLabel(ja, '_labels');
+const LABELS = new Map();
+const labelEn = (ja) => {
+  const src = ja.replace(/\s+/g, ' ').trim();
+  LABELS.set(keyOf(src), src);
+  return translateLabel(ja, '_labels');
+};
 const sidebarJson = {};
 const walkSidebar = (items) => {
   for (const x of items) {
@@ -626,7 +644,10 @@ for (const [key, { src, page }] of SEEN) {
   if (!byPage.has(page)) byPage.set(page, []);
   byPage.get(page).push(`${key}\t${src}${EN.has(key) ? '' : '\t(untranslated)'}`);
 }
+// Every label of the sidebar, breadcrumbs and submenus, whichever page first had its text.
+byPage.set('_labels', [...LABELS].map(([key, src]) => `${key}\t${src}${EN.has(key) ? '' : '\t(untranslated)'}`));
 for (const [page, lines] of byPage) fs.writeFileSync(path.join(sourceDir, page + '.tsv'), lines.join('\n') + '\n');
+fs.writeFileSync(path.join(sourceDir, '_missing.tsv'), [...new Set(MISSING_BY_PAGE)].join('\n') + '\n');
 const unused = [...EN.keys()].filter((k) => !SEEN.has(k));
 
 fs.writeFileSync(path.join(root, 'sidebars.generated.json'), JSON.stringify({ manual: sidebar }, null, 2) + '\n');

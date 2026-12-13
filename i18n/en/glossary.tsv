@@ -1,0 +1,98 @@
+ja	en	source
+覚者	Arisen	ddon-translation glossary
+ポーン	Pawn	ddon-translation gmd menu_pawn
+メインポーン	Main Pawn	ddon-translation gmd party_list_mpawn
+サポートポーン	Support Pawn	ddon-translation gmd party_list_spawn
+ジョブ	Vocation	ddon-translation gmd RIM_POP_MSG_CHARACTER_M_JOB
+ファイター	Fighter	ddon-translation gmd JOB_NAME_1
+シーカー	Seeker	ddon-translation gmd JOB_NAME_2
+ハンター	Hunter	ddon-translation gmd JOB_NAME_3
+プリースト	Priest	ddon-translation gmd JOB_NAME_4
+シールドセージ	Shield Sage	ddon-translation gmd JOB_NAME_5
+ソーサラー	Sorcerer	ddon-translation gmd JOB_NAME_6
+ウォリアー	Warrior	ddon-translation gmd JOB_NAME_7
+エレメントアーチャー	Element Archer	ddon-translation gmd JOB_NAME_8
+アルケミスト	Alchemist	ddon-translation gmd JOB_NAME_9
+アタッカー	Attacker	ddon-translation gmd entry_board_reqruit_ir_jobrole_attacker
+ヒーラー	Healer	ddon-translation gmd entry_board_reqruit_ir_jobrole_healer
+タンク	Tank	ddon-translation gmd entry_board_reqruit_ir_jobrole_tank
+ジョブマスター	Job Master	ddon-translation glossary
+黒呪の迷宮	Bitterblack Maze	ddon-translation gmd AREA_NAME_24
+黒呪装具	Bitterblack Equipment	ddon-translation gmd (黒呪装具の効果封印: Bitterblack Equipment Effect Seal)
+ウォーミッション	War Missions	ddon-translation gmd FUNC_CLASS_NAME_69
+エクストリームミッション	Extreme Missions	ddon-translation gmd RELEASE_CONTENT_5
+エピタフロード	The Epitaph Road	ddon-translation gmd TUTORIAL_357
+グランドミッション	Grand Mission	ddon-translation gmd FUNC_CLASS_NAME_12
+クラン	Clan	ddon-translation gmd COMLIST_MSG_CLAN
+戦徒の契り	Myrmidon's Pledge	ddon-translation gmd RELEASE_CONTENT_29
+ドラゴンアビリティ	Dragon Abilities	ddon-translation gmd TUTORIAL_431
+竜力の継承	Dragon Force Augmentation	ddon-translation gmd RELEASE_CONTENT_10
+絶技の継承	Special Skill Augmentation	ddon-translation gmd RELEASE_CONTENT_73
+カスタムスキル	Custom Skill	ddon-translation gmd ORB_GAIN_PARAM_27
+アビリティ	Augment	ddon-translation gmd ORB_GAIN_PARAM_26
+バザー	Bazaar	ddon-translation gmd FUNC_CLASS_NAME_24
+トレジャーズロット	Treasure Lot	ddon-translation gmd FUNC_CLASS_NAME_44
+黄金石	Golden Gemstones	ddon-translation glossary
+リム	Rift Crystal	ddon-translation gmd QUEST_MSG_LB_RIM
+ゴールド	Gold	ddon-translation gmd QUEST_MSG_LB_G
+レスタニア	Lestania	ddon-translation gmd FIELD_AREA_INFO_1
+白竜神殿レーゼ	The White Dragon Temple	ddon-translation gmd SPOT_NAME_450
+謁見の間	Audience Chamber	ddon-translation gmd SPOT_NAME_578
+中央広場	Central Plaza	ddon-translation gmd SPOT_NAME_534
+商店区	Shopping District	ddon-translation gmd SPOT_NAME_535
+宿場区	Inn District	ddon-translation glossary
+保管ボックス	Storage Box	ddon-translation gmd FUNC_CLASS_NAME_25
+クラフト	Craft	ddon-translation gmd RELEASE_CONTENT_11
+カスタムメイド工房	Custom-Made Workshop	ddon-translation glossary
+エリアマスター	Area Master	ddon-translation gmd RELEASE_CONTENT_15
+アチーブメント	Achievement	ddon-translation gmd FUNC_CLASS_NAME_51
+サブストーリー	Substories	ddon-translation gmd TUTORIAL_CATEGORY_22
+リワードミッション	Reward Mission	ddon-translation gmd FUNC_CLASS_NAME_103
+暗黒の大竜晶破壊戦	Battle for the Destruction of the Great Dragon Crystal of Darkness	ddon-translation gmd TUTORIAL_426
+ポーン戦術育成	Pawn Tactical Training	ddon-translation gmd RELEASE_CONTENT_59
+ポーン命令	Pawn Order	ddon-translation gmd MenuCmdPawn_res_3855
+エモート	Emotes	ddon-translation gmd menu_emote
+フォトモード	Photo Mode	ddon-translation gmd TUTORIAL_371
+メール	Mail	ddon-translation glossary
+カプリンク	Caplink	ddon-translation gmd menu_caplink
+ゲームメニュー	Game Menu	ddon-translation gmd kcd_035
+ショートカット	Shortcut	ddon-translation gmd OS_catalog_shortcut
+マルチショートカット	Multi Shortcut	ddon-translation gmd (マルチショートカットパレット: Multi Shortcut Palette)
+オートラン	Auto-run	ddon-translation gmd kcd_004
+プレイポイント	Play Points	ddon-translation gmd
+ワールド	World	ddon-translation gmd COMLIST_MSG_LOBBY_ID
+ワールドクエスト	World Quest	ddon-translation gmd RELEASE_CONTENT_3
+ボードクエスト	Board Quest	ddon-translation gmd TUTORIAL_32
+パーティー	Party	ddon-translation gmd PAWN_STATUS_PARTY
+パーティー編成	Party Creation	ddon-translation gmd FUNC_SELECT_NAME_13
+グループチャット	Group Chat	ddon-translation gmd entry_board_search_search_groupchat
+チャット	Chat	ddon-translation gmd kcd_009
+未公開クエスト	Undiscovered Quests	ddon-translation gmd areamaster_msg_undetectedquest
+チュートリアル	Tutorial	ddon-translation gmd TUTORIAL_MSG_TITLE_02
+チュートリアルガイド	Tutorial Guide	ddon-translation gmd TUTORIAL_239
+リトライ	Retry	ddon-translation gmd pop_prof_quickparty_retry
+覚者プロフィール	Arisen Profile	ddon-translation gmd ARISEN_CARD_TEXT_ARISENCARDJP
+ネットワークステータス	Online Status	ddon-translation gmd OPTION_MSG_CAPTION_ONLINESTATES
+宿屋	Inn	ddon-translation gmd FUNC_CLASS_NAME_7
+属性	Attribute	ddon-translation gmd common_msg_jp_attribute
+武器	Weapons	ddon-translation gmd TAB_WEAPON
+防具	Armor	ddon-translation gmd TAB_PROTECTOR
+装備	Equipment	ddon-translation glossary
+アイテム	Item	ddon-translation gmd HEADING_CUSTOMIZE_TARGET
+クエスト	Quest	ddon-translation glossary
+クエストログ	Quest Log	ddon-translation gmd QUEST_MSG_TITLE02
+クエスト報酬	Quest Reward	ddon-translation gmd REWARD_MSG_KIND_QUEST
+フレンド	Friends	ddon-translation gmd COMLIST_MSG_FRIEND
+ブラックリスト	Blacklist	ddon-translation gmd COMLIST_MSG_BLACK_LIST
+経験値	Experience points	ddon-translation gmd QUEST_MSG_LB_EXP
+ジョブポイント	Job Point	ddon-translation glossary
+クラフトポイント	Craft Point	ddon-translation gmd pawn_craft_point
+戦闘	Combat	ddon-translation gmd ACHIEVEMENT_CATEGORY_2
+ジョブ修練	Job Training	ddon-translation gmd FUNC_SELECT_NAME_22
+ゲーム設定	Game Config	ddon-translation gmd menu_option_chr
+マップ	Map	ddon-translation gmd menu_map
+冒険パスポート	Adventure Passport	ddon-translation gmd msg_ShopTitle_Charges19
+プレイヤーエディット	Player Edit	no established name: the katakana's own English words
+簡易コミュニケーション	Quick Communication	no established name: a translation (flagged)
+魔物の系統	Monster Families	no established name: a translation (flagged)
+ロビー	Lobby	no established name: the common English word

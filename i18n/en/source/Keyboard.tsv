@@ -1,12 +1,27 @@
-b8a1ee84	Ctrlキー	(untranslated)
-19ac627d	F1キー	(untranslated)
-2359443e	F12キー	(untranslated)
-01a900ae	Wキー	(untranslated)
-92b92b7f	Aキー	(untranslated)
-c172dd05	Sキー	(untranslated)
-766fc11f	Dキー	(untranslated)
-d6c902ee	マウス移動	(untranslated)
-0cf59bad	マウスホイールボタン	(untranslated)
-bc37ef53	Escキー	(untranslated)
-657afd6f	←キー	(untranslated)
-f01eacd7	→キー	(untranslated)
+acc06a2f	マウス・キーボード操作
+cb438be1	タッチアクション/調べる/行動不能の味方を助ける/しがみつき
+aa840b3a	ジャンプ／イベントのスキップ
+b8a1ee84	Ctrlキー
+752018e5	<1/>～<2/>
+19ac627d	F1キー
+2359443e	F12キー
+138357b8	<1>ショートカット</1>
+01a900ae	Wキー
+92b92b7f	Aキー
+c172dd05	Sキー
+766fc11f	Dキー
+9a97fc3a	移動
+284ceb1e	<1/><2/><3/><4/> 2回押し
+aa1cc068	ダッシュ
+d6c902ee	マウス移動
+0cf59bad	マウスホイールボタン
+acfdb91f	プレイヤーからの視点距離を切替
+bc37ef53	Escキー
+232ee815	ゲームメニュー呼び出し/イベントのスキップ
+b6df8da8	※<1/>で直接文字入力が可能です。
+74db1759	中型以上の敵に対して近づき、<1/>を押すことでしがみつくことができます。<2/> しがみつき時は通常時とは異なるアクションになります。
+98137d2b	※押している間は耐え、離すと耐えを止めます。
+657afd6f	←キー
+f01eacd7	→キー
+741e1bd1	次ページへ送る（会話）
+0c7d11ea	チャット入力開始/文字確定に使います

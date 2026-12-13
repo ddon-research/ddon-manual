@@ -1,0 +1,33 @@
+# How to Play > Getting Started: TitleScreen, CharacterCreate, WorldLobbySelect, ExitGame.
+aebad23a	Title Screen
+fab57203	Starts the game.
+fd0484f3	Lets you watch the opening movie.
+74e9837c	* The opening movie option becomes available after it has played once.
+be80687d	Lets you change the settings for playing the game, such as the key settings.
+f8dc86ae	* The same as the in-game Device Settings.
+3cdd85fa	Quits the game and returns to the launcher.
+ea32bdb5	For installing and setting up Dragon's Dogma Online, see the Starting Manual.
+3be23ddf	Creating, Selecting and Deleting Characters
+8b7371f1	In Dragon's Dogma Online you can create up to three characters per COG account.
+68539a79	Creating a Character
+b32bfa43	Create a character with the steps below.
+3167c194	After logging in, select "Game Start"
+c368988e	Select "New"
+36a1f786	When playing for the first time or adding a character, create a new character with this button.
+8825322c	Resumes the game with a character you have created.
+607ac6b7	Deletes a character you have created.
+71172ba3	Shows the selected character's status and profile settings.
+caa32a52	Shows the passport courses active for the selected character.
+80ad97c2	Deleting a Character
+1d53cd8a	Note that deleting a character deletes all of its progress and every item it obtained.
+3e32c939	Selecting a World and Lobby
+28a671d3	Select the world (server) and the lobby to play in.
+ab3c490a	Quitting the Game
+575f392e	To quit the game, select "Quit Game" under "Options" in the Game Menu.
+67345395	* When you resume, you start in the Central Plaza of the White Dragon Temple, not where you last were.
+5970bddd	Return to Title
+7b1b62dc	Your progress is saved automatically and you return to the title screen.
+dba365e7	Log Out and Return to the Launcher
+e7f2452e	Your progress is saved automatically and you return to the launcher.
+60a1005b	Back
+3c9da51b	Returns to the Game Menu.
