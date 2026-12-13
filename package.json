@@ -1,0 +1,36 @@
+{
+  "name": "ddon-manual",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "port": "node tools/port.mjs",
+    "docusaurus": "docusaurus",
+    "start": "docusaurus start",
+    "build": "docusaurus build && node tools/check-external.mjs build && node tools/check-text.mjs build",
+    "build:server": "cross-env DDON_MANUAL_BASE_URL=/web/manual/ docusaurus build --out-dir build-server && node tools/check-external.mjs build-server https://ddon-research.github.io/web/manual && node tools/check-text.mjs build-server",
+    "check-external": "node tools/check-external.mjs build",
+    "serve": "docusaurus serve",
+    "clear": "docusaurus clear"
+  },
+  "dependencies": {
+    "@docusaurus/core": "^3.10.2",
+    "@docusaurus/preset-classic": "^3.10.2",
+    "@mdx-js/react": "^3.1.0",
+    "clsx": "^2.1.1",
+    "prism-react-renderer": "^2.4.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "parse5": "^7.3.0"
+  },
+  "browserslist": {
+    "production": [">0.5%", "not dead", "not op_mini all"],
+    "development": ["last 3 chrome version", "last 3 firefox version", "last 5 safari version"]
+  },
+  "engines": {
+    "node": ">=20.0"
+  }
+}

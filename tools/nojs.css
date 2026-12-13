@@ -1,0 +1,11 @@
+/* The no-JavaScript fallback's own rules (tools/port.mjs appends them to the original
+   contents stylesheet). Plain CSS 2 only: the in-game browser is an old embedded engine. */
+body { background: #ffffff; color: #000000; margin: 0; padding: 0 0 20px; font-family: sans-serif; font-size: 14px; line-height: 1.6; }
+.top { background: #3b2e22; padding: 8px 16px; }
+.top a { color: #ffffff; text-decoration: none; font-weight: bold; }
+.contents { background-image: none; }
+.missing-img { color: #888888; font-size: 90%; }
+.nav { margin: 16px 40px; }
+.nav li { margin: 2px 0; }
+.foot { margin: 16px 40px; }
+.FLT_PS3, .FLT_PS4, .FLT_Windows, .FLT_PS, .FLT_PAD, .FLT_KEYBOARD { display: block; }

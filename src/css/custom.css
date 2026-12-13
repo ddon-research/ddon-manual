@@ -1,0 +1,35 @@
+/* The site's own rules; the pages' content keeps the original contents stylesheet
+   (contents.generated.css, from archive/manual/css/contents_pc.css). */
+:root {
+  --ifm-color-primary: #884444;
+  --ifm-color-primary-dark: #7a3d3d;
+  --ifm-color-primary-darker: #733a3a;
+  --ifm-color-primary-darkest: #5f3030;
+  --ifm-color-primary-light: #964b4b;
+  --ifm-color-primary-lighter: #9d4e4e;
+  --ifm-color-primary-lightest: #b15a5a;
+  --ifm-font-family-base: 'Hiragino Kaku Gothic ProN', Meiryo, 'Yu Gothic', sans-serif;
+}
+
+/* The original pages set their own list and spacing: keep Infima's from doubling them. */
+.contents { padding: 15px 0; min-height: 0; background-size: auto; }
+.contents ul { padding-left: 0; }
+
+/* The platform and device switches (PlatformSelect). */
+html[data-platform='PS3'] .FLT_PS4,
+html[data-platform='PS3'] .FLT_Windows,
+html[data-platform='PS4'] .FLT_PS3,
+html[data-platform='PS4'] .FLT_Windows,
+html[data-platform='Windows'] .FLT_PS,
+html[data-platform='Windows'] .FLT_PS3,
+html[data-platform='Windows'] .FLT_PS4,
+html[data-device='pad'] .FLT_KEYBOARD,
+html[data-device='keyboard'] .FLT_PAD {
+  display: none !important;
+}
+.platform-select { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin-bottom: 1rem; font-size: 0.9rem; }
+.device-select button { margin-left: 0.25rem; border: 1px solid #aaa; background: #fff; padding: 0.1rem 0.6rem; cursor: pointer; }
+.device-select button.active { background: var(--ifm-color-primary); color: #fff; }
+
+.missing-img { display: inline-block; color: #888; font-size: 90%; border: 1px dashed #bbb; padding: 0 0.3em; }
+.missing-link { text-decoration: underline dotted; color: #888; }
