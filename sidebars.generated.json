@@ -1,0 +1,443 @@
+{
+  "manual": [
+    {
+      "type": "doc",
+      "id": "index",
+      "label": "トップ"
+    },
+    {
+      "type": "category",
+      "label": "基本的な遊び方",
+      "collapsible": true,
+      "collapsed": true,
+      "items": [
+        {
+          "type": "category",
+          "label": "ゲームの始め方",
+          "link": {
+            "type": "doc",
+            "id": "TitleScreen"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "CharacterCreate",
+              "label": "キャラクターの新規作成/選択/削除"
+            },
+            {
+              "type": "doc",
+              "id": "PlayerEdit",
+              "label": "プレイヤーエディット"
+            },
+            {
+              "type": "doc",
+              "id": "WorldLobbySelect",
+              "label": "ワールド・ロビーを選択"
+            },
+            {
+              "type": "doc",
+              "id": "ExitGame",
+              "label": "ゲームを終了する"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "操作方法",
+          "link": {
+            "type": "doc",
+            "id": "Controller"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "Keyboard",
+              "label": "マウス・キーボード操作"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "画面の見方",
+          "link": {
+            "type": "doc",
+            "id": "ViewScreen"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "ViewMap",
+              "label": "マップの見方"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ゲームメニュー",
+          "link": {
+            "type": "doc",
+            "id": "GameMenu"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "DeviceSetting",
+              "label": "デバイス設定"
+            },
+            {
+              "type": "doc",
+              "id": "GameSetting",
+              "label": "ゲーム設定"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ショートカット",
+          "link": {
+            "type": "doc",
+            "id": "MultiShortcut"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "SimpleCommunication",
+              "label": "簡易コミュニケーション"
+            }
+          ]
+        },
+        {
+          "type": "doc",
+          "id": "Retry",
+          "label": "冒険中のリトライ"
+        },
+        {
+          "type": "doc",
+          "id": "TutorialGuide",
+          "label": "チュートリアル"
+        },
+        {
+          "type": "category",
+          "label": "覚者の成長",
+          "link": {
+            "type": "doc",
+            "id": "BasicAbility"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "LevelUp",
+              "label": "レベルアップ"
+            }
+          ]
+        },
+        {
+          "type": "doc",
+          "id": "AutoRun",
+          "label": "オートラン"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "冒険",
+      "collapsible": true,
+      "collapsed": true,
+      "items": [
+        {
+          "type": "category",
+          "label": "ロビー紹介",
+          "link": {
+            "type": "doc",
+            "id": "Temple"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "Chamber",
+              "label": "謁見の間"
+            },
+            {
+              "type": "doc",
+              "id": "Square",
+              "label": "中央広場"
+            },
+            {
+              "type": "doc",
+              "id": "Shop",
+              "label": "商店区"
+            },
+            {
+              "type": "doc",
+              "id": "Inn",
+              "label": "宿場区"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "クエスト",
+          "link": {
+            "type": "doc",
+            "id": "Quest"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "QuestLog",
+              "label": "クエストログ"
+            },
+            {
+              "type": "doc",
+              "id": "QuestReward",
+              "label": "クエスト報酬"
+            }
+          ]
+        },
+        {
+          "type": "doc",
+          "id": "ExtremeMission",
+          "label": "イベント"
+        },
+        {
+          "type": "category",
+          "label": "アイテム",
+          "link": {
+            "type": "doc",
+            "id": "Item"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "StorageBox",
+              "label": "保管ボックス"
+            }
+          ]
+        },
+        {
+          "type": "doc",
+          "id": "Craft",
+          "label": "クラフト"
+        },
+        {
+          "type": "category",
+          "label": "世界の探索",
+          "link": {
+            "type": "doc",
+            "id": "Search"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "AreaMaster",
+              "label": "エリアマスター"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "戦闘",
+      "collapsible": true,
+      "collapsed": true,
+      "items": [
+        {
+          "type": "doc",
+          "id": "Job",
+          "label": "ジョブ"
+        },
+        {
+          "type": "category",
+          "label": "ジョブ：アタッカー",
+          "link": {
+            "type": "doc",
+            "id": "Fighter"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "Hunter",
+              "label": "ハンター"
+            }
+          ]
+        },
+        {
+          "type": "doc",
+          "id": "Priest",
+          "label": "ジョブ：ヒーラー"
+        },
+        {
+          "type": "doc",
+          "id": "ShieldSage",
+          "label": "ジョブ：タンク"
+        },
+        {
+          "type": "category",
+          "label": "装備",
+          "link": {
+            "type": "doc",
+            "id": "Equip"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "Weapon",
+              "label": "武器"
+            },
+            {
+              "type": "doc",
+              "id": "Protector",
+              "label": "防具"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "戦闘",
+          "link": {
+            "type": "doc",
+            "id": "Battle"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "Attribute",
+              "label": "属性/属性耐性"
+            },
+            {
+              "type": "doc",
+              "id": "State",
+              "label": "状態異常"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "パーティープレイ",
+      "collapsible": true,
+      "collapsed": true,
+      "items": [
+        {
+          "type": "category",
+          "label": "コミュニケーション",
+          "link": {
+            "type": "doc",
+            "id": "Chat"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "Emote",
+              "label": "エモート"
+            },
+            {
+              "type": "doc",
+              "id": "NetworkStatus",
+              "label": "ネットワークステータス"
+            },
+            {
+              "type": "doc",
+              "id": "Profile",
+              "label": "覚者プロフィール"
+            },
+            {
+              "type": "doc",
+              "id": "GroupChat",
+              "label": "グループチャット"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ポーン",
+          "link": {
+            "type": "doc",
+            "id": "Pawn"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "CommandPawn",
+              "label": "ポーン命令"
+            }
+          ]
+        },
+        {
+          "type": "doc",
+          "id": "Party",
+          "label": "パーティー編成"
+        },
+        {
+          "type": "category",
+          "label": "クラン",
+          "link": {
+            "type": "doc",
+            "id": "Clan"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "WithdrawalClan",
+              "label": "クラン脱退"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "各種冒険サポート",
+      "collapsible": true,
+      "collapsed": true,
+      "items": [
+        {
+          "type": "doc",
+          "id": "OnlineShop",
+          "label": "黄金石"
+        },
+        {
+          "type": "doc",
+          "id": "EventCode",
+          "label": "イベントコードの入力"
+        },
+        {
+          "type": "doc",
+          "id": "Right",
+          "label": "その他"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "その他",
+      "collapsed": true,
+      "items": [
+        "ClanHome",
+        "Event",
+        "FriendSignUp",
+        "Labyrinth",
+        "PhotoMode",
+        "ResetTime"
+      ]
+    }
+  ]
+}
