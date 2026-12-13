@@ -16,6 +16,50 @@ preservation.
 - `archive/SOURCES.tsv`: each file's original URL and the newest Wayback capture the archive's
   index (`members-dd-on-files.json`) lists for it.
 
+## The port: a Docusaurus site
+
+Everything outside `archive/` is the port, made from the archive by `tools/port.mjs`:
+
+- `docs/*.mdx`: one page per original page (64), the Japanese text exactly as archived
+  (`tools/check-text.mjs` compares every built page's text with its archived page);
+- `sidebars.generated.json`: the original left menu (`menu.html`) and each page's submenu, in
+  their order;
+- `static/img/`: the images the pages and the original content stylesheet use, local;
+- `src/css/contents.generated.css`: the original `contents_pc.css`, its images local;
+- `src/components/`: the original jQuery interactions as React components: the platform
+  (PS3/PS4/Windows) and device (pad/keyboard) switches, kept in `localStorage`; with no choice,
+  and without JavaScript, every block shows;
+- `static/nojs/`: a plain HTML copy of every page (relative links, one stylesheet, no script)
+  for old embedded browsers such as the game's own; every page links it as "シンプル版";
+- `MISSING.md`: what the archive never captured (images, pages) and the pages the menu lacks.
+
+The text is Japanese; an English locale (`i18n/en`) is room left for later.
+
+```sh
+npm ci
+npm run port          # archive/ -> docs/, static/img, static/nojs, MISSING.md
+npm run build         # build/ for GitHub Pages, then the two checks below
+npm run build:server  # build-server/ with baseUrl /web/manual/ for the game server's download role
+npm run start         # a local preview
+```
+
+`npm run build` fails when the built site names an absolute URL outside itself
+(`tools/check-external.mjs`: no dd-on.jp, Capcom, Wayback or CDN request; fonts, scripts and
+images are local) or when a page's text differs from the archive (`tools/check-text.mjs`).
+
+## Deploy
+
+GitHub Pages serves the `gh-pages` branch at <https://ddon-research.github.io/ddon-manual/>
+(baseUrl `/ddon-manual/`). `./deploy.sh` builds locally and force-pushes `build/` to that
+branch; no GitHub Actions run. Once: Settings > Pages > Source "Deploy from a branch",
+branch `gh-pages`, folder `/ (root)`.
+
+## The game server
+
+ddon-s2-server's `[web] manual` serves a local folder under `/web/manual/` (point it at this
+repository's `build-server/`, or at `build-server/nojs` for the no-JavaScript copy) or
+redirects there to a URL such as the GitHub Pages site.
+
 ## Licence
 
 The manual's text and images are Capcom's (© CAPCOM CO., LTD.), kept here for preservation. The
