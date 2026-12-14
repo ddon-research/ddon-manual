@@ -313,9 +313,9 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
 
 /* ---- the content panel (manual.layout.css #manualController, style_pc.css .main) ---------- */
 .pm-panel {
-  padding: 0 8px 8px;
+  padding: 0 8px 0;
   background: #1b1a1a;
-  border-radius: 6px 6px 0 0;
+  border-radius: 6px;
   box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
 }
 .pm-panel-head { color: #e5e3e3; }
@@ -396,6 +396,7 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
   color: #000;
   font-size: 14px;
   line-height: 1.6;
+  padding-bottom: 24px;
 }
 .pm-main article { margin: 0; }
 .pm-strip {
@@ -431,31 +432,66 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
 .pm-subnav .missing-link { font-size: 12px; text-decoration: underline; color: #ddd; }
 .pm-subnav a:hover { color: #fc6; }
 .pm-subnav li.current a { text-decoration: none; color: #fc6; cursor: default; }
-.pm-footer {
-  position: relative;
-  margin-top: 16px;
-  padding: 136px 0 8px;
-  background: url(/img/footer_logo.gif) center top no-repeat;
+.pm-panel-footer {
+  margin: 0 -8px;
+  background-color: #131313;
+  background-image: url(/img/common/img/parts/_parts_border.gif);
+  background-repeat: repeat-x;
+  background-position: top left;
+  border-radius: 0 0 6px 6px;
+}
+.pm-pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 56px;
+  padding: 0 15px;
+  font-size: 13px;
+}
+.pm-pager .prevBtn a {
+  color: #a39a72;
+  padding: 2px 0 2px 15px;
+  background: url(/img/common/img/parts/_parts_ui_breadcrumb_prev.png) no-repeat left center;
+  text-decoration: none;
+}
+.pm-pager .nextBtn a {
+  color: #a39a72;
+  padding: 2px 15px 2px 0;
+  background: url(/img/common/img/parts/_parts_ui_breadcrumb_next.png) no-repeat right center;
+  text-decoration: none;
+}
+.pm-pager .prevBtn a:hover,
+.pm-pager .nextBtn a:hover { color: #fff; text-decoration: none; }
+.pm-meta {
+  padding: 0 15px 12px;
   text-align: center;
 }
-.pm-footer p { margin: 0; color: #000; }
-.pm-footer .btn_prev,
-.pm-footer .btn_next {
-  position: absolute;
-  top: 20px;
-  width: 80px;
-  height: 54px;
-  border-radius: 6px;
-  background-color: #c8c0b0;
-  background-repeat: no-repeat;
-  background-position: center center;
+.pm-meta .pm-dates { margin: 0; font-size: 11px; color: #a9a8a6; }
+.pm-meta .pm-dates a { color: #a39a72; text-decoration: underline; }
+.pm-meta .pm-dates a:hover { color: #fff; }
+
+/* ---- the Mandragora scroll-to-top button (common.css #pageTopBtn, parts.css) ----------- */
+#pageTopBtn {
+  position: fixed;
+  bottom: 25px;
+  right: -120px;
+  width: 94px;
+  height: 100px;
+  z-index: 10;
+  transition: right 0.2s linear;
 }
-.pm-footer .btn_prev span,
-.pm-footer .btn_next span { display: none; }
-.pm-footer .btn_prev { left: 20px; background-image: url(/img/btn_prev.png); }
-.pm-footer .btn_next { right: 20px; background-image: url(/img/btn_next.png); }
-.pm-footer .btn_prev:hover,
-.pm-footer .btn_next:hover { background-color: #fffff0; }
+#pageTopBtn.is-visible { right: 10px; }
+.pm-pagetop {
+  display: block;
+  width: 94px;
+  height: 100px;
+  padding: 0;
+  border: 0;
+  background: url(/img/common/img/parts/_parts_ui_pageTop_m@2x.png) no-repeat top left;
+  cursor: pointer;
+}
+.pm-pagetop:hover { background-position: bottom left; }
+@media screen and (max-width: 679px) { #pageTopBtn { display: none; } }
 
 /* ---- the original contents stylesheet, against Infima's defaults ----------------------- */
 .markdown > .contents { margin: 0; }
@@ -482,6 +518,49 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
   overflow-wrap: normal;
   line-break: strict;
 }
+.contents table th { font-weight: normal; }
+/* Fix Infima dl/dt/dd defaults and box-sizing against contents_pc.css div.table rules. */
+.contents div.table dl {
+  display: flex;
+  align-items: stretch;
+  margin: 0;
+  padding-left: 0;
+  background: #e8e8e8;
+  border-top: 1px solid #333;
+  word-break: normal;
+}
+.contents div.table dl:first-child { border-top: none; }
+.contents div.table dl dt {
+  float: none;
+  flex: 0 0 20%;
+  width: auto;
+  margin: 0;
+  padding: 6px 8px;
+  background: #e8e8e8;
+  border-right: 1px solid #333;
+  font-weight: normal;
+  box-sizing: border-box;
+}
+.contents div.table dl dd {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  padding: 6px 8px;
+  background: #fff;
+  border-left: none;
+  box-sizing: border-box;
+}
+.contents div.table.t100 dl dt { flex-basis: 100px; }
+.contents div.table.t150 dl dt { flex-basis: 150px; }
+.contents div.table.t200 dl dt { flex-basis: 200px; }
+.contents div.table.t240 dl dt { flex-basis: 240px; }
+.contents div.table.t100 dl dd,
+.contents div.table.t150 dl dd,
+.contents div.table.t200 dl dd,
+.contents div.table.t240 dl dd { margin-left: 0; }
+.contents div.table dl dd p,
+.contents div.table dl dd ul,
+.contents div.table dl dd ol { margin-bottom: 0; }
 /* The site shows the PC copy, as the original did on PC: not the phone (SET_sp) or in-game
    (SET_nf) blocks, which the in-game HTML copy keeps. */
 .contents .SET_sp,
@@ -522,6 +601,7 @@ html:not([data-platform]) .pm-subnav .FLT_PS4::after { content: ' / '; }
   .main-wrapper { margin-top: 0; }
   .pm-panel { border-radius: 0; padding: 0; }
   .pm-panel-title { margin: 0; border-radius: 0; }
+  .pm-panel-footer { margin: 0; border-radius: 0; }
   .platform-select { flex-direction: column; align-items: stretch; gap: 8px; }
   .platform-select .select-device { padding-left: 0; border-left: 0; }
   .navbar__toggle { color: #dad7d7; }
@@ -533,11 +613,13 @@ html:not([data-platform]) .pm-subnav .FLT_PS4::after { content: ' / '; }
 @media (max-width: 700px) {
   .markdown .contents h2 { margin: 16px 28px; white-space: normal; line-height: 1.4; padding: 15px 0; }
   .contents { padding: 15px 16px; }
+  .contents div.table dl { flex-direction: column; }
+  .contents div.table dl dt,
+  .contents div.table.t100 dl dt,
+  .contents div.table.t150 dl dt,
+  .contents div.table.t200 dl dt,
+  .contents div.table.t240 dl dt { flex-basis: auto; border-right: 0; border-bottom: 1px solid #333; }
 }
-
-/* ---- the page dates, the stubs and the English note (WEB-MANUAL-I18N-1) ---------------- */
-.pm-footer .pm-dates { margin: 0 0 4px; font-size: 11px; color: #5a4a32; }
-.pm-footer .pm-dates a { color: #5a4a32; text-decoration: underline; }
 .contents .stub-notice { margin: 12px 0; padding: 10px 14px; border: 1px solid #b49a6a; background: #f6efdc; }
 .contents .stub-recovered:empty { display: none; }
 .contents .community { margin: 16px 0; padding: 10px 14px; border-left: 4px solid #8a7a5a; background: #efe8d4; }

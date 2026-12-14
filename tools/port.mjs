@@ -695,6 +695,8 @@ const FRAME_IMAGES = [
   'img/header_title.png', 'img/footer_logo.gif', 'img/btn_next.png', 'img/btn_prev.png',
   '/common/img/bg/common.jpg', '/common/img/parts/_parts_ui_globalnavi_bg.png',
   '/common/img/parts/_parts_ui_globalnavi_border.png', '/common/img/parts/_parts_ui_globalnavi_pankuzu_arrow.png',
+  '/common/img/parts/_parts_ui_breadcrumb_prev.png', '/common/img/parts/_parts_ui_breadcrumb_next.png',
+  '/common/img/parts/_parts_ui_pageTop_m@2x.png',
   '/common/img/parts/_parts_border.gif', '/common/img/parts/_deco_lightingHead2.jpg',
   '/common/img/parts/_parts_leftMenu_over.jpg', '/common/img/parts/_parts_form_select_dec.jpg',
   '/common/img/parts/_parts_form_radio_dec.jpg', '/common/img/parts/_parts_ui_btn.png',
