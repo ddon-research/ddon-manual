@@ -1,57 +1,79 @@
 {
   "Achievement": {
-    "captured": "2019-11-22"
+    "captured": "2019-11-22",
+    "url": "https://web.archive.org/web/20191122130235/https://members.dd-on.jp/manual/Achievement.html"
   },
   "AreaMaster": {
-    "captured": "2017-10-30"
+    "captured": "2017-10-30",
+    "url": "https://web.archive.org/web/20171030125811/https://members.dd-on.jp/manual/AreaMaster.html"
   },
   "Attribute": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-29",
+    "url": "https://web.archive.org/web/20150429214953/http://members.dd-on.jp:80/manual/Attribute.html"
   },
   "AutoRun": {
-    "captured": "2015-04-20"
+    "captured": "2015-04-20",
+    "url": "https://web.archive.org/web/20150420000444/http://members.dd-on.jp:80/manual/AutoRun.html"
   },
   "BasicAbility": {
-    "captured": "2015-04-20"
+    "captured": "2015-04-20",
+    "url": "https://web.archive.org/web/20150420000448/http://members.dd-on.jp:80/manual/BasicAbility.html"
   },
   "Battle": {
-    "captured": "2017-10-23"
+    "captured": "2017-10-23",
+    "url": "https://web.archive.org/web/20171023175437/https://members.dd-on.jp/manual/Battle.html"
+  },
+  "BoxTreasuresLot": {
+    "captured": "2019-11-19",
+    "url": "https://web.archive.org/web/20191119015755/https://members.dd-on.jp/manual/BoxTreasuresLot.html"
   },
   "Chamber": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-30",
+    "url": "https://web.archive.org/web/20150430000056/http://members.dd-on.jp:80/manual/Chamber.html"
   },
   "CharacterCreate": {
-    "captured": "2015-09-09"
+    "captured": "2015-09-09",
+    "url": "https://web.archive.org/web/20150909162953/https://members.dd-on.jp/manual/CharacterCreate.html"
   },
   "Chat": {
-    "captured": "2015-04-20"
+    "captured": "2015-04-20",
+    "url": "https://web.archive.org/web/20150420000459/http://members.dd-on.jp:80/manual/Chat.html"
   },
   "Clan": {
-    "captured": "2015-09-18"
+    "captured": "2015-09-18",
+    "url": "https://web.archive.org/web/20150918190601/https://members.dd-on.jp/manual/Clan.html"
   },
   "ClanHome": {
-    "captured": "2017-07-11"
+    "captured": "2017-07-11",
+    "url": "https://web.archive.org/web/20170711061720/https://members.dd-on.jp/manual/ClanHome.html"
   },
   "CommandPawn": {
-    "captured": "2015-04-21"
+    "captured": "2019-10-19",
+    "url": "https://web.archive.org/web/20191019114532/https://members.dd-on.jp/manual/CommandPawn.html"
   },
   "Controller": {
-    "captured": "2015-04-19"
+    "captured": "2019-10-19",
+    "url": "https://web.archive.org/web/20191019122834/https://members.dd-on.jp/manual/Controller.html"
   },
   "Craft": {
-    "captured": "2017-10-30"
+    "captured": "2017-10-30",
+    "url": "https://web.archive.org/web/20171030132633/https://members.dd-on.jp/manual/Craft.html"
   },
   "DeviceSetting": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-21",
+    "url": "https://web.archive.org/web/20150421003937/http://members.dd-on.jp:80/manual/DeviceSetting.html"
   },
   "Emote": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-21",
+    "url": "https://web.archive.org/web/20150421104517/http://members.dd-on.jp:80/manual/Emote.html"
   },
   "Equip": {
-    "captured": "2015-04-20"
+    "captured": "2015-04-20",
+    "url": "https://web.archive.org/web/20150420000503/http://members.dd-on.jp:80/manual/Equip.html"
   },
   "Event": {
     "captured": "2017-02-17",
+    "url": "https://web.archive.org/web/20170217104736/https://members.dd-on.jp/manual/Event.html",
     "history": [
       "2017-04-27",
       "2017-02-02",
@@ -60,165 +82,217 @@
     ]
   },
   "EventCode": {
-    "captured": "2017-09-02"
+    "captured": "2017-09-02",
+    "url": "https://web.archive.org/web/20170902060552/https://members.dd-on.jp/manual/EventCode.html"
   },
   "ExitGame": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-21",
+    "url": "https://web.archive.org/web/20150421003942/http://members.dd-on.jp:80/manual/ExitGame.html"
   },
   "ExtremeMission": {
     "captured": "2018-02-03",
+    "url": "https://web.archive.org/web/20180203102036/https://members.dd-on.jp/manual/ExtremeMission.html",
     "history": [
       "2018-07-26",
       "2016-03-10"
     ]
   },
   "Fighter": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-21",
+    "url": "https://web.archive.org/web/20150421180951/http://members.dd-on.jp:80/manual/Fighter.html"
   },
   "FriendSignUp": {
-    "captured": "2017-10-30"
+    "captured": "2017-10-30",
+    "url": "https://web.archive.org/web/20171030072009/https://members.dd-on.jp/manual/FriendSignUp.html"
   },
   "GameMenu": {
-    "captured": "2015-04-19"
+    "captured": "2015-04-19",
+    "url": "https://web.archive.org/web/20150419214254/http://members.dd-on.jp:80/manual/GameMenu.html"
   },
   "GameSetting": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-21",
+    "url": "https://web.archive.org/web/20150421005958/http://members.dd-on.jp:80/manual/GameSetting.html"
   },
   "GroupChat": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-21",
+    "url": "https://web.archive.org/web/20150421003947/http://members.dd-on.jp:80/manual/GroupChat.html"
+  },
+  "HighScepter": {
+    "captured": "2019-09-22",
+    "url": "https://web.archive.org/web/20190922181115/https://members.dd-on.jp/manual/HighScepter.html"
   },
   "Hunter": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-21",
+    "url": "https://web.archive.org/web/20150421220325/http://members.dd-on.jp:80/manual/Hunter.html"
   },
   "Inn": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-30",
+    "url": "https://web.archive.org/web/20150430000102/http://members.dd-on.jp:80/manual/Inn.html"
   },
   "Item": {
-    "captured": "2015-04-19"
+    "captured": "2015-04-19",
+    "url": "https://web.archive.org/web/20150419215909/http://members.dd-on.jp:80/manual/Item.html"
   },
   "Job": {
-    "captured": "2018-03-23"
+    "captured": "2018-03-23",
+    "url": "https://web.archive.org/web/20180323031504/https://members.dd-on.jp/manual/Job.html"
   },
   "Keyboard": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-21",
+    "url": "https://web.archive.org/web/20150421003958/http://members.dd-on.jp:80/manual/Keyboard.html"
   },
   "Labyrinth": {
-    "captured": "2019-04-27"
+    "captured": "2019-07-17",
+    "url": "https://web.archive.org/web/20190717145421/https://members.dd-on.jp/manual/Labyrinth.html"
   },
   "LevelUp": {
-    "captured": "2015-04-21",
+    "captured": "2015-05-01",
+    "url": "https://web.archive.org/web/20150501055113/http://members.dd-on.jp:80/manual/LevelUp.html",
     "history": [
       "2016-11-10"
     ]
   },
   "MultiShortcut": {
-    "captured": "2015-04-19"
+    "captured": "2015-04-19",
+    "url": "https://web.archive.org/web/20150419215915/http://members.dd-on.jp:80/manual/MultiShortcut.html"
   },
   "NetworkStatus": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-21",
+    "url": "https://web.archive.org/web/20150421104534/http://members.dd-on.jp:80/manual/NetworkStatus.html"
   },
   "OnlineShop": {
-    "captured": "2015-09-18"
+    "captured": "2015-09-18",
+    "url": "https://web.archive.org/web/20150918192018/https://members.dd-on.jp/manual/OnlineShop.html"
   },
   "Party": {
-    "captured": "2015-04-20"
+    "captured": "2015-04-20",
+    "url": "https://web.archive.org/web/20150420000513/http://members.dd-on.jp:80/manual/Party.html"
   },
   "Pawn": {
-    "captured": "2018-03-23"
+    "captured": "2018-03-23",
+    "url": "https://web.archive.org/web/20180323031459/https://members.dd-on.jp/manual/Pawn.html"
   },
   "PhotoMode": {
     "captured": "2019-11-12",
+    "url": "https://web.archive.org/web/20191112100719/https://members.dd-on.jp/manual/PhotoMode.html",
     "history": [
       "2015-09-17"
     ]
   },
   "PlayerEdit": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-21",
+    "url": "https://web.archive.org/web/20150421004010/http://members.dd-on.jp:80/manual/PlayerEdit.html"
   },
   "Priest": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-21",
+    "url": "https://web.archive.org/web/20150421220353/http://members.dd-on.jp:80/manual/Priest.html"
   },
   "Profile": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-21",
+    "url": "https://web.archive.org/web/20150421103439/http://members.dd-on.jp:80/manual/Profile.html"
   },
   "Protector": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-30",
+    "url": "https://web.archive.org/web/20150430000107/http://members.dd-on.jp:80/manual/Protector.html"
   },
   "Quest": {
     "captured": "2018-03-23",
+    "url": "https://web.archive.org/web/20180323031504/https://members.dd-on.jp/manual/Quest.html",
     "history": [
       "2016-04-20"
     ]
   },
   "QuestLog": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-30",
+    "url": "https://web.archive.org/web/20150430000112/http://members.dd-on.jp:80/manual/QuestLog.html"
   },
   "QuestReward": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-30",
+    "url": "https://web.archive.org/web/20150430000117/http://members.dd-on.jp:80/manual/QuestReward.html"
   },
   "ResetTime": {
-    "captured": "2018-01-21"
+    "captured": "2018-01-21",
+    "url": "https://web.archive.org/web/20180121132355/https://members.dd-on.jp/manual/ResetTime.html"
   },
   "Retry": {
-    "captured": "2015-04-19"
+    "captured": "2015-04-19",
+    "url": "https://web.archive.org/web/20150419215925/http://members.dd-on.jp:80/manual/Retry.html"
   },
   "Right": {
-    "captured": "2015-04-20"
+    "captured": "2015-04-20",
+    "url": "https://web.archive.org/web/20150420000529/http://members.dd-on.jp:80/manual/Right.html"
   },
   "Search": {
-    "captured": "2015-04-19"
+    "captured": "2015-04-19",
+    "url": "https://web.archive.org/web/20150419215930/http://members.dd-on.jp:80/manual/Search.html"
   },
   "ShieldSage": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-21",
+    "url": "https://web.archive.org/web/20150421185352/http://members.dd-on.jp:80/manual/ShieldSage.html"
   },
   "Shop": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-30",
+    "url": "https://web.archive.org/web/20150430000122/http://members.dd-on.jp:80/manual/Shop.html"
   },
   "SimpleCommunication": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-21",
+    "url": "https://web.archive.org/web/20150421004014/http://members.dd-on.jp:80/manual/SimpleCommunication.html"
   },
   "SpecialItem": {
     "captured": "2019-12-11",
+    "url": "https://web.archive.org/web/20191211020654/https://members.dd-on.jp/manual/SpecialItem.html",
     "history": [
       "2019-05-09",
       "2019-04-04"
     ]
   },
   "Square": {
-    "captured": "2017-04-03"
+    "captured": "2017-04-03",
+    "url": "https://web.archive.org/web/20170403155239/https://members.dd-on.jp/manual/Square.html"
   },
   "State": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-29",
+    "url": "https://web.archive.org/web/20150429215012/http://members.dd-on.jp:80/manual/State.html"
   },
   "StorageBox": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-30",
+    "url": "https://web.archive.org/web/20150430000127/http://members.dd-on.jp:80/manual/StorageBox.html"
   },
   "Temple": {
-    "captured": "2015-04-19"
+    "captured": "2015-04-19",
+    "url": "https://web.archive.org/web/20150419215935/http://members.dd-on.jp:80/manual/Temple.html"
   },
   "TitleScreen": {
-    "captured": "2015-04-19"
+    "captured": "2015-04-19",
+    "url": "https://web.archive.org/web/20150419215940/http://members.dd-on.jp:80/manual/TitleScreen.html"
   },
   "TutorialGuide": {
-    "captured": "2015-04-19"
+    "captured": "2015-04-19",
+    "url": "https://web.archive.org/web/20150419215945/http://members.dd-on.jp:80/manual/TutorialGuide.html"
   },
   "ViewMap": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-30",
+    "url": "https://web.archive.org/web/20150430000133/http://members.dd-on.jp:80/manual/ViewMap.html"
   },
   "ViewScreen": {
-    "captured": "2015-04-19"
+    "captured": "2015-04-19",
+    "url": "https://web.archive.org/web/20150419214829/http://members.dd-on.jp:80/manual/ViewScreen.html"
   },
   "Weapon": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-29",
+    "url": "https://web.archive.org/web/20150429215049/http://members.dd-on.jp:80/manual/Weapon.html"
   },
   "WithdrawalClan": {
-    "captured": "2016-11-24"
+    "captured": "2016-11-24",
+    "url": "https://web.archive.org/web/20161124133443/https://members.dd-on.jp/manual/WithdrawalClan.html"
   },
   "WorldLobbySelect": {
-    "captured": "2015-04-21"
+    "captured": "2015-04-21",
+    "url": "https://web.archive.org/web/20150421004031/http://members.dd-on.jp:80/manual/WorldLobbySelect.html"
   },
   "index": {
-    "captured": "2019-10-23",
+    "captured": "2019-12-06",
+    "url": "https://web.archive.org/web/20191206053222/https://members.dd-on.jp/manual/index.html",
     "asOf": {
       "season": "3.4",
       "date": "2018-12-06"

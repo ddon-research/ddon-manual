@@ -32,6 +32,9 @@ const NOT_REQUESTS = [
   // The English top page credits the DDON-translation project, whose game terms it uses: a link
   // the reader may follow, never fetched by the page (src/components/TranslationNote.js).
   /^https:\/\/github\.com\/Sapphiratelaemara\/DDON-translation$/,
+  // Each page's footer links to its Wayback Machine capture and capture history: links the
+  // reader may follow, never fetched by the page (src/theme/DocItem/Layout/index.js).
+  /^https:\/\/web\.archive\.org\/web\/(?:\d{14}|\*)\/https?:\/\/members\.dd-on\.jp(?::80)?\/manual\/(?:[\w-]+\.html)?$/,
   /^https:\/\/docusaurus\.io\/docs\/docusaurus\.config\.js\/#baseUrl$/,
 ];
 

@@ -150,3 +150,46 @@ f7eda97e	Support Pawns are returned at a Riftstone.<1/> When returning one, you 
 6e93984e	How to Return a Pawn
 7049b759	In the Riftstone menu's "Support Pawns", choose the pawn to return and choose "Return Pawn".
 c4de9d47	You can rate how the returned Support Pawn did.<1/> Rate its "Appearance Rating", "Combat Rating" and "Craft Rating" on a 5-point scale each, add a comment, and return it.
+107dbe03	Pawns act on their own in combat and while exploring, but "Pawn Orders" let you give them specific instructions.<1/> Whether you want them to wait on the spot, use a particular enchantment or technique, or target the same enemy, the right order at the right moment can change the course of a battle.
+aa82afbf	Instruct pawns from "Pawn Order" under "Character" in the Game Menu.<1/> Registering orders as shortcuts in Quick Communication makes instructing pawns even easier.
+c91b2f1e	* To lift or change it before it runs out, change the target to another enemy or use the special order Cancel Order.
+ee7bcbb3	Prioritise Small Enemies
+299ad4bf	Target small enemies for a while.
+b81ad23f	Prioritise Large Enemies
+43cabd9e	Target large enemies for a while.
+7e5feffb	Prioritise Ground Enemies
+ad6df49b	Target enemies on the ground for a while.
+f6feaff2	Prioritise Flying Enemies
+2993f3c3	Target flying or floating enemies for a while.
+d053000e	Cure Status Ailments
+9b440fb5	Prioritise curing party members suffering from status ailments.
+bc06f580	High-Power Attack
+17a7e62d	Prioritise using specific high-power skills.
+732217d0	Bind Enemy
+2c0364ae	Among weakening actions against enemies, prioritise binding (restraining) actions and skills.
+bb5a64f0	Stagger / Knockdown
+fbefa2b7	Prioritise actions and skills that stagger enemies or have high knockdown power.
+93779889	Shake Order
+4a580236	Climb onto the enemy's body and shake it.
+ead072ff	Restore Stamina
+949611fd	Prioritise restoring party members' stamina.
+520f3eb1	Expose Secret Core
+77d46d17	Prioritise exposing the Secret Core.
+370de3da	Prioritise Secret Core
+af1d17fb	Prioritise attacking the Secret Core.
+377f1b82	Weaken Enemy: Stop Action
+f48ef990	Prioritise actions and skills that inflict status ailments that stop the enemy's actions.<1/> - Applicable status ailments: Frozen, Petrification, Gilded, Sleep, Stun
+2626f933	Weaken Enemy: Damage Over Time
+7faa8463	Prioritise actions and skills that inflict status ailments that deal continuous damage.<1/> - Applicable status ailments: Burning
+a87d6950	Weaken Enemy: Status Down
+adabbf7a	Prioritise actions and skills that inflict status ailments that lower stats.<1/> - Applicable status ailments: Frail, Physical Attack Down, Physical Defense Down, Magick Attack Down, Magick Defense Down
+038363c7	Weaken Enemy: Special Status
+41aef15b	Prioritise actions and skills that inflict status ailments with special statuses.<1/> - Applicable status ailments: Shocked, Holy Drain, Blinded, Slow
+116006a2	Cast Quick Charge
+b31125d6	Have a Priest pawn use the skill "Quick Charge".
+6018a2f7	Cast Energy Spot
+01f9e262	Have a Priest pawn use the skill "Energy Spot".
+0e2749d9	Cast Solid Riser
+05a3832c	Have a Priest pawn use the skill "Solid Riser".
+f11f733b	Cast Hands of God
+91c4473e	Have a Shield Sage pawn use the skill "Hands of God".

@@ -1,85 +1,132 @@
 <!DOCTYPE html>
-<html lang="ja">
+<!--[if lt IE 7]><html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]><html class="no-js lt-ie9 lt-ie8"><![endif]-->
+<!--[if IE 8]><html class="no-js lt-ie9"><![endif]-->
+<!--[if gt IE 8]><!--><html class="no-js" lang="ja"><!--<![endif]-->
 <head>
-	<meta charset="utf-8">
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
 	<title>ポーン｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
-	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
-	<link rel="stylesheet" type="text/css" href="css/reset.css" />
-
+	<meta name="description" content="【プレイヤー専用サイト】操作方法や画面の見方、各機能の説明などをご覧いただけます。"/>
+	<meta name="keywords" content="ドラゴンズドグマ,オンライン,DDON,Dragon's Dogma,online,アクション,オープンワールド,ハイファンタジー,ファンタジー,冒険"/>
+	<meta property="og:site_name" content="ドラゴンズドグマ オンライン(DDON) プレイマニュアル"/>
+	<meta property="og:title" content="ドラゴンズドグマ オンライン(DDON) プレイマニュアル"/>
+	<meta property="og:description" content="操作方法や画面の見方、各機能の説明などをご覧いただけます。"/>
+	<meta property="og:url" content="https://members.dd-on.jp/manual/"/>
+	<meta name="viewport" content="width=device-width,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no"/>
+	<meta name="format-detection" content="telephone=no"/>
+	<link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/favicon.ico"/>
+	<link rel="icon" type="image/vnd.microsoft.icon" href="https://members.dd-on.jp/favicon.ico"/>
+	<link rel="apple-touch-icon" href="https://members.dd-on.jp/img/apple-touch-icon.png"/>
+	<link rel="stylesheet" href="../common/css/common.css"/>
+	<link rel="stylesheet" href="../common/css/parts.css"/>
 	<script type="text/javascript" src="/common/js/ga.js"></script>
-	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
-<script type="text/javascript">
-$(function(){
-	var data, fileName;
-	data = $.ajax({
-		type: 'GET',
-		url: 'menu.html',
-		dataType: 'html',
-		async: false
-	}).responseText;
-	$('div.slidemenu-content').html(data);
-
-	fileName = $('nav.subnav a').eq(0).attr('href');
-	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
-});
-</script>
-	<script type="text/javascript" src="js/main.js"></script>
-
-	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+	<script type="text/javascript" src="../common/js/jquery/jquery-1.6.min.js"></script>
+	<script type="text/javascript" src="../common/js/lib/jquery.snslink.js"></script>
+	<script type="text/javascript" src="../common/js/lib/sp-slidemenu.js"></script>
+	<script type="text/javascript" src="../common/js/init.js"></script>
+	<script type="text/javascript" src="../common/js/customForm.js"></script>
+	<script type="text/javascript" src="../common/js/common.js"></script>
+	<script type="text/javascript" src="js/manual.js"></script>
+	<link rel="stylesheet" type="text/css" media="(min-width: 641px)" href="css/style_pc.css">
+	<link rel="stylesheet" type="text/css" media="(min-width: 641px)" href="css/contents_pc.css">
+	<link rel="stylesheet" type="text/css" media="(max-width: 640px)" href="css/style_sp.css">
+    <link rel="stylesheet" type="text/css" media="(max-width: 640px)" href="css/contents_sp.css">
+	<!--[if lt IE 9]>
+	<link rel="stylesheet" type="text/css" href="css/style_pc.css">
+	<link rel="stylesheet" type="text/css" href="css/contents_pc.css">
+	<![endif]-->
+	<link rel="stylesheet" type="text/css" href="css/manual.layout.css"/>
+	<script type="text/javascript">
+		setPankuzu = function(){
+			tool.setPankuzu(new Array(['/manual/','プレイマニュアル'],['/manual/Pawn.html','パーティープレイ'],['/manual/Pawn.html','ポーン'],['','ポーン命令']));
+		}
+		
+		setSubmenu = function(){
+			setManualSubmenu(new Array(['Pawn.html','ポーン'],['Pledge.html','戦徒の契り'],['CommandPawn.html','ポーン命令'],['TrainingPawn.html','ポーン戦術育成'],['PawnSpecia.html','ポーンの特技']));
+		}
+	</script>
 </head>
 <body>
+<noscript><div id="noscriptMessage"><p>このWEBサイトはJavaScriptが必要です。ブラウザの設定を有効にする必要があります。</p></div></noscript>
+<div class="ie8"><p>このブラウザではコンテンツが正しく表示されない場合がございます。最新のブラウザでご覧下さい。</p></div>
 
+<div id="wrap">
+	<div class="wrap_inr">
+	
+	<!--ヘッダーコンテンツ-->
+	<div id="headerContents"></div>
+	<!--//ヘッダーコンテンツ-->
+	
+	<!--headerVisual-->
+	<div id="headerVisual"></div>
+	<!--//headerVisual-->
 
+	<!--contents-->
+	<div id="contents">
+		<!-- =====================================================
+		左カラム
+		 ===================================================== -->
+		<div id="leftClm"></div>
+		<!-- =====================================================
+		左カラム ここまで
+		 ===================================================== -->
+		 
+		<!-- =====================================================
+		メインカラム
+		 ===================================================== -->
+		<div id="MainClm">
+			<div class="_parts_box">
 
-<div class="wrapper">
+			
+				<div class="_parts_ui_title001 radius" id="js-infoTitle">
+					<div class="read title_manual">プレイマニュアル</div>
+				</div>
 
-	<div class="slidemenu">
-		<div class="slidemenu-header">
-			<div>
-<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
-			</div>
-		</div>
-		<div class="slidemenu-body">
-			<div class="slidemenu-content">
-			<!-- ###menu### -->
-			<!-- ./slidemenu-content --></div>
-		<!-- ./slidemenu-body --></div>
-	<!-- ./slidemenu --></div>
-
-
-
-	<div class="main">
-		<header>
-			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
-
-			<span class="slidebutton"></span>
-
-		</header>
-
-		<nav class="breadcrumbs">
-<p>パーティープレイ &gt; <span class="current">ポーン</span></p>
-		</nav>
-
-		<nav class="subnav">
-<ul>
-<li><a href="Pawn.html">ポーン</a></li>
-<li class="current"><a href="CommandPawn.html">ポーン命令</a></li>
-</ul>
-		</nav>
-
-
-		<div class="contents">
-
-<nav class="subnav_sp">
-<form name="subnav">
-<select name="selectpage">
-<option value="Pawn.html">ポーン</option>
-<option value="CommandPawn.html" selected="selected">ポーン命令</option>
-</select>
-</form>
-</nav>
-
-
+			
+				<div id="manual-body">
+					
+					
+					<div id="manualController" class="_parts_form_select">
+						
+						<div class="selectPlatform">
+						
+							<p>プラットフォーム選択</p>
+						
+							<div id="manual_select">
+								<div id="platformList">
+									<select name="platform" class="platform">
+										<option value="PS4">PlayStation&reg;4</option>
+										<option value="PS3">PlayStation&reg;3</option>
+										<option value="Windows">Windows&reg;</option>
+									</select>
+								</div>
+							</div>	
+						</div>
+						
+						<div class="selectController">
+						
+							<p>デバイス選択</p>
+							
+							<div id="controller_select">
+								<ul>
+									<li class="pad"><a href="pad"><img src="../common/img/icon/icon-pad.png" width="25"></a></li>
+									<li class="keyboard"><a href="keyboard"><img src="../common/img/icon/icon-keyboard.png" width="28"></a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					
+					
+					<article>
+						<div class="main">
+							<div class="contents">
+								
+								
+								<!-- =============================================================================
+								*
+								* 本文　ここから
+								*
+								=============================================================================== -->
 
 <section id="CommandPawn">
 	<header>
@@ -87,176 +134,93 @@ $(function(){
 	</header>
 
 <div>
-	<div class="fig"><img src="img/fig/CommandPawn000.jpg" alt="ポーン命令" /></div>
-	<p>
-		ポーンは自律的に戦闘時、探索時ともに行動しますが、“ポーン命令”を行うことで、具体的な行動指示が可能です。<br />
-		その場で待機させたい時、特定のエンチャントや技を使ってもらいたい時、同じ敵を狙ってほしい時など、使うタイミングと内容次第で戦況は大きく変化するでしょう。
-	</p>
+<div class="fig"><img src="img/fig/CommandPawn000.jpg" alt="ポーン命令" /></div>
+<p>ポーンは自律的に戦闘時、探索時ともに行動しますが、&ldquo;ポーン命令&rdquo;を行なうことで、具体的な行動指示が可能です。<br />
+その場で待機させたい時、特定のエンチャントや技を使ってもらいたい時、同じ敵を狙ってほしい時など、使うタイミングと内容次第で戦況は大きく変化するでしょう。</p>
 </div>
 <div>
-	<h3>ポーン命令の出し方</h3>
-	<p>
-		ゲームメニュー“キャラクター”の“ポーン命令”から、ポーンへの指示ができます。<br />
-		また、簡易コミュニケーションへショートカット登録することで、より便利にポーンへの指示が行えます。
-	</p>
-	<ul class="reference">
-		<li><a href="./SimpleCommunication.html">ショートカットについて</a></li>
-	</ul>
+<h3>ポーン命令の出し方</h3>
+<p>ゲームメニュー&ldquo;キャラクター&rdquo;の&ldquo;ポーン命令&rdquo;から、ポーンへの指示ができます。<br />
+また、簡易コミュニケーションへショートカット登録することで、より便利にポーンへの指示が行なえます。</p>
+<ul class="reference">
+    <li><a href="./SimpleCommunication.html">ショートカットについて</a></li>
+</ul>
 </div>
 <div>
-	<h3>ポーン命令の種類と内容</h3>
-	<p>
-		“ポーン命令”は、パーティーメンバーであるポーン全員（自身が呼び出しているポーンのみ）に対し、一斉に行われます。<br />
-		また、命令には一回出すとしばらく継続して機能する“行動指針タイプ”や、スキルや技を１度だけ行わせる“行動命令タイプ”があります。
-	</p>
-	<div class="Caution">
-		<h3>ポーン命令時の注意点</h3>
-		<p>命令の中に特定の条件（ジョブ、スキル指定など）が含まれる場合、該当するポーンや、命令実行が可能なポーンにのみ適用されます。</p>
-	</div>
-	<div>
-		<h4>基本命令</h4>
-		<p>ポーンの全般的な行動方針です。</p>
-		<div class="table">
-			<dl>
-				<dt>回復優先</dt>
-				<dd>ダメージを受けたり、状態異常にかかっているパーティーメンバーの回復を優先させます。</dd>
-			</dl>
-			<dl>
-				<dt>攻撃</dt>
-				<dd>しばらくの間、攻撃を優先させます。</dd>
-			</dl>
-			<dl>
-				<dt>支援</dt>
-				<dd>しばらくの間、パーティーメンバーにステータス強化など、支援行動を優先的に行わせます。</dd>
-			</dl>
-			<dl>
-				<dt>追従</dt>
-				<dd>しばらくの間、プレイヤーの近くに追従して動くよう指示します。</dd>
-			</dl>
-			<dl>
-				<dt>警戒</dt>
-				<dd>しばらくの間、戦闘時に積極的に攻撃せず、様子見させます。</dd>
-			</dl>
-			<dl>
-				<dt>待機</dt>
-				<dd>しばらくの間、戦闘時は様子見、非戦闘時はその場で待機させます。</dd>
-			</dl>
-			<dl>
-				<dt>ターゲット変更</dt>
-				<dd>
-					<p>しばらくの間、狙う敵を固定させます。</p>
-					<ul class="note">
-						<li>※ターゲット変更の命令を行った瞬間、画面中央付近の敵の体力ゲージに“ポーンターゲットアイコン”が表示され、以後その敵を狙い続けます。</li>
-						<li>※時間経過以外で解除／変更したい場合は、別の敵にターゲット変更するか、特殊命令の命令キャンセルを行う必要があります。</li>
-					</ul>
-				</dd>
-			</dl>
-		</div>
-	</div>
-	<div>
-		<h4>詳細命令</h4>
-		<p>より具体的に行動内容を指定します。</p>
-		<div class="table">
-			<dl>
-				<dt>体力回復</dt>
-				<dd>ダメージを受けたパーティーメンバーの体力回復を優先させます。</dd>
-			</dl>
-			<dl>
-				<dt>挑発スキル発動</dt>
-				<dd>
-					<p>アトラクトなど、敵の注目を集めるタイプのスキルを優先的に使用させます。</p>
-					<ul class="note">
-						<li>※ジョブに該当スキルが無い場合、無効です。</li>
-					</ul>
-				</dd>
-			</dl>
-			<dl>
-				<dt>プレイヤー強化</dt>
-				<dd>プレイヤーに対し、ステータス上昇などの支援スキルを優先的に使用させます。</dd>
-			</dl>
-			<dl>
-				<dt>敵弱体化</dt>
-				<dd>敵に対し状態異常など、弱体化をもたらす行動やスキルを優先的に使用させます。</dd>
-			</dl>
-			<dl>
-				<dt>エンチャント</dt>
-				<dd>プレイヤーに対する支援行動のうち、属性を付与するスキルを優先的に使用させます。</dd>
-			</dl>
-			<dl>
-				<dt>敵体勢崩し</dt>
-				<dd>敵の体勢を崩す行動やスキルを優先的に使用させます。</dd>
-			</dl>
-		</div>
-	</div>
-	<div>
-		<h4>属性指定命令</h4>
-		<p>攻撃やエンチャントの際、優先して使用させる属性を指示します。</p>
-		<div class="table">
-			<dl>
-				<dt>炎属性行動</dt>
-				<dd>しばらくの間、炎属性スキルを優先的に使用させます。</dd>
-			</dl>
-			<dl>
-				<dt>氷属性行動</dt>
-				<dd>しばらくの間、氷属性スキルを優先的に使用させます。</dd>
-			</dl>
-			<dl>
-				<dt>雷属性行動</dt>
-				<dd>しばらくの間、雷属性スキルを優先的に使用させます。</dd>
-			</dl>
-			<dl>
-				<dt>聖属性行動</dt>
-				<dd>しばらくの間、聖属性スキルを優先的に使用させます。</dd>
-			</dl>
-			<dl>
-				<dt>闇属性行動</dt>
-				<dd>しばらくの間、闇属性スキルを優先的に使用させます。</dd>
-			</dl>
-			<dl>
-				<dt>斬属性攻撃</dt>
-				<dd>しばらくの間、斬属性の物理攻撃やスキルを優先的に使用させます。</dd>
-			</dl>
-			<dl>
-				<dt>打属性攻撃</dt>
-				<dd>しばらくの間、打属性の物理攻撃やスキルを優先的に使用させます。</dd>
-			</dl>
-			<dl>
-				<dt>射属性攻撃</dt>
-				<dd>しばらくの間、射属性の物理攻撃やスキルを優先的に使用させます。</dd>
-			</dl>
-		</div>
-	</div>
-	<div>
-		<h4>特殊命令</h4>
-		<p>特定の技、行動、スキルを指定し指示します。</p>
-		<div class="table">
-			<dl>
-				<dt>連係投げ発動</dt>
-				<dd>“連係投げ”など、味方を跳ね上げるスキルを使用させます。</dd>
-			</dl>
-			<dl>
-				<dt>命令キャンセル</dt>
-				<dd>行動指示がない状態に戻します。（完全に自律行動させます。）</dd>
-			</dl>
-		</div>
-	</div>
+<h3>ポーン命令の種類と内容</h3>
+<p>&ldquo;ポーン命令&rdquo;は、パーティーメンバーであるポーン全員（自身が呼び出しているポーンのみ）に対し、一斉に行われます。<br />
+また、命令には一回出すとしばらく継続して機能する&ldquo;行動指針タイプ&rdquo;や、スキルや技を１度だけ行わせる&ldquo;行動命令タイプ&rdquo;があります。</p>
+<div class="Caution">
+<h3>ポーン命令時の注意点</h3>
+<p>命令の中に特定の条件（ジョブ、スキル指定など）が含まれる場合、該当するポーンや、命令実行が可能なポーンにのみ適用されます。</p>
+</div>
+<div>
+<h4>基本命令</h4>
+<p>ポーンの全般的な行動方針です。</p>
+<div class="table"><dl> 				<dt>回復優先</dt> 				<dd>ダメージを受けたり、状態異常にかかっているパーティーメンバーの回復を優先させます。</dd> 			</dl> 			<dl> 				<dt>攻撃</dt> 				<dd>しばらくの間、攻撃を優先させます。</dd> 			</dl> 			<dl> 				<dt>支援</dt> 				<dd>しばらくの間、パーティーメンバーにステータス強化など、支援行動を優先的に行わせます。</dd> 			</dl> 			<dl> 				<dt>追従</dt> 				<dd>しばらくの間、プレイヤーの近くに追従して動くよう指示します。</dd> 			</dl> 			<dl> 				<dt>警戒</dt> 				<dd>しばらくの間、戦闘時に積極的に攻撃せず、様子見させます。</dd> 			</dl> 			<dl> 				<dt>待機</dt> 				<dd>しばらくの間、戦闘時は様子見、非戦闘時はその場で待機させます。</dd> 			</dl> 			<dl> 				<dt>ターゲット変更</dt> 				<dd>
+<p>しばらくの間、狙う敵を固定させます。</p>
+<ul class="note">
+    <li>※ターゲット変更の命令を行った瞬間、画面中央付近の敵の体力ゲージに&ldquo;ポーンターゲットアイコン&rdquo;が表示され、以後その敵を狙い続けます。</li>
+    <li>※時間経過以外で解除／変更したい場合は、別の敵にターゲット変更するか、特殊命令の命令キャンセルを行なう必要があります。</li>
+</ul>
+</dd> 			</dl> 			<dl> 				<dt>小型敵優先</dt> 				<dd>しばらくの間、小さな敵を狙います。</dd> 			</dl> 			<dl> 				<dt>大型敵優先</dt> 				<dd>しばらくの間、大きな敵を狙います。</dd> 			</dl> 			<dl> 				<dt>地上敵優先</dt> 				<dd>しばらくの間、地上にいる敵を狙います。</dd> 			</dl> 			<dl> 				<dt>飛行敵優先</dt> 				<dd>しばらくの間、飛行または浮遊する敵を狙います。</dd> 			</dl></div>
+</div>
+<div>
+<h4>詳細命令</h4>
+<p>より具体的に行動内容を指定します。</p>
+<div class="table"><dl> 				<dt>体力回復</dt> 				<dd>ダメージを受けたパーティーメンバーの体力回復を優先させます。</dd> 			</dl> 			<dl> 				<dt>状態異常回復</dt> 				<dd>状態異常にかかっているパーティーメンバーの回復を優先させます。</dd> 			</dl> 			<dl> 				<dt>大威力攻撃</dt> 				<dd>特定の高威力スキルを優先的に使用させます。</dd> 			</dl> 			<dl> 				<dt>挑発スキル発動</dt> 				<dd> 					アトラクトなど、敵の注目を集めるタイプのスキルを優先的に使用させます。 				</dd> 			</dl> 			<dl> 				<dt>プレイヤー強化</dt> 				<dd>プレイヤーに対し、ステータス上昇などの支援スキルを優先的に使用させます。</dd> 			</dl> 			<dl> 				<dt>敵弱体化</dt> 				<dd>敵に対し状態異常など、弱体化をもたらす行動やスキルを優先的に使用させます。</dd> 			</dl> 			<dl> 				<dt>エンチャント</dt> 				<dd>プレイヤーに対する支援行動のうち、属性を付与するスキルを優先的に使用させます。</dd> 			</dl> 			<dl> 				<dt>敵バインド</dt> 				<dd>敵に対する弱体化行動のうち、バインド（拘束）系の行動やスキルを優先的に使用させます。</dd> 			</dl> 			<dl> 				<dt>怯ませ・吹き飛ばし</dt> 				<dd>敵を怯ませたり、吹き飛ばし力が高い行動やスキルを優先的に使用させます。</dd> 			</dl> 			<dl> 				<dt>ゆさぶり命令</dt> 				<dd>敵の身体へのよじ登り、ゆさぶりを行わせます。</dd> 			</dl> 			<dl> 				<dt>スタミナ回復</dt> 				<dd>パーティーメンバーのスタミナ回復を優先させます。</dd> 			</dl> 			<dl> 				<dt>シークレットコア発現</dt> 				<dd>シークレットコアの発現を優先させます。</dd> 			</dl> 			<dl> 				<dt>シークレットコア攻撃優先</dt> 				<dd>シークレットコアへの攻撃を優先させます。</dd> 			</dl> 			<dl> 				<dt>敵弱体化：行動停止</dt> 				<dd> 					敵に対し、行動を停止させる状態異常をもたらす行動やスキルを優先的に使用させます。<br />
+・該当状態異常：凍結、石化、黄金化、睡眠、気絶 				</dd> 			</dl> 			<dl> 				<dt>敵弱体化：持続ダメージ</dt> 				<dd> 					敵に対し、持続ダメージを与える状態異常をもたらす行動やスキルを優先的に使用させます。<br />
+・該当状態異常：延焼 				</dd> 			</dl> 			<dl> 				<dt>敵弱体化：ステータスダウン</dt> 				<dd> 					敵に対し、ステータスを低下させる状態異常をもたらす行動やスキルを優先的に使用させます。<br />
+・該当状態異常：軟化、物攻低下、物防低下、魔攻低下、魔防低下 				</dd> 			</dl> 			<dl> 				<dt>敵弱体化：特殊ステータス</dt> 				<dd> 					敵に対し、特殊なステータスを与える状態異常をもたらす行動やスキルを優先的に使用させます。<br />
+・該当状態異常：感電、聖吸、闇霧、遅延 				</dd> 			</dl></div>
+</div>
+<div>
+<h4>属性指定命令</h4>
+<p>攻撃やエンチャントの際、優先して使用させる属性を指示します。</p>
+<div class="table"><dl> 				<dt>炎属性行動</dt> 				<dd>しばらくの間、炎属性スキルを優先的に使用させます。</dd> 			</dl> 			<dl> 				<dt>氷属性行動</dt> 				<dd>しばらくの間、氷属性スキルを優先的に使用させます。</dd> 			</dl> 			<dl> 				<dt>雷属性行動</dt> 				<dd>しばらくの間、雷属性スキルを優先的に使用させます。</dd> 			</dl> 			<dl> 				<dt>聖属性行動</dt> 				<dd>しばらくの間、聖属性スキルを優先的に使用させます。</dd> 			</dl> 			<dl> 				<dt>闇属性行動</dt> 				<dd>しばらくの間、闇属性スキルを優先的に使用させます。</dd> 			</dl> 			<dl> 				<dt>斬属性攻撃</dt> 				<dd>しばらくの間、斬属性の物理攻撃やスキルを優先的に使用させます。</dd> 			</dl> 			<dl> 				<dt>打属性攻撃</dt> 				<dd>しばらくの間、打属性の物理攻撃やスキルを優先的に使用させます。</dd> 			</dl> 			<dl> 				<dt>射属性攻撃</dt> 				<dd>しばらくの間、射属性の物理攻撃やスキルを優先的に使用させます。</dd> 			</dl></div>
+</div>
+<div>
+<h4>特殊命令</h4>
+<p>特定の技、行動、スキルを指定し指示します。</p>
+<div class="table"><dl> 				<dt>連係投げ発動</dt> 				<dd>&ldquo;連係投げ&rdquo;など、味方を跳ね上げるスキルを使用させます。</dd> 			</dl> 			<dl> 				<dt>クイックチャージ発動</dt> 				<dd>プリーストのポーンに対し、スキル&rdquo;クイックチャージ&rdquo;を使用させます。</dd> 			</dl> 			<dl> 				<dt>エナジースポット発動</dt> 				<dd>プリーストのポーンに対し、スキル&ldquo;エナジースポット&rdquo;を使用させます。</dd> 			</dl> 			<dl> 				<dt>ソリッドライザー発動</dt> 				<dd>プリーストのポーンに対し、スキル&ldquo;ソリッドライザー&rdquo;を使用させます。</dd> 			</dl> 			<dl> 				<dt>ハンズオブゴッド発動</dt> 				<dd>シールドセージのポーンに対し、スキル&ldquo;ハンズオブゴッド&rdquo;を使用させます。</dd> 			</dl> 			<dl> 				<dt>命令キャンセル</dt> 				<dd>行動指示がない状態に戻します。（完全に自律行動させます。）</dd> 			</dl></div>
+</div>
 </div>
 </section>
+									
+								<!-- =============================================================================
+								*
+								* 本文　ここまで
+								*
+								=============================================================================== -->
+									
+									
+							</div>
+						</div>
 
-		<!-- /.contents --></div>
+						<!--Footer-->
+						<div class="_parts_informationListFooter bg-none">
+							<footer>
+								<div class="_parts_border"></div>
+								<div class="prevBtn"><a href="#">PREV</a></div>
+								<div class="nextBtn"><a href="#">NEXT</a></div>
+							</footer>
+						</div>
+						<!--//Footer-->
+					</article>
+				</div>
+			</div>
+		</div>
+		<!-- =====================================================
+		メインカラム　ここまで
+		 ===================================================== -->
+	</div>
+	<!--//contents-->
 
-		<footer>
-			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
-
-			<div class="bar"></div>
-		</footer>
-
-	<!-- /.main --></div>
-
-<div class="btn_top"></div>
-
-<!-- ./wrapper --></div>
-
-<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+	<!--footer-->
+	<div id="footerContents"></div>
+	<!--//footer-->
+	
+	</div>
+</div>
 </body>
 </html>

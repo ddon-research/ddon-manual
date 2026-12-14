@@ -23,6 +23,19 @@ function text(nodes) {
     if (n.nodeName === '#text') out += n.value;
     if (n.tagName === 'script' || n.tagName === 'style' || n.nodeName === '#comment') return;
     if (n.tagName === 'span' && hasClass(n, 'missing-img')) return;
+    if (n.tagName === 'h2') {
+      let raw = '';
+      const collect = (x) => {
+        if (x.nodeName === '#text') raw += x.value;
+        for (const c of x.childNodes || []) collect(c);
+      };
+      collect(n);
+      const t = raw.replace(/\s+/g, ' ').trim();
+      if (/^PS3=.+&PS4=.+&Windows=.+$/.test(t)) {
+        out += t.split('&').map((p) => p.slice(p.indexOf('=') + 1)).join('');
+        return;
+      }
+    }
     for (const c of n.childNodes || []) visit(c);
   };
   nodes.forEach(visit);

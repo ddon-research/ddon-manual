@@ -2,22 +2,28 @@
 
 Written by `npm run port` (tools/port.mjs); the archive never captured these. Every Wayback capture of each (members.dd-on.jp up to 2019-12-20, www.dd-on.jp and dd-on.jp up to 2020-11-30, all statuses) was checked on 2026-12-13: none holds the file, only redirects, errors or a later owner's pages.
 
-## Missing images (221)
+## Missing images (238)
 
 | target | referenced by |
 | --- | --- |
 | `/manual/img/QR_MemberSite.gif` | PhotoMode.html |
 | `/manual/img/QR_PlayManual.gif` | index.html |
 | `/manual/img/btn_menu.gif` | index.html |
+| `/manual/img/ctrl/1.png` | Controller.html, HighScepter.html |
+| `/manual/img/ctrl/10.png` | Controller.html |
+| `/manual/img/ctrl/6.png` | Controller.html, HighScepter.html |
 | `/manual/img/ctrl/houkou.png` | Controller.html |
 | `/manual/img/ctrl/jouge.png` | Chat.html, PlayerEdit.html, ViewMap.html |
-| `/manual/img/ctrl/l2.png` | AutoRun.html, Chat.html, Controller.html, GameMenu.html, Hunter.html, PlayerEdit.html, SimpleCommunication.html, ViewMap.html, ViewScreen.html |
+| `/manual/img/ctrl/l2.png` | AutoRun.html, Chat.html, Controller.html, GameMenu.html, HighScepter.html, Hunter.html, PlayerEdit.html, SimpleCommunication.html, ViewMap.html, ViewScreen.html |
 | `/manual/img/ctrl/l3.png` | AutoRun.html, Controller.html, Search.html |
-| `/manual/img/ctrl/option.png` | Controller.html, PlayerEdit.html, TutorialGuide.html, ViewMap.html |
+| `/manual/img/ctrl/option.png` | PlayerEdit.html, TutorialGuide.html, ViewMap.html |
+| `/manual/img/ctrl/options.png` | Controller.html |
 | `/manual/img/ctrl/r3.png` | Controller.html, StorageBox.html, ViewMap.html |
-| `/manual/img/ctrl/sankaku.png` | Controller.html, Fighter.html, Hunter.html, MultiShortcut.html, PlayerEdit.html, Priest.html, ShieldSage.html, SimpleCommunication.html, Weapon.html |
+| `/manual/img/ctrl/sankaku.png` | Controller.html, Fighter.html, HighScepter.html, Hunter.html, MultiShortcut.html, PlayerEdit.html, Priest.html, ShieldSage.html, SimpleCommunication.html, Weapon.html |
 | `/manual/img/ctrl/sayuu.png` | PlayerEdit.html |
 | `/manual/img/ctrl/start.png` | Controller.html, PlayerEdit.html, TutorialGuide.html, ViewMap.html |
+| `/manual/img/ctrl/w_l.png` | Controller.html |
+| `/manual/img/ctrl/w_r.png` | Controller.html |
 | `/manual/img/ctrl/zenhoukou.png` | SimpleCommunication.html |
 | `/manual/img/element/da.png` | Attribute.html |
 | `/manual/img/element/honoo.png` | Attribute.html |
@@ -58,6 +64,10 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 | `/manual/img/fig/Fighter000.jpg` | Fighter.html |
 | `/manual/img/fig/GameMenu000.jpg` | GameMenu.html |
 | `/manual/img/fig/GameSetting000.jpg` | GameSetting.html |
+| `/manual/img/fig/HighScepter000.jpg` | HighScepter.html |
+| `/manual/img/fig/HighScepter010.jpg` | HighScepter.html |
+| `/manual/img/fig/HighScepter020.jpg` | HighScepter.html |
+| `/manual/img/fig/HighScepter030.jpg` | HighScepter.html |
 | `/manual/img/fig/Hunter000.jpg` | Hunter.html |
 | `/manual/img/fig/Hunter010.jpg` | Hunter.html |
 | `/manual/img/fig/Hunter020.jpg` | Hunter.html |
@@ -75,6 +85,9 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 | `/manual/img/fig/MultiShortcut060.jpg` | MultiShortcut.html |
 | `/manual/img/fig/MultiShortcut070.jpg` | MultiShortcut.html |
 | `/manual/img/fig/MultiShortcut080.jpg` | MultiShortcut.html |
+| `/manual/img/fig/PS4Controller010.png` | Controller.html |
+| `/manual/img/fig/PS4Controller020.png` | Controller.html |
+| `/manual/img/fig/PS4Controller030.png` | Controller.html |
 | `/manual/img/fig/Party000.jpg` | Party.html |
 | `/manual/img/fig/Party010.jpg` | Party.html |
 | `/manual/img/fig/Party020.jpg` | Party.html |
@@ -118,7 +131,11 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 | `/manual/img/fig/ViewScreen060.jpg` | ViewScreen.html |
 | `/manual/img/fig/ViewScreen070.jpg` | ViewScreen.html |
 | `/manual/img/fig/Weapon010.jpg` | Weapon.html |
+| `/manual/img/fig/WinController010.png` | Controller.html |
+| `/manual/img/fig/WinController020.png` | Controller.html |
+| `/manual/img/fig/WinController030.png` | Controller.html |
 | `/manual/img/fig/WorldLobbySelect000.jpg` | WorldLobbySelect.html |
+| `/manual/img/key/c.png` | HighScepter.html |
 | `/manual/img/key/ctrl.png` | Keyboard.html, Priest.html, ShieldSage.html |
 | `/manual/img/key/end.png` | Chat.html |
 | `/manual/img/key/enter.png` | Chat.html, Keyboard.html |
@@ -129,11 +146,11 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 | `/manual/img/key/f9.png` | SimpleCommunication.html |
 | `/manual/img/key/hidari.png` | Keyboard.html |
 | `/manual/img/key/home.png` | Chat.html |
-| `/manual/img/key/lclick.png` | Fighter.html, Hunter.html, Keyboard.html, Priest.html, ShieldSage.html |
+| `/manual/img/key/lclick.png` | Fighter.html, HighScepter.html, Hunter.html, Keyboard.html, Priest.html, ShieldSage.html |
 | `/manual/img/key/migi.png` | Keyboard.html |
-| `/manual/img/key/q.png` | Hunter.html, Priest.html, ShieldSage.html, Weapon.html |
-| `/manual/img/key/r.png` | Hunter.html |
-| `/manual/img/key/rclick.png` | Fighter.html, Hunter.html, Keyboard.html, Priest.html, ShieldSage.html, StorageBox.html, ViewMap.html |
+| `/manual/img/key/q.png` | HighScepter.html, Hunter.html, Priest.html, ShieldSage.html, Weapon.html |
+| `/manual/img/key/r.png` | HighScepter.html, Hunter.html |
+| `/manual/img/key/rclick.png` | Fighter.html, HighScepter.html, Hunter.html, Keyboard.html, Priest.html, ShieldSage.html, StorageBox.html, ViewMap.html |
 | `/manual/img/key/sita.png` | Chat.html, Keyboard.html |
 | `/manual/img/key/tab.png` | ViewMap.html, ViewScreen.html |
 | `/manual/img/key/ue.png` | Chat.html, Keyboard.html |
@@ -230,7 +247,7 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 
 Each missing page below has a stub page at its original slug (its title, a notice, a marked place for recovered content, and the pages that link it): every link to it is a real link.
 
-## Missing pages (stub pages) (31)
+## Missing pages (stub pages) (35)
 
 | target | referenced by |
 | --- | --- |
@@ -253,28 +270,28 @@ Each missing page below has a stub page at its original slug (its title, a notic
 | `GoblinLine.html` | Battle.html (submenu) |
 | `JobMaster.html` | AreaMaster.html (submenu), Job.html |
 | `Mail.html` | FriendSignUp.html (submenu), PhotoMode.html |
+| `PawnSpecia.html` | CommandPawn.html (submenu) |
 | `PlayWithOthers.html` | menu.html |
-| `Pledge.html` | Pawn.html |
+| `Pledge.html` | CommandPawn.html (submenu), Pawn.html |
 | `Priest_SA.html` | menu.html |
+| `ReceiveItem.html` | BoxTreasuresLot.html |
 | `RewardMission.html` | Labyrinth.html (submenu), SpecialItem.html |
+| `Seeker.html` | HighScepter.html (submenu) |
 | `ShieldSage_SA.html` | menu.html |
 | `SkillForce.html` | Battle.html |
 | `Skill_Ability.html` | index.html, menu.html |
+| `Sorcerer.html` | HighScepter.html (submenu) |
 | `Substory.html` | Labyrinth.html (submenu), SpecialItem.html |
-| `TrainingPawn.html` | Pawn.html (submenu) |
-| `TreasuresLot.html` | OnlineShop.html, menu.html |
+| `TrainingPawn.html` | CommandPawn.html (submenu), Pawn.html |
+| `TreasuresLot.html` | BoxTreasuresLot.html (submenu), OnlineShop.html, menu.html |
 | `WarMission.html` | ExtremeMission.html (submenu), index.html |
-| `Warrior.html` | index.html |
+| `Warrior.html` | HighScepter.html (submenu), index.html |
 
 ## External links (kept as text, no request) (0)
 
 | target | referenced by |
 | --- | --- |
 
-## Pages not in the original menu (5)
+## Pages not in the original menu (1)
 
-- ClanHome.html
 - Event.html
-- FriendSignUp.html
-- PhotoMode.html
-- ResetTime.html

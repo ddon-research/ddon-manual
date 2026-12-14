@@ -1,376 +1,426 @@
 <!DOCTYPE html>
-<html lang="ja">
+<!--[if lt IE 7]><html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]><html class="no-js lt-ie9 lt-ie8"><![endif]-->
+<!--[if IE 8]><html class="no-js lt-ie9"><![endif]-->
+<!--[if gt IE 8]><!--><html class="no-js" lang="ja"><!--<![endif]-->
 <head>
-	<meta charset="utf-8">
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
 	<title>操作方法｜ドラゴンズドグマ オンライン(DDON) プレイマニュアル</title>
-	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no" />
-	<link rel="stylesheet" type="text/css" href="css/reset.css" />
-
+	<meta name="description" content="【プレイヤー専用サイト】操作方法や画面の見方、各機能の説明などをご覧いただけます。"/>
+	<meta name="keywords" content="ドラゴンズドグマ,オンライン,DDON,Dragon's Dogma,online,アクション,オープンワールド,ハイファンタジー,ファンタジー,冒険"/>
+	<meta property="og:site_name" content="ドラゴンズドグマ オンライン(DDON) プレイマニュアル"/>
+	<meta property="og:title" content="ドラゴンズドグマ オンライン(DDON) プレイマニュアル"/>
+	<meta property="og:description" content="操作方法や画面の見方、各機能の説明などをご覧いただけます。"/>
+	<meta property="og:url" content="https://members.dd-on.jp/manual/"/>
+	<meta name="viewport" content="width=device-width,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no"/>
+	<meta name="format-detection" content="telephone=no"/>
+	<link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/favicon.ico"/>
+	<link rel="icon" type="image/vnd.microsoft.icon" href="https://members.dd-on.jp/favicon.ico"/>
+	<link rel="apple-touch-icon" href="https://members.dd-on.jp/img/apple-touch-icon.png"/>
+	<link rel="stylesheet" href="../common/css/common.css"/>
+	<link rel="stylesheet" href="../common/css/parts.css"/>
 	<script type="text/javascript" src="/common/js/ga.js"></script>
-	<script type="text/javascript" src="js/jquery/jquery-1.7.2.min.js"></script>
-<script type="text/javascript">
-$(function(){
-	var data, fileName;
-	data = $.ajax({
-		type: 'GET',
-		url: 'menu.html',
-		dataType: 'html',
-		async: false
-	}).responseText;
-	$('div.slidemenu-content').html(data);
-
-	fileName = $('nav.subnav a').eq(0).attr('href');
-	$('div.slidemenu-content a[href $= "'+fileName+'"]').addClass('current');
-});
-</script>
-	<script type="text/javascript" src="js/main.js"></script>
-
-	<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+	<script type="text/javascript" src="../common/js/jquery/jquery-1.6.min.js"></script>
+	<script type="text/javascript" src="../common/js/lib/jquery.snslink.js"></script>
+	<script type="text/javascript" src="../common/js/lib/sp-slidemenu.js"></script>
+	<script type="text/javascript" src="../common/js/init.js"></script>
+	<script type="text/javascript" src="../common/js/customForm.js"></script>
+	<script type="text/javascript" src="../common/js/common.js"></script>
+	<script type="text/javascript" src="js/manual.js"></script>
+	<link rel="stylesheet" type="text/css" media="(min-width: 641px)" href="css/style_pc.css">
+	<link rel="stylesheet" type="text/css" media="(min-width: 641px)" href="css/contents_pc.css">
+	<link rel="stylesheet" type="text/css" media="(max-width: 640px)" href="css/style_sp.css">
+    <link rel="stylesheet" type="text/css" media="(max-width: 640px)" href="css/contents_sp.css">
+	<!--[if lt IE 9]>
+	<link rel="stylesheet" type="text/css" href="css/style_pc.css">
+	<link rel="stylesheet" type="text/css" href="css/contents_pc.css">
+	<![endif]-->
+	<link rel="stylesheet" type="text/css" href="css/manual.layout.css"/>
+	<script type="text/javascript">
+		setPankuzu = function(){
+			tool.setPankuzu(new Array(['/manual/','プレイマニュアル'],['/manual/Controller.html','基本的な遊び方'],['/manual/Controller.html','操作方法'],['','PS3=ワイヤレスコントローラ操作&PS4=ワイヤレスコントローラー操作&Windows=ゲームパッド操作']));
+		}
+		
+		setSubmenu = function(){
+			setManualSubmenu(new Array(['Controller.html','PS3=ワイヤレスコントローラ操作&PS4=ワイヤレスコントローラー操作&Windows=ゲームパッド操作'],['Keyboard.html','マウス・キーボード操作']));
+		}
+	</script>
 </head>
 <body>
+<noscript><div id="noscriptMessage"><p>このWEBサイトはJavaScriptが必要です。ブラウザの設定を有効にする必要があります。</p></div></noscript>
+<div class="ie8"><p>このブラウザではコンテンツが正しく表示されない場合がございます。最新のブラウザでご覧下さい。</p></div>
 
+<div id="wrap">
+	<div class="wrap_inr">
+	
+	<!--ヘッダーコンテンツ-->
+	<div id="headerContents"></div>
+	<!--//ヘッダーコンテンツ-->
+	
+	<!--headerVisual-->
+	<div id="headerVisual"></div>
+	<!--//headerVisual-->
 
+	<!--contents-->
+	<div id="contents">
+		<!-- =====================================================
+		左カラム
+		 ===================================================== -->
+		<div id="leftClm"></div>
+		<!-- =====================================================
+		左カラム ここまで
+		 ===================================================== -->
+		 
+		<!-- =====================================================
+		メインカラム
+		 ===================================================== -->
+		<div id="MainClm">
+			<div class="_parts_box">
 
-<div class="wrapper">
+			
+				<div class="_parts_ui_title001 radius" id="js-infoTitle">
+					<div class="read title_manual">プレイマニュアル</div>
+				</div>
 
-	<div class="slidemenu">
-		<div class="slidemenu-header">
-			<div>
-<!--<form action="" method="get" class="search"><input type="text" name="searchInput" class="searchInput" maxlength="40" /><input type="submit" name="searchBtn" class="searchBtn" value="" /></form>-->
-			</div>
-		</div>
-		<div class="slidemenu-body">
-			<div class="slidemenu-content">
-			<!-- ###menu### -->
-			<!-- ./slidemenu-content --></div>
-		<!-- ./slidemenu-body --></div>
-	<!-- ./slidemenu --></div>
-
-
-
-	<div class="main">
-		<header>
-			<h1>DRAGON'S DOGMA ONLINE ドラゴンズドグマ オンライン プレイマニュアル</h1>
-
-			<span class="slidebutton"></span>
-
-		</header>
-
-		<nav class="breadcrumbs">
-<p>基本的な遊び方 &gt; <span class="current">操作方法</span></p>
-		</nav>
-
-		<nav class="subnav">
-<ul>
-<li class="current"><a href="Controller.html">ワイヤレスコントローラ操作</a></li>
-<li><a href="Keyboard.html">マウス・キーボード操作</a></li>
-</ul>
-		</nav>
-
-
-		<div class="contents">
-
-<nav class="subnav_sp">
-<form name="subnav">
-<select name="selectpage">
-<option value="Controller.html" selected="selected">ワイヤレスコントローラ操作</option>
-<option value="Keyboard.html">マウス・キーボード操作</option>
-</select>
-</form>
-</nav>
-
-
+			
+				<div id="manual-body">
+					
+					
+					<div id="manualController" class="_parts_form_select">
+						
+						<div class="selectPlatform">
+						
+							<p>プラットフォーム選択</p>
+						
+							<div id="manual_select">
+								<div id="platformList">
+									<select name="platform" class="platform">
+										<option value="PS4">PlayStation&reg;4</option>
+										<option value="PS3">PlayStation&reg;3</option>
+										<option value="Windows">Windows&reg;</option>
+									</select>
+								</div>
+							</div>	
+						</div>
+						
+						<div class="selectController">
+						
+							<p>デバイス選択</p>
+							
+							<div id="controller_select">
+								<ul>
+									<li class="pad"><a href="pad"><img src="../common/img/icon/icon-pad.png" width="25"></a></li>
+									<li class="keyboard"><a href="keyboard"><img src="../common/img/icon/icon-keyboard.png" width="28"></a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					
+					
+					<article>
+						<div class="main">
+							<div class="contents">
+								
+								
+								<!-- =============================================================================
+								*
+								* 本文　ここから
+								*
+								=============================================================================== -->
 
 <section id="Controller">
 	<header>
-	<h2>ワイヤレスコントローラ操作</h2>
+	<h2>PS3=ワイヤレスコントローラ操作&PS4=ワイヤレスコントローラー操作&Windows=ゲームパッド操作</h2>
 	</header>
 
 <div>
-	<h3>戦闘・探索時の基本操作</h3>
-	<div class="fig switch"><img data-src="img/fig/Controller010.png" data-sp="img/fig/Controller010s.png" alt="" class="FLT_PS3" /></div>
-	<table>
-		<tr>
-			<th><img src="img/ctrl/maru.png" alt="○" width="24" height="24" class="FLT_PS" /></th>
-			<td>調べる/行動不能の味方を助ける/掴む</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" /></th>
-			<td>ノーマルスキル（ジョブ固有の攻撃）</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" /></th>
-			<td>ノーマルスキル（ジョブ固有の攻撃）</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/batsu.png" alt="×" width="24" height="24" class="FLT_PS" /></th>
-			<td>ジャンプ</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/l1.png" alt="L1" width="26" height="15" class="FLT_PS" /></th>
-			<td>
-				<p><img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" />/<img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" />との組み合わせでカスタムスキル</p>
-			</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/r1.png" alt="R1" width="26" height="15" class="FLT_PS" /></th>
-			<td>
-				<p><img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" />/<img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" />との組み合わせでカスタムスキル</p>
-			</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/l2.png" alt="L2" width="32" height="17" class="FLT_PS" /></th>
-			<td><a href="./SimpleCommunication.html">簡易コミュニケーション</a>/ジョブ行動</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/r2.png" alt="R2" width="32" height="17" class="FLT_PS" /></th>
-			<td><a href="./MultiShortcut.html">マルチショートカット</a>/ジョブ行動</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/houkou.png" alt="方向キー" width="20" height="20" /></th>
-			<td>
-				タッチアクションを行う時の対象の選択
-			</td>
-		</tr>
-		<tr>
-			<th><span class="FLT_PS">左スティック</span></th>
-			<td>移動（歩く/走る）</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/l3.png" alt="L3" width="24" height="24" class="FLT_PS" /></th>
-			<td>左スティックを倒しながらでダッシュ/スティックを倒さない状態で武器を構える/納める</td>
-		</tr>
-		<tr>
-			<th><span class="FLT_PS">右スティック</span></th>
-			<td>カメラ操作</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/r3.png" alt="R3" width="24" height="24" class="FLT_PS" /></th>
-			<td>カメラリセット/素早く2回押しで視点距離の切替え</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/start.png" alt="START" width="26" height="15" class="FLT_PS3" /><img src="img/ctrl/option.png" alt="OPTION" width="24" height="24" class="FLT_PS4" /></th>
-			<td>ゲームメニュー呼び出し・終了/イベントのスキップ</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/select.png" alt="SELECT" width="26" height="15" class="FLT_PS3" /></th>
-			<td>チャットモードに移る/チャットモードを終了</td>
-		</tr>
-	</table>
+<h3>戦闘・探索時の基本操作</h3>
+<div class="fig switch"><img data-src="img/fig/Controller010.png" data-sp="img/fig/Controller010s.png" alt="" class="FLT_PS3" /><img data-src="img/fig/PS4Controller010.png" data-sp="img/fig/PS4Controller010s.png" alt="" class="FLT_PS4" /><img data-src="img/fig/WinController010.png" data-sp="img/fig/WinController010s.png" alt="" class="FLT_Windows" /></div>
+<table>
+    <tbody>
+        <tr>
+            <th><img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/1.png" alt="1" width="24" height="24" class="FLT_Windows" /></th>
+            <td>ノーマルスキル（ジョブ固有の攻撃）</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/maru.png" alt="○" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/2.png" alt="2" width="24" height="24" class="FLT_Windows" /></th>
+            <td>
+            <p>調べる/行動不能の味方を助ける/つかむ</p>
+            <ul class="note">
+                <li>※「つかむ」は対象により、「持ち上げ」「押さえつけ」「しがみつき」などアクションが変化します。</li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/batsu.png" alt="&times;" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/3.png" alt="3" width="24" height="24" class="FLT_Windows" /></th>
+            <td>ジャンプ</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/4.png" alt="4" width="24" height="24" class="FLT_Windows" /></th>
+            <td>ノーマルスキル（ジョブ固有の攻撃）</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/l1.png" alt="L1" width="26" height="15" class="FLT_PS" /><img src="img/ctrl/5.png" alt="5" width="26" height="15" class="FLT_Windows" /></th>
+            <td>
+            <p><img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/1.png" alt="1" width="24" height="24" class="FLT_Windows" />/<img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/4.png" alt="4" width="24" height="24" class="FLT_Windows" />との組み合わせでカスタムスキル</p>
+            </td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/r1.png" alt="R1" width="26" height="15" class="FLT_PS" /><img src="img/ctrl/7.png" alt="7" width="26" height="15" class="FLT_Windows" /></th>
+            <td>
+            <p><img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/1.png" alt="1" width="24" height="24" class="FLT_Windows" />/<img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/4.png" alt="4" width="24" height="24" class="FLT_Windows" />との組み合わせでカスタムスキル</p>
+            </td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/l2.png" alt="L2" width="32" height="17" class="FLT_PS" /><img src="img/ctrl/6.png" alt="6" width="32" height="17" class="FLT_Windows" /></th>
+            <td><a href="./MultiShortcut.html">マルチショートカット</a></td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/r2.png" alt="R2" width="32" height="17" class="FLT_PS" /><img src="img/ctrl/8.png" alt="8" width="32" height="17" class="FLT_Windows" /></th>
+            <td><a href="./SimpleCommunication.html">簡易コミュニケーション</a></td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/houkou.png" alt="方向キー" width="20" height="20" /></th>
+            <td>調べる対象の選択</td>
+        </tr>
+        <tr>
+            <th><span class="FLT_PS">左スティック</span><img src="img/ctrl/w_lstick.png" alt="左スティック" width="24" height="23" class="FLT_Windows" /></th>
+            <td>移動（歩く/走る）</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/l3.png" alt="L3" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/w_l.png" alt="Lボタン" width="24" height="24" class="FLT_Windows" /></th>
+            <td><span class="FLT_PS">左スティック</span><img src="img/ctrl/w_lstick.png" alt="左スティック" width="24" height="23" class="FLT_Windows" />を倒しながらでダッシュ/<span class="FLT_PS">左スティック</span><img src="img/ctrl/w_lstick.png" alt="左スティック" width="24" height="23" class="FLT_Windows" />を倒さない状態で武器を構える/納める</td>
+        </tr>
+        <tr>
+            <th><span class="FLT_PS">右スティック</span><img src="img/ctrl/w_rstick.png" alt="右スティック" width="24" height="23" class="FLT_Windows" /></th>
+            <td>カメラ操作</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/r3.png" alt="R3" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/w_r.png" alt="Rボタン" width="24" height="24" class="FLT_Windows" /></th>
+            <td>カメラリセット/素早く2回押しで視点距離の切替え/長押しでスキルパレット切替え</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/start.png" alt="START" width="26" height="15" class="FLT_PS3" /><img src="img/ctrl/options.png" alt="OPTIONS" width="55" height="15" class="FLT_PS4" /><img src="img/ctrl/10.png" alt="10" width="30" height="15" class="FLT_Windows" /></th>
+            <td>ゲームメニュー呼び出し・終了/イベントのスキップ</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/select.png" alt="SELECT" width="26" height="15" class="FLT_PS3" /><img src="img/ctrl/touchpad.png" alt="タッチパッドボタン" width="26" height="15" class="FLT_PS4" /><img src="img/ctrl/9.png" alt="9" width="30" height="15" class="FLT_Windows" /></th>
+            <td>
+            <p>チャットモードに移る/チャットモードを終了</p>
+            <ul class="note">
+                <li>※チャットモード中は、各種アクション操作が行なえません。</li>
+            </ul>
+            </td>
+        </tr>
+    </tbody>
+</table>
 </div>
 <div class="Topic">
-	<h3>基本的な操作</h3>
-	<div class="table">
-		<dl>
-			<dt>キャラクター移動</dt>
-			<dd>
-				<p>キャラクターの移動は<span class="FLT_PS">左スティック</span>で行なうことができます。<br />
-				倒した方向に移動を行ない、倒す角度に応じて歩き&rarr;走りと速度が変化します。<br />
-				また、<span class="FLT_PS">左スティック</span>を倒しながら<img src="img/ctrl/l3.png" alt="L3" width="24" height="24" class="FLT_PS" />を押すとダッシュを開始します。<br />
-				ダッシュ中はスタミナを消費するので、スタミナゲージに注意しましょう。</p>
-				<ul class="note">
-					<li>※ダッシュは<span class="FLT_PS">左スティック</span>を倒し続けている間継続するので、<img src="img/ctrl/l3.png" alt="L3" width="24" height="24" class="FLT_PS" />は入力し続けなくてもかまいません。</li>
-				</ul>
-			</dd>
-		</dl>
-		<dl>
-			<dt>クライミング</dt>
-			<dd>
-				<p>はしご、ツタに覆われた岩壁、巨大な樹木など登れる場所に近づくと、クライミング姿勢になり、よじ登ることができます。<br />
-				クライミング中は<span class="FLT_PS">左スティック</span>で移動することができます。<br />
-				また、<span class="FLT_PS">左スティック</span>を倒しながら<img src="img/ctrl/l3.png" alt="L3" width="24" height="24" class="FLT_PS" />で、飛び移りながらの移動が可能です。</p>
-			</dd>
-		</dl>
-		<dl>
-			<dt>ジャンプ</dt>
-			<dd>
-				<p>ジャンプは<img src="img/ctrl/batsu.png" alt="×" width="24" height="24" class="FLT_PS" />で行なうことができます。<br />
-				ジャンプを使うことで、敵の攻撃をかわしたり、ジャンプ攻撃を行なうことも可能です。</p>
-			</dd>
-		</dl>
-		<dl>
-			<dt>カメラ操作</dt>
-			<dd>
-				<p><img src="img/ctrl/r3.png" alt="R3" width="24" height="24" class="FLT_PS" />を押すとカメラ視点のリセット、<img src="img/ctrl/r3.png" alt="R3" width="24" height="24" class="FLT_PS" />を連続で素早く2回押しで、プレイヤーからの視点距離を切り替えることができます。</p>
-				<ul class="note">
-					<li>※カメラの回転方向は“デバイス設定”で変更することができます。</li>
-				</ul>
-			</dd>
-		</dl>
-		<dl>
-			<dt>話す・調べる</dt>
-			<dd>
-				<p>人や物にカーソルが表示されている状態で<img src="img/ctrl/maru.png" alt="○" width="24" height="24" class="FLT_PS" />を押すと、会話をしたり、調べたりすることができます。<br />
-				また、対象が近くに複数いる場合は、<img src="img/ctrl/houkou.png" alt="方向キー" width="20" height="20" />で切り替えできます。</p>
-			</dd>
-		</dl>
-		<dl>
-			<dt>攻撃</dt>
-			<dd>
-				<p>攻撃はノーマルスキルによって行います。<br />
-				ジョブによって攻撃用のノーマルスキルは異なります。</p>
-				</dd>
-		</dl>
-		<dl>
-			<dt>防御</dt>
-			<dd>
-				<p>盾を装備できるジョブの場合、<img src="img/ctrl/l1.png" alt="L1" width="26" height="15" class="FLT_PS" />で盾を構えて敵の攻撃をガードすることができます。</p>
-			</dd>
-		</dl>
-		<dl>
-			<dt>納刀・抜刀</dt>
-			<dd>
-				<p>
-					<span class="FLT_PS">左スティック</span>を倒していない状態で<img src="img/ctrl/l3.png" alt="L3" width="24" height="24" class="FLT_PS" />を押すことで、納刀状態と抜刀状態を切り替えることができます。
-				</p>
-				<ul class="note">
-					<li>※ロビーや拠点内では抜刀することができません。</li>
-				</ul>
-			</dd>
-		</dl>
-	</div>
+<h3>基本的な操作</h3>
+<div class="table"><dl> 			<dt>キャラクター移動</dt> 			<dd>
+<p>キャラクターの移動は<span class="FLT_PS">左スティック</span><img src="img/ctrl/w_lstick.png" alt="左スティック" width="24" height="23" class="FLT_Windows" />で行なうことができます。<br />
+倒した方向に移動を行ない、倒す角度に応じて歩き&rarr;走りと速度が変化します。<br />
+また、<span class="FLT_PS">左スティック</span><img src="img/ctrl/w_lstick.png" alt="左スティック" width="24" height="23" class="FLT_Windows" />を倒しながら<img src="img/ctrl/l3.png" alt="L3" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/w_l.png" alt="Lボタン" width="24" height="24" class="FLT_Windows" />を押すとダッシュを開始します。<br />
+ダッシュ中はスタミナを消費するので、スタミナゲージに注意しましょう。</p>
+<ul class="note">
+    <li>※ダッシュは<span class="FLT_PS">左スティック</span><img src="img/ctrl/w_lstick.png" alt="左スティック" width="24" height="23" class="FLT_Windows" />を倒し続けている間継続するので、<img src="img/ctrl/l3.png" alt="L3" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/w_l.png" alt="Lボタン" width="24" height="24" class="FLT_Windows" />は入力し続けなくてもかまいません。</li>
+</ul>
+</dd> 		</dl> 		<dl> 			<dt>クライミング</dt> 			<dd>
+<p>はしご、ツタに覆われた岩壁、巨大な樹木など登れる場所に近づくと、クライミング姿勢になり、よじ登ることができます。<br />
+クライミング中は<span class="FLT_PS">左スティック</span><img src="img/ctrl/w_lstick.png" alt="左スティック" width="24" height="23" class="FLT_Windows" />で移動することができます。<br />
+また、<span class="FLT_PS">左スティック</span><img src="img/ctrl/w_lstick.png" alt="左スティック" width="24" height="23" class="FLT_Windows" />を倒しながら<img src="img/ctrl/l3.png" alt="L3" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/w_l.png" alt="Lボタン" width="24" height="24" class="FLT_Windows" />で、飛び移りながらの移動が可能です。</p>
+</dd> 		</dl> 		<dl> 			<dt>ジャンプ</dt> 			<dd>
+<p>ジャンプは<img src="img/ctrl/batsu.png" alt="&times;" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/3.png" alt="3" width="24" height="24" class="FLT_Windows" />で行なうことができます。<br />
+ジャンプを使うことで、敵の攻撃をかわしたり、ジャンプ攻撃を行なうことも可能です。</p>
+</dd> 		</dl> 		<dl> 			<dt>カメラ操作</dt> 			<dd>
+<p><img src="img/ctrl/r3.png" alt="R3" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/w_r.png" alt="Rボタン" width="24" height="24" class="FLT_Windows" />を押すとカメラ視点のリセット、<img src="img/ctrl/r3.png" alt="R3" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/w_r.png" alt="Rボタン" width="24" height="24" class="FLT_Windows" />を連続で素早く2回押しで、プレイヤーからの視点距離を切り替えることができます。</p>
+<ul class="note">
+    <li>※カメラの回転方向は&ldquo;デバイス設定&rdquo;で変更することができます。</li>
+</ul>
+</dd> 		</dl> 		<dl> 			<dt>話す・調べる</dt> 			<dd>
+<p>人や物にカーソルが表示されている状態で<img src="img/ctrl/maru.png" alt="○" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/2.png" alt="2" width="24" height="24" class="FLT_Windows" />を押すと、会話をしたり、調べたりすることができます。<br />
+また、対象が近くに複数いる場合は、<img src="img/ctrl/houkou.png" alt="方向キー" width="20" height="20" />で切り替えできます。</p>
+</dd> 		</dl> 		<dl> 			<dt>攻撃</dt> 			<dd>
+<p>攻撃はノーマルスキル（<img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/1.png" alt="1" width="24" height="24" class="FLT_Windows" />/<img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/4.png" alt="4" width="24" height="24" class="FLT_Windows" />）によって行ないます。<br />
+ジョブによって攻撃用のノーマルスキルは異なります。</p>
+<ul class="reference">
+    <li><a href="./Job.html">ジョブについて</a></li>
+</ul>
+</dd> 		</dl> 		<dl> 			<dt>防御</dt> 			<dd>
+<p>盾を装備できるジョブの場合、<img src="img/ctrl/l1.png" alt="L1" width="26" height="15" class="FLT_PS" /><img src="img/ctrl/5.png" alt="5" width="26" height="15" class="FLT_Windows" />で盾を構えて敵の攻撃をガードすることができます。</p>
+</dd> 		</dl> 		<dl> 			<dt>納刀・抜刀</dt> 			<dd>
+<p><span class="FLT_PS">左スティック</span><img src="img/ctrl/w_lstick.png" alt="左スティック" width="24" height="23" class="FLT_Windows" />を倒していない状態で<img src="img/ctrl/l3.png" alt="L3" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/w_l.png" alt="Lボタン" width="24" height="24" class="FLT_Windows" />を押すことで、納刀状態と抜刀状態を切り替えることができます。</p>
+<ul class="note">
+    <li>※ロビーや拠点内では抜刀することができません。</li>
+</ul>
+</dd> 		</dl></div>
 </div>
 <div>
-	<h3>カスタムスキルの操作</h3>
-	<p>
-		カスタムスキルは<img src="img/ctrl/l1.png" alt="L1" width="26" height="15" class="FLT_PS" />または<img src="img/ctrl/r1.png" alt="R1" width="26" height="15" class="FLT_PS" />を押しながら<img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" /> or <img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" />を押すことで発動することができます。<br />
-		カスタムスキルには、入力タイミングや追加入力で、高い威力を発揮するものもあります。<br />
-		なお、カスタムスキルの使用時にはスタミナを消費します。<br />
-		<img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" /> or <img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" />への割当は戦技補佐で行ないます。
-	</p>
-	<ul class="reference">
-		<li><a href="./Inn.html#Assistant">戦技補佐について</a></li>
-	</ul>
-	<div class="Topic">
-		<h3>ジョブ固有の操作</h3>
-		<p>
-			戦闘時は、各ジョブごとの固有の操作を駆使して戦うことになります。<br />
-			現在の自分のジョブの特徴を把握し、操作を確認しておきましょう。
-		</p>
-		<ul class="reference">
-			<li><a href="./Job.html">ジョブについて</a></li>
-		</ul>
-	</div>
+<h3>カスタムスキルの操作</h3>
+<p>カスタムスキルは<img src="img/ctrl/l1.png" alt="L1" width="26" height="15" class="FLT_PS" /><img src="img/ctrl/5.png" alt="5" width="26" height="15" class="FLT_Windows" />または<img src="img/ctrl/r1.png" alt="R1" width="26" height="15" class="FLT_PS" /><img src="img/ctrl/7.png" alt="7" width="26" height="15" class="FLT_Windows" />を押しながら<img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/1.png" alt="1" width="24" height="24" class="FLT_Windows" /> or <img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/4.png" alt="4" width="24" height="24" class="FLT_Windows" />を押すことで発動することができます。<br />
+カスタムスキルには、入力タイミングや追加入力で、高い威力を発揮するものもあります。<br />
+なお、カスタムスキルの使用時にはスタミナを消費します。<br />
+<img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/1.png" alt="1" width="24" height="24" class="FLT_Windows" /> or <img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/4.png" alt="4" width="24" height="24" class="FLT_Windows" />への割当は戦技補佐で行ないます。</p>
+<ul class="reference">
+    <li><a href="./Inn.html#Assistant">戦技補佐について</a></li>
+</ul>
+<div class="Topic">
+<h3>ジョブ固有の操作</h3>
+<p>戦闘時は、各ジョブごとの固有の操作を駆使して戦うことになります。<br />
+現在の自分のジョブの特徴を把握し、操作を確認しておきましょう。</p>
+<ul class="reference">
+    <li><a href="./Job.html">ジョブについて</a></li>
+</ul>
+</div>
+<div class="Topic">
+<h3>カスタムスキルパレットの切替え</h3>
+<p>戦技補佐画面から、カスタムスキルパレットを２つ登録できます。<br />
+カスタムスキルパレットにはメインパレットとサブパレットがあり、セットしたパレットはいつでも切り替えることが可能です。</p>
+<div class="table"><dl> 				<dt>戦技補佐画面でのパレットの切替え方法</dt> 				<dd>戦技補佐画面のスキル登録時に <img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/4.png" alt="4" width="24" height="24" class="FLT_Windows" /> でパレットを切替え可能</dd> 			</dl> 			<dl> 				<dt>通常時のパレットの切替え方法</dt> 				<dd><img src="img/ctrl/r3.png" alt="R3" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/w_r.png" alt="Rボタン" width="24" height="24" class="FLT_Windows" /> を長く押し込む事で切替え可能</dd> 			</dl></div>
+</div>
 </div>
 <div id="ClingOperation">
-	<h3>敵にしがみつき時の操作</h3>
-	<div class="fig switch"><img data-src="img/fig/Controller020.png" data-sp="img/fig/Controller020s.png" alt="" class="FLT_PS3" /></div>
-	<p>
-		中型以上の敵に対して近付づき、<img src="img/ctrl/maru.png" alt="○" width="24" height="24" class="FLT_PS" />「掴む」を押すことで、しがみつくことができます。<br />
-		しがみつき時は通常時とは異なるアクションになります。
-	</p>
-	<table>
-		<tr>
-			<th><img src="img/ctrl/maru.png" alt="○" width="24" height="24" class="FLT_PS" /></th>
-			<td>
-				<p>耐える</p>
-				<ul class="note">
-					<li>※ボタンを押している間は耐え、ボタンを離すと耐えを止めます。</li>
-				</ul>
-			</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" /></th>
-			<td>ゆさぶる</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" /></th>
-			<td>しがみつき時専用ノーマルスキル</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/batsu.png" alt="×" width="24" height="24" class="FLT_PS" /></th>
-			<td>ジャンプ離脱</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/l2.png" alt="L2" width="32" height="17" class="FLT_PS" /></th>
-			<td>簡易コミュニケーション</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/r2.png" alt="R2" width="32" height="17" class="FLT_PS" /></th>
-			<td>マルチショートカット</td>
-		</tr>
-		<tr>
-			<th><span class="FLT_PS">左スティック</span></th>
-			<td>移動（上下左右）</td>
-		</tr>
-		<tr>
-			<th><span class="FLT_PS">右スティック</span></th>
-			<td>カメラ操作</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/r3.png" alt="R3" width="24" height="24" class="FLT_PS" /></th>
-			<td>カメラリセット</td>
-		</tr>
-	</table>
-	<div class="Topic">
-		<h3>ゆさぶる</h3>
-		<p>
-			大型の敵との戦闘において、敵をゆさぶる行動は非常に重要です。<br />
-			戦闘の流れを確認して、有利に立ち回りましょう。
-		</p>
-		<ul class="reference">
-			<li><a href="./Battle.html#LargeEnemy">大型敵との戦いについて</a></li>
-		</ul>
-	</div>
+<h3>敵にしがみつき時の操作</h3>
+<div class="fig switch"><img data-src="img/fig/Controller020.png" data-sp="img/fig/Controller020s.png" alt="" class="FLT_PS3" /><img data-src="img/fig/PS4Controller020.png" data-sp="img/fig/PS4Controller020s.png" alt="" class="FLT_PS4" /><img data-src="img/fig/WinController020.png" data-sp="img/fig/WinController020s.png" alt="" class="FLT_Windows" /></div>
+<p>中型以上の敵に対して近付づき、<img src="img/ctrl/maru.png" alt="○" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/2.png" alt="2" width="24" height="24" class="FLT_Windows" />「つかむ」を押すことで、しがみつくことができます。<br />
+しがみつき時は通常時とは異なるアクションになります。</p>
+<table>
+    <tbody>
+        <tr>
+            <th><img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/1.png" alt="1" width="24" height="24" class="FLT_Windows" /></th>
+            <td>揺さぶる</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/maru.png" alt="○" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/2.png" alt="2" width="24" height="24" class="FLT_Windows" /></th>
+            <td>
+            <p>耐える</p>
+            <ul class="note">
+                <li>※ボタンを押している間は耐え、ボタンを離すと耐えを止めます。</li>
+            </ul>
+            </td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/batsu.png" alt="&times;" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/3.png" alt="3" width="24" height="24" class="FLT_Windows" /></th>
+            <td>離れる</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/4.png" alt="4" width="24" height="24" class="FLT_Windows" /></th>
+            <td>しがみつき時専用ノーマルスキル</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/l2.png" alt="L2" width="32" height="17" class="FLT_PS" /><img src="img/ctrl/6.png" alt="6" width="32" height="17" class="FLT_Windows" /></th>
+            <td><a href="./MultiShortcut.html">マルチショートカット</a></td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/r2.png" alt="R2" width="32" height="17" class="FLT_PS" /><img src="img/ctrl/8.png" alt="8" width="32" height="17" class="FLT_Windows" /></th>
+            <td><a href="./SimpleCommunication.html">簡易コミュニケーション</a></td>
+        </tr>
+        <tr>
+            <th><span class="FLT_PS">左スティック</span><img src="img/ctrl/w_lstick.png" alt="左スティック" width="24" height="23" class="FLT_Windows" /></th>
+            <td>移動（上下左右）</td>
+        </tr>
+        <tr>
+            <th><span class="FLT_PS">右スティック</span><img src="img/ctrl/w_rstick.png" alt="右スティック" width="24" height="23" class="FLT_Windows" /></th>
+            <td>カメラ操作</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/r3.png" alt="R3" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/w_r.png" alt="Rボタン" width="24" height="24" class="FLT_Windows" /></th>
+            <td>カメラリセット</td>
+        </tr>
+    </tbody>
+</table>
+<ul class="reference">
+    <li><a href="./ViewScreen.html#ClingAction">しがみつき時の「耐える」「離れる」アクションについて</a></li>
+</ul>
+<div class="Topic">
+<h3>揺さぶる</h3>
+<p>大型の敵との戦闘において、敵を揺さぶる行動は非常に重要です。<br />
+戦闘の流れを確認して、有利に立ち回りましょう。</p>
+<ul class="reference">
+    <li><a href="./Battle.html#LargeEnemy">大型敵との戦いについて</a></li>
+</ul>
+</div>
 </div>
 <div>
-	<h3>各メニュー画面での操作</h3>
-	<div class="fig switch"><img data-src="img/fig/Controller030.png" data-sp="img/fig/Controller030s.png" alt="" class="FLT_PS3" /></div>
-	<table>
-		<tr>
-			<th><img src="img/ctrl/maru.png" alt="○" width="24" height="24" class="FLT_PS" /></th>
-			<td>決定</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" /></th>
-			<td>詳細表示の切り替え（アイテム・武具）</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" /></th>
-			<td>サブメニュー</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/batsu.png" alt="×" width="24" height="24" class="FLT_PS" /></th>
-			<td>キャンセル/戻る</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/l1.png" alt="L1" width="26" height="15" class="FLT_PS" /></th>
-			<td>タブの切り替え</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/r1.png" alt="R1" width="26" height="15" class="FLT_PS" /></th>
-			<td>タブの切り替え</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/houkou.png" alt="方向キー" width="20" height="20" /></th>
-			<td>カーソルの移動</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/start.png" alt="START" width="26" height="15" class="FLT_PS3" /><img src="img/ctrl/option.png" alt="OPTION" width="24" height="24" class="FLT_PS4" /></th>
-			<td>操作ウィンドウの切り替え（保管ボックス）</td>
-		</tr>
-		<tr>
-			<th><img src="img/ctrl/select.png" alt="SELECT" width="26" height="15" class="FLT_PS3" /></th>
-			<td>チャット操作に移る/チャット操作を終了</td>
-		</tr>
-	</table>
+<h3>各メニュー画面での操作</h3>
+<div class="fig switch"><img data-src="img/fig/Controller030.png" data-sp="img/fig/Controller030s.png" alt="" class="FLT_PS3" /><img data-src="img/fig/PS4Controller030.png" data-sp="img/fig/PS4Controller030s.png" alt="" class="FLT_PS4" /><img data-src="img/fig/WinController030.png" data-sp="img/fig/WinController030s.png" alt="" class="FLT_Windows" /></div>
+<table>
+    <tbody>
+        <tr>
+            <th><img src="img/ctrl/sankaku.png" alt="△" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/1.png" alt="1" width="24" height="24" class="FLT_Windows" /></th>
+            <td>詳細表示の切替え（アイテム・武具）</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/maru.png" alt="○" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/2.png" alt="2" width="24" height="24" class="FLT_Windows" /></th>
+            <td>決定</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/batsu.png" alt="&times;" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/3.png" alt="3" width="24" height="24" class="FLT_Windows" /></th>
+            <td>キャンセル/戻る</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/shikaku.png" alt="□" width="24" height="24" class="FLT_PS" /><img src="img/ctrl/4.png" alt="4" width="24" height="24" class="FLT_Windows" /></th>
+            <td>サブメニュー</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/l1.png" alt="L1" width="26" height="15" class="FLT_PS" /><img src="img/ctrl/5.png" alt="5" width="26" height="15" class="FLT_Windows" /></th>
+            <td>タブの切替え</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/r1.png" alt="R1" width="26" height="15" class="FLT_PS" /><img src="img/ctrl/7.png" alt="7" width="26" height="15" class="FLT_Windows" /></th>
+            <td>タブの切替え</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/houkou.png" alt="方向キー" width="20" height="20" /></th>
+            <td>カーソルの移動</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/start.png" alt="START" width="26" height="15" class="FLT_PS3" /><img src="img/ctrl/options.png" alt="OPTIONS" width="55" height="15" class="FLT_PS4" /><img src="img/ctrl/10.png" alt="10" width="30" height="15" class="FLT_Windows" /></th>
+            <td>操作ウィンドウの切替え（保管ボックス）</td>
+        </tr>
+        <tr>
+            <th><img src="img/ctrl/select.png" alt="SELECT" width="26" height="15" class="FLT_PS3" /><img src="img/ctrl/touchpad.png" alt="タッチパッドボタン" width="26" height="15" class="FLT_PS4" /><img src="img/ctrl/9.png" alt="9" width="30" height="15" class="FLT_Windows" /></th>
+            <td>チャット操作に移る/チャット操作を終了</td>
+        </tr>
+    </tbody>
+</table>
 </div>
 </section>
+									
+								<!-- =============================================================================
+								*
+								* 本文　ここまで
+								*
+								=============================================================================== -->
+									
+									
+							</div>
+						</div>
 
-		<!-- /.contents --></div>
+						<!--Footer-->
+						<div class="_parts_informationListFooter bg-none">
+							<footer>
+								<div class="_parts_border"></div>
+								<div class="prevBtn"><a href="#">PREV</a></div>
+								<div class="nextBtn"><a href="#">NEXT</a></div>
+							</footer>
+						</div>
+						<!--//Footer-->
+					</article>
+				</div>
+			</div>
+		</div>
+		<!-- =====================================================
+		メインカラム　ここまで
+		 ===================================================== -->
+	</div>
+	<!--//contents-->
 
-		<footer>
-			<p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
-
-			<div class="bar"></div>
-		</footer>
-
-	<!-- /.main --></div>
-
-<div class="btn_top"></div>
-
-<!-- ./wrapper --></div>
-
-<script type="text/javascript" src="js/sp-slidemenu.js"></script>
+	<!--footer-->
+	<div id="footerContents"></div>
+	<!--//footer-->
+	
+	</div>
+</div>
 </body>
 </html>

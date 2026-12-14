@@ -147,7 +147,7 @@
     "subnav": [
       {
         "id": "Controller",
-        "label": "ワイヤレスコントローラ操作"
+        "label": "PS3=ワイヤレスコントローラ操作&PS4=ワイヤレスコントローラー操作&Windows=ゲームパッド操作"
       },
       {
         "id": "Keyboard",
@@ -163,7 +163,7 @@
     "subnav": [
       {
         "id": "Controller",
-        "label": "ワイヤレスコントローラ操作"
+        "label": "PS3=ワイヤレスコントローラ操作&PS4=ワイヤレスコントローラー操作&Windows=ゲームパッド操作"
       },
       {
         "id": "Keyboard",
@@ -696,6 +696,10 @@
       {
         "id": "AreaMaster",
         "label": "エリアマスター"
+      },
+      {
+        "id": "JobMaster",
+        "label": "ジョブマスター"
       }
     ]
   },
@@ -712,6 +716,30 @@
       {
         "id": "AreaMaster",
         "label": "エリアマスター"
+      },
+      {
+        "id": "JobMaster",
+        "label": "ジョブマスター"
+      }
+    ]
+  },
+  "JobMaster": {
+    "crumbs": [
+      "冒険",
+      "世界の探索"
+    ],
+    "subnav": [
+      {
+        "id": "Search",
+        "label": "世界の探索"
+      },
+      {
+        "id": "AreaMaster",
+        "label": "エリアマスター"
+      },
+      {
+        "id": "JobMaster",
+        "label": "ジョブマスター"
       }
     ]
   },
@@ -928,13 +956,29 @@
       {
         "id": "Job",
         "label": "ジョブとは？"
+      },
+      {
+        "id": "Fighter",
+        "label": "ファイター"
+      },
+      {
+        "id": "Hunter",
+        "label": "ハンター"
+      },
+      {
+        "id": "Priest",
+        "label": "プリースト"
+      },
+      {
+        "id": "ShieldSage",
+        "label": "シールドセージ"
       }
     ]
   },
   "Fighter": {
     "crumbs": [
       "戦闘",
-      "ジョブ：アタッカー"
+      "ジョブ"
     ],
     "subnav": [
       {
@@ -962,7 +1006,7 @@
   "Hunter": {
     "crumbs": [
       "戦闘",
-      "ジョブ：アタッカー"
+      "ジョブ"
     ],
     "subnav": [
       {
@@ -990,7 +1034,7 @@
   "Priest": {
     "crumbs": [
       "戦闘",
-      "ジョブ：アタッカー"
+      "ジョブ"
     ],
     "subnav": [
       {
@@ -1018,7 +1062,7 @@
   "ShieldSage": {
     "crumbs": [
       "戦闘",
-      "ジョブ：アタッカー"
+      "ジョブ"
     ],
     "subnav": [
       {
@@ -1040,6 +1084,134 @@
       {
         "id": "ShieldSage",
         "label": "シールドセージ"
+      }
+    ]
+  },
+  "Sorcerer": {
+    "crumbs": [
+      "戦闘",
+      "ジョブ：アタッカー"
+    ],
+    "subnav": [
+      {
+        "id": "Fighter",
+        "label": "ファイター"
+      },
+      {
+        "id": "Hunter",
+        "label": "ハンター"
+      },
+      {
+        "id": "Sorcerer",
+        "label": "ソーサラー"
+      },
+      {
+        "id": "Seeker",
+        "label": "シーカー"
+      },
+      {
+        "id": "Warrior",
+        "label": "ウォリアー"
+      },
+      {
+        "id": "HighScepter",
+        "label": "ハイセプター"
+      }
+    ]
+  },
+  "Seeker": {
+    "crumbs": [
+      "戦闘",
+      "ジョブ：アタッカー"
+    ],
+    "subnav": [
+      {
+        "id": "Fighter",
+        "label": "ファイター"
+      },
+      {
+        "id": "Hunter",
+        "label": "ハンター"
+      },
+      {
+        "id": "Sorcerer",
+        "label": "ソーサラー"
+      },
+      {
+        "id": "Seeker",
+        "label": "シーカー"
+      },
+      {
+        "id": "Warrior",
+        "label": "ウォリアー"
+      },
+      {
+        "id": "HighScepter",
+        "label": "ハイセプター"
+      }
+    ]
+  },
+  "Warrior": {
+    "crumbs": [
+      "戦闘",
+      "ジョブ：アタッカー"
+    ],
+    "subnav": [
+      {
+        "id": "Fighter",
+        "label": "ファイター"
+      },
+      {
+        "id": "Hunter",
+        "label": "ハンター"
+      },
+      {
+        "id": "Sorcerer",
+        "label": "ソーサラー"
+      },
+      {
+        "id": "Seeker",
+        "label": "シーカー"
+      },
+      {
+        "id": "Warrior",
+        "label": "ウォリアー"
+      },
+      {
+        "id": "HighScepter",
+        "label": "ハイセプター"
+      }
+    ]
+  },
+  "HighScepter": {
+    "crumbs": [
+      "戦闘",
+      "ジョブ：アタッカー"
+    ],
+    "subnav": [
+      {
+        "id": "Fighter",
+        "label": "ファイター"
+      },
+      {
+        "id": "Hunter",
+        "label": "ハンター"
+      },
+      {
+        "id": "Sorcerer",
+        "label": "ソーサラー"
+      },
+      {
+        "id": "Seeker",
+        "label": "シーカー"
+      },
+      {
+        "id": "Warrior",
+        "label": "ウォリアー"
+      },
+      {
+        "id": "HighScepter",
+        "label": "ハイセプター"
       }
     ]
   },
@@ -1274,6 +1446,10 @@
         "label": "エモート"
       },
       {
+        "id": "FriendSignUp",
+        "label": "フレンド登録"
+      },
+      {
         "id": "NetworkStatus",
         "label": "ネットワークステータス"
       },
@@ -1282,8 +1458,20 @@
         "label": "覚者プロフィール"
       },
       {
+        "id": "PhotoMode",
+        "label": "フォトモード"
+      },
+      {
+        "id": "Mail",
+        "label": "メール"
+      },
+      {
         "id": "GroupChat",
         "label": "グループチャット"
+      },
+      {
+        "id": "CapLink",
+        "label": "カプリンク"
       }
     ]
   },
@@ -1302,6 +1490,10 @@
         "label": "エモート"
       },
       {
+        "id": "FriendSignUp",
+        "label": "フレンド登録"
+      },
+      {
         "id": "NetworkStatus",
         "label": "ネットワークステータス"
       },
@@ -1310,8 +1502,64 @@
         "label": "覚者プロフィール"
       },
       {
+        "id": "PhotoMode",
+        "label": "フォトモード"
+      },
+      {
+        "id": "Mail",
+        "label": "メール"
+      },
+      {
         "id": "GroupChat",
         "label": "グループチャット"
+      },
+      {
+        "id": "CapLink",
+        "label": "カプリンク"
+      }
+    ]
+  },
+  "FriendSignUp": {
+    "crumbs": [
+      "パーティープレイ",
+      "コミュニケーション"
+    ],
+    "subnav": [
+      {
+        "id": "Chat",
+        "label": "チャット"
+      },
+      {
+        "id": "Emote",
+        "label": "エモート"
+      },
+      {
+        "id": "FriendSignUp",
+        "label": "フレンド登録"
+      },
+      {
+        "id": "NetworkStatus",
+        "label": "ネットワークステータス"
+      },
+      {
+        "id": "Profile",
+        "label": "覚者プロフィール"
+      },
+      {
+        "id": "PhotoMode",
+        "label": "フォトモード"
+      },
+      {
+        "id": "Mail",
+        "label": "メール"
+      },
+      {
+        "id": "GroupChat",
+        "label": "グループチャット"
+      },
+      {
+        "id": "CapLink",
+        "label": "カプリンク"
       }
     ]
   },
@@ -1330,6 +1578,10 @@
         "label": "エモート"
       },
       {
+        "id": "FriendSignUp",
+        "label": "フレンド登録"
+      },
+      {
         "id": "NetworkStatus",
         "label": "ネットワークステータス"
       },
@@ -1338,8 +1590,20 @@
         "label": "覚者プロフィール"
       },
       {
+        "id": "PhotoMode",
+        "label": "フォトモード"
+      },
+      {
+        "id": "Mail",
+        "label": "メール"
+      },
+      {
         "id": "GroupChat",
         "label": "グループチャット"
+      },
+      {
+        "id": "CapLink",
+        "label": "カプリンク"
       }
     ]
   },
@@ -1358,6 +1622,10 @@
         "label": "エモート"
       },
       {
+        "id": "FriendSignUp",
+        "label": "フレンド登録"
+      },
+      {
         "id": "NetworkStatus",
         "label": "ネットワークステータス"
       },
@@ -1366,8 +1634,108 @@
         "label": "覚者プロフィール"
       },
       {
+        "id": "PhotoMode",
+        "label": "フォトモード"
+      },
+      {
+        "id": "Mail",
+        "label": "メール"
+      },
+      {
         "id": "GroupChat",
         "label": "グループチャット"
+      },
+      {
+        "id": "CapLink",
+        "label": "カプリンク"
+      }
+    ]
+  },
+  "PhotoMode": {
+    "crumbs": [
+      "パーティープレイ",
+      "コミュニケーション"
+    ],
+    "subnav": [
+      {
+        "id": "Chat",
+        "label": "チャット"
+      },
+      {
+        "id": "Emote",
+        "label": "エモート"
+      },
+      {
+        "id": "FriendSignUp",
+        "label": "フレンド登録"
+      },
+      {
+        "id": "NetworkStatus",
+        "label": "ネットワークステータス"
+      },
+      {
+        "id": "Profile",
+        "label": "覚者プロフィール"
+      },
+      {
+        "id": "PhotoMode",
+        "label": "フォトモード"
+      },
+      {
+        "id": "Mail",
+        "label": "メール"
+      },
+      {
+        "id": "GroupChat",
+        "label": "グループチャット"
+      },
+      {
+        "id": "CapLink",
+        "label": "カプリンク"
+      }
+    ]
+  },
+  "Mail": {
+    "crumbs": [
+      "パーティープレイ",
+      "コミュニケーション"
+    ],
+    "subnav": [
+      {
+        "id": "Chat",
+        "label": "チャット"
+      },
+      {
+        "id": "Emote",
+        "label": "エモート"
+      },
+      {
+        "id": "FriendSignUp",
+        "label": "フレンド登録"
+      },
+      {
+        "id": "NetworkStatus",
+        "label": "ネットワークステータス"
+      },
+      {
+        "id": "Profile",
+        "label": "覚者プロフィール"
+      },
+      {
+        "id": "PhotoMode",
+        "label": "フォトモード"
+      },
+      {
+        "id": "Mail",
+        "label": "メール"
+      },
+      {
+        "id": "GroupChat",
+        "label": "グループチャット"
+      },
+      {
+        "id": "CapLink",
+        "label": "カプリンク"
       }
     ]
   },
@@ -1386,6 +1754,10 @@
         "label": "エモート"
       },
       {
+        "id": "FriendSignUp",
+        "label": "フレンド登録"
+      },
+      {
         "id": "NetworkStatus",
         "label": "ネットワークステータス"
       },
@@ -1394,8 +1766,64 @@
         "label": "覚者プロフィール"
       },
       {
+        "id": "PhotoMode",
+        "label": "フォトモード"
+      },
+      {
+        "id": "Mail",
+        "label": "メール"
+      },
+      {
         "id": "GroupChat",
         "label": "グループチャット"
+      },
+      {
+        "id": "CapLink",
+        "label": "カプリンク"
+      }
+    ]
+  },
+  "CapLink": {
+    "crumbs": [
+      "パーティープレイ",
+      "コミュニケーション"
+    ],
+    "subnav": [
+      {
+        "id": "Chat",
+        "label": "チャット"
+      },
+      {
+        "id": "Emote",
+        "label": "エモート"
+      },
+      {
+        "id": "FriendSignUp",
+        "label": "フレンド登録"
+      },
+      {
+        "id": "NetworkStatus",
+        "label": "ネットワークステータス"
+      },
+      {
+        "id": "Profile",
+        "label": "覚者プロフィール"
+      },
+      {
+        "id": "PhotoMode",
+        "label": "フォトモード"
+      },
+      {
+        "id": "Mail",
+        "label": "メール"
+      },
+      {
+        "id": "GroupChat",
+        "label": "グループチャット"
+      },
+      {
+        "id": "CapLink",
+        "label": "カプリンク"
       }
     ]
   },
@@ -1420,6 +1848,10 @@
       {
         "id": "TrainingPawn",
         "label": "ポーン戦術育成"
+      },
+      {
+        "id": "PawnSpecia",
+        "label": "ポーンの特技"
       }
     ]
   },
@@ -1444,6 +1876,10 @@
       {
         "id": "TrainingPawn",
         "label": "ポーン戦術育成"
+      },
+      {
+        "id": "PawnSpecia",
+        "label": "ポーンの特技"
       }
     ]
   },
@@ -1468,6 +1904,10 @@
       {
         "id": "TrainingPawn",
         "label": "ポーン戦術育成"
+      },
+      {
+        "id": "PawnSpecia",
+        "label": "ポーンの特技"
       }
     ]
   },
@@ -1492,6 +1932,38 @@
       {
         "id": "TrainingPawn",
         "label": "ポーン戦術育成"
+      },
+      {
+        "id": "PawnSpecia",
+        "label": "ポーンの特技"
+      }
+    ]
+  },
+  "PawnSpecia": {
+    "crumbs": [
+      "パーティープレイ",
+      "ポーン"
+    ],
+    "subnav": [
+      {
+        "id": "Pawn",
+        "label": "ポーン"
+      },
+      {
+        "id": "Pledge",
+        "label": "戦徒の契り"
+      },
+      {
+        "id": "CommandPawn",
+        "label": "ポーン命令"
+      },
+      {
+        "id": "TrainingPawn",
+        "label": "ポーン戦術育成"
+      },
+      {
+        "id": "PawnSpecia",
+        "label": "ポーンの特技"
       }
     ]
   },
@@ -1528,6 +2000,14 @@
       {
         "id": "WithdrawalClan",
         "label": "クラン脱退"
+      },
+      {
+        "id": "BenefitsOfClan",
+        "label": "クランのメリット"
+      },
+      {
+        "id": "ClanHome",
+        "label": "クラン拠点"
       }
     ]
   },
@@ -1552,6 +2032,14 @@
       {
         "id": "WithdrawalClan",
         "label": "クラン脱退"
+      },
+      {
+        "id": "BenefitsOfClan",
+        "label": "クランのメリット"
+      },
+      {
+        "id": "ClanHome",
+        "label": "クラン拠点"
       }
     ]
   },
@@ -1576,6 +2064,14 @@
       {
         "id": "WithdrawalClan",
         "label": "クラン脱退"
+      },
+      {
+        "id": "BenefitsOfClan",
+        "label": "クランのメリット"
+      },
+      {
+        "id": "ClanHome",
+        "label": "クラン拠点"
       }
     ]
   },
@@ -1600,6 +2096,78 @@
       {
         "id": "WithdrawalClan",
         "label": "クラン脱退"
+      },
+      {
+        "id": "BenefitsOfClan",
+        "label": "クランのメリット"
+      },
+      {
+        "id": "ClanHome",
+        "label": "クラン拠点"
+      }
+    ]
+  },
+  "BenefitsOfClan": {
+    "crumbs": [
+      "パーティープレイ",
+      "クラン"
+    ],
+    "subnav": [
+      {
+        "id": "Clan",
+        "label": "クランとは"
+      },
+      {
+        "id": "EntryClan",
+        "label": "クランに参加する"
+      },
+      {
+        "id": "CreatClan",
+        "label": "クランを作成する"
+      },
+      {
+        "id": "WithdrawalClan",
+        "label": "クラン脱退"
+      },
+      {
+        "id": "BenefitsOfClan",
+        "label": "クランのメリット"
+      },
+      {
+        "id": "ClanHome",
+        "label": "クラン拠点"
+      }
+    ]
+  },
+  "ClanHome": {
+    "crumbs": [
+      "パーティープレイ",
+      "クラン"
+    ],
+    "subnav": [
+      {
+        "id": "Clan",
+        "label": "クランとは"
+      },
+      {
+        "id": "EntryClan",
+        "label": "クランに参加する"
+      },
+      {
+        "id": "CreatClan",
+        "label": "クランを作成する"
+      },
+      {
+        "id": "WithdrawalClan",
+        "label": "クラン脱退"
+      },
+      {
+        "id": "BenefitsOfClan",
+        "label": "クランのメリット"
+      },
+      {
+        "id": "ClanHome",
+        "label": "クラン拠点"
       }
     ]
   },
@@ -1636,6 +2204,54 @@
       {
         "id": "TreasuresLot",
         "label": "トレジャーズロット"
+      },
+      {
+        "id": "BoxTreasuresLot",
+        "label": "ボックストレジャーズロット"
+      },
+      {
+        "id": "ReceiveItem",
+        "label": "アイテムの受け取り"
+      }
+    ]
+  },
+  "BoxTreasuresLot": {
+    "crumbs": [
+      "各種冒険サポート",
+      "トレジャーズロット"
+    ],
+    "subnav": [
+      {
+        "id": "TreasuresLot",
+        "label": "トレジャーズロット"
+      },
+      {
+        "id": "BoxTreasuresLot",
+        "label": "ボックストレジャーズロット"
+      },
+      {
+        "id": "ReceiveItem",
+        "label": "アイテムの受け取り"
+      }
+    ]
+  },
+  "ReceiveItem": {
+    "crumbs": [
+      "各種冒険サポート",
+      "トレジャーズロット"
+    ],
+    "subnav": [
+      {
+        "id": "TreasuresLot",
+        "label": "トレジャーズロット"
+      },
+      {
+        "id": "BoxTreasuresLot",
+        "label": "ボックストレジャーズロット"
+      },
+      {
+        "id": "ReceiveItem",
+        "label": "アイテムの受け取り"
       }
     ]
   },
@@ -1672,6 +2288,54 @@
       {
         "id": "Right",
         "label": "権利表記について"
+      },
+      {
+        "id": "ResetTime",
+        "label": "各要素のリセット時間"
+      },
+      {
+        "id": "COGConnection",
+        "label": "COG IDとの連携のメリット"
+      }
+    ]
+  },
+  "ResetTime": {
+    "crumbs": [
+      "各種冒険サポート",
+      "その他"
+    ],
+    "subnav": [
+      {
+        "id": "Right",
+        "label": "権利表記について"
+      },
+      {
+        "id": "ResetTime",
+        "label": "各要素のリセット時間"
+      },
+      {
+        "id": "COGConnection",
+        "label": "COG IDとの連携のメリット"
+      }
+    ]
+  },
+  "COGConnection": {
+    "crumbs": [
+      "各種冒険サポート",
+      "その他"
+    ],
+    "subnav": [
+      {
+        "id": "Right",
+        "label": "権利表記について"
+      },
+      {
+        "id": "ResetTime",
+        "label": "各要素のリセット時間"
+      },
+      {
+        "id": "COGConnection",
+        "label": "COG IDとの連携のメリット"
       }
     ]
   }

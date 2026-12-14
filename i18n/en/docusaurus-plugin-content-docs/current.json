@@ -119,6 +119,9 @@
   "sidebar.manual.doc.エリアマスター": {
     "message": "Area Master"
   },
+  "sidebar.manual.doc.ジョブマスター": {
+    "message": "Job Master"
+  },
   "sidebar.manual.doc.アチーブメント": {
     "message": "Achievements"
   },
@@ -143,17 +146,26 @@
   "sidebar.manual.category.section-戦闘": {
     "message": "Combat"
   },
-  "sidebar.manual.doc.ジョブ": {
+  "sidebar.manual.category.ジョブ": {
     "message": "Vocations"
   },
-  "sidebar.manual.doc.ジョブマスター": {
-    "message": "Job Master"
+  "sidebar.manual.doc.ハンター": {
+    "message": "Hunter"
   },
   "sidebar.manual.category.ジョブ：アタッカー": {
     "message": "Vocations: Attacker"
   },
-  "sidebar.manual.doc.ハンター": {
-    "message": "Hunter"
+  "sidebar.manual.doc.ソーサラー": {
+    "message": "Sorcerer"
+  },
+  "sidebar.manual.doc.シーカー": {
+    "message": "Seeker"
+  },
+  "sidebar.manual.doc.ウォリアー": {
+    "message": "Warrior"
+  },
+  "sidebar.manual.doc.ハイセプター": {
+    "message": "High Scepter"
   },
   "sidebar.manual.doc.ジョブ：ヒーラー": {
     "message": "Vocations: Healer"
@@ -212,14 +224,26 @@
   "sidebar.manual.doc.エモート": {
     "message": "Emotes"
   },
+  "sidebar.manual.doc.フレンド登録": {
+    "message": "Friend Registration"
+  },
   "sidebar.manual.doc.ネットワークステータス": {
     "message": "Online Status"
   },
   "sidebar.manual.doc.覚者プロフィール": {
     "message": "Arisen Profile"
   },
+  "sidebar.manual.doc.フォトモード": {
+    "message": "Photo Mode"
+  },
+  "sidebar.manual.doc.メール": {
+    "message": "Mail"
+  },
   "sidebar.manual.doc.グループチャット": {
     "message": "Group Chat"
+  },
+  "sidebar.manual.doc.カプリンク": {
+    "message": "Caplink"
   },
   "sidebar.manual.category.ポーン": {
     "message": "Pawns"
@@ -232,6 +256,9 @@
   },
   "sidebar.manual.doc.ポーン戦術育成": {
     "message": "Pawn Tactical Training"
+  },
+  "sidebar.manual.doc.ポーンの特技": {
+    "message": "Pawn Specialities"
   },
   "sidebar.manual.doc.パーティー編成": {
     "message": "Party Creation"
@@ -251,6 +278,9 @@
   "sidebar.manual.doc.クランのメリット": {
     "message": "Benefits of a Clan"
   },
+  "sidebar.manual.doc.クラン拠点": {
+    "message": "Clan Hall"
+  },
   "sidebar.manual.category.section-各種冒険サポート": {
     "message": "Adventure Support"
   },
@@ -260,8 +290,14 @@
   "sidebar.manual.doc.DLC Station": {
     "message": "DLC Station"
   },
-  "sidebar.manual.doc.トレジャーズロット": {
+  "sidebar.manual.category.トレジャーズロット": {
     "message": "Treasure Lot"
+  },
+  "sidebar.manual.doc.ボックストレジャーズロット": {
+    "message": "Box Treasure Lot"
+  },
+  "sidebar.manual.doc.アイテムの受け取り": {
+    "message": "Receiving Items"
   },
   "sidebar.manual.doc.イベントコードの入力": {
     "message": "Entering Event Codes"
@@ -269,28 +305,22 @@
   "sidebar.manual.doc.プレイ環境の変更": {
     "message": "Changing Your Play Environment"
   },
-  "sidebar.manual.doc.その他": {
+  "sidebar.manual.category.その他": {
     "message": "Other"
   },
-  "sidebar.manual.category.その他": {
+  "sidebar.manual.doc.各要素のリセット時間": {
+    "message": "Reset Times"
+  },
+  "sidebar.manual.doc.COG IDとの連携のメリット": {
+    "message": "Benefits of Linking a COG ID"
+  },
+  "sidebar.manual.category.section-その他": {
     "message": "Other"
   },
   "sidebar.manual.doc.アルケミスト": {
     "message": "Alchemist"
   },
-  "sidebar.manual.doc.COG IDとの連携のメリット": {
-    "message": "Benefits of Linking a COG ID"
-  },
-  "sidebar.manual.doc.カプリンク": {
-    "message": "Caplink"
-  },
   "sidebar.manual.doc.エレメントアーチャー": {
     "message": "Element Archer"
-  },
-  "sidebar.manual.doc.メール": {
-    "message": "Mail"
-  },
-  "sidebar.manual.doc.ウォリアー": {
-    "message": "Warrior"
   }
 }

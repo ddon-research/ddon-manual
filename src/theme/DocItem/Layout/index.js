@@ -13,22 +13,63 @@ import { useLocale } from '@site/src/components/locale';
 
 // The page's dates: the Wayback capture it came from and the manual's own update history.
 function PageDates({ id }) {
-  const { words } = useLocale();
+  const { locale, words } = useLocale();
   const d = dates[id];
-  if (!d) return <p className="pm-dates">{words.stub}</p>;
+  const archiveHistoryUrl = `https://web.archive.org/web/*/https://members.dd-on.jp/manual/${id === 'index' ? '' : id + '.html'}`;
+  if (!d || !d.captured) {
+    return (
+      <p className="pm-dates">
+        {words.stub}
+        {locale === 'ja' ? '（' : ' ('}
+        <a href={archiveHistoryUrl} target="_blank" rel="noopener noreferrer">
+          {words.checkArchive}
+        </a>
+        {locale === 'ja' ? '）' : ')'}
+        {d?.history && <><br />{words.history(d.history)}</>}
+      </p>
+    );
+  }
   return (
     <p className="pm-dates">
-      {words.captured(d.captured)}
+      {words.capturedLabel}
+      {d.url ? (
+        <a href={d.url} target="_blank" rel="noopener noreferrer">
+          {d.captured}
+        </a>
+      ) : (
+        d.captured
+      )}
+      {locale === 'ja' ? '（' : ' ('}
+      <a href={archiveHistoryUrl} target="_blank" rel="noopener noreferrer">
+        {words.allCaptures}
+      </a>
+      {locale === 'ja' ? '）' : ')'}
       {d.asOf && <><br />{words.asOf(d.asOf.season, d.asOf.date)}</>}
       {d.history && <><br />{words.history(d.history)}</>}
     </p>
   );
 }
 
+function parsePlatformLabel(text) {
+  if (!/^PS3=.+&PS4=.+&Windows=.+$/.test(text || '')) return null;
+  return text.split('&').map((p) => { const i = p.indexOf('='); return [p.slice(0, i), p.slice(i + 1)]; });
+}
+
+function PlatformLabel({ text }) {
+  const pt = parsePlatformLabel(text);
+  if (!pt) return text;
+  return pt.map(([plat, val]) => <span key={plat} className={`FLT_${plat}`}>{val}</span>);
+}
+
+function plainLabel(text) {
+  const pt = parsePlatformLabel(text);
+  return pt ? pt.find(([p]) => p === 'Windows')[1] : text;
+}
+
 function SubnavEntry({ entry, current }) {
-  if (!entry.id) return <span className="missing-link" title={entry.page}>{entry.label}</span>;
-  if (current) return <Link to={`/${entry.id}`} aria-current="page">{entry.label}</Link>;
-  return <Link to={`/${entry.id}`}>{entry.label}</Link>;
+  if (!entry.id) return <span className="missing-link" title={entry.page}><PlatformLabel text={entry.label} /></span>;
+  if (current) return <Link to={`/${entry.id}`} aria-current="page"><PlatformLabel text={entry.label} /></Link>;
+  return <Link to={`/${entry.id}`}><PlatformLabel text={entry.label} /></Link>;
 }
 
 export default function DocItemLayout({ children }) {
@@ -71,8 +112,8 @@ export default function DocItemLayout({ children }) {
           <DocItemContent>{children}</DocItemContent>
         </article>
         <footer className="pm-footer">
-          {prev?.id && <Link className="btn_prev" to={`/${prev.id}`} title={prev.label}><span>PREV</span></Link>}
-          {next?.id && <Link className="btn_next" to={`/${next.id}`} title={next.label}><span>NEXT</span></Link>}
+          {prev?.id && <Link className="btn_prev" to={`/${prev.id}`} title={plainLabel(prev.label)}><span>PREV</span></Link>}
+          {next?.id && <Link className="btn_next" to={`/${next.id}`} title={plainLabel(next.label)}><span>NEXT</span></Link>}
           <PageDates id={metadata.id} />
           <p>&copy;CAPCOM CO., LTD. ALL RIGHTS RESERVED.</p>
         </footer>

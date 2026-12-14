@@ -176,6 +176,12 @@ function jsx(n, page, override) {
     copyImage(r);
     return `<Img src=${JSON.stringify(r.rel)}${rest} />`;
   }
+  if (tag === 'h2' && !override) {
+    const pt = parsePlatformText(textOf(n));
+    if (pt) {
+      return `<h2${attrs(n)}>${pt.map(([plat, val]) => `<span className="FLT_${plat}">${text(CTX ? translateLabel(val, CTX.page) : val)}</span>`).join('')}</h2>`;
+    }
+  }
   if (VOID.has(tag)) return `<${tag}${attrs(n)} />`;
   if (tag === 'table' && !(n.childNodes || []).some((c) => c.tagName === 'tbody' || c.tagName === 'thead')) {
     return `<table${attrs(n)}><tbody>${kids()}</tbody></table>`;
@@ -322,10 +328,20 @@ function contentNodes(doc) {
   return (contents?.childNodes || []).filter((x) => !(x.tagName === 'nav' && hasClass(x, 'subnav_sp')));
 }
 
+function parsePlatformText(s) {
+  const t = (s || '').replace(/\s+/g, ' ').trim();
+  if (!/^PS3=.+&PS4=.+&Windows=.+$/.test(t)) return null;
+  return t.split('&').map((p) => { const i = p.indexOf('='); return [p.slice(0, i), p.slice(i + 1)]; });
+}
+
 function titleOf(doc, nodes) {
   for (const n of nodes) {
     const h = find(n, (x) => x.tagName === 'h2');
-    if (h) return textOf(h).replace(/\s+/g, ' ').trim();
+    if (h) {
+      const t = textOf(h).replace(/\s+/g, ' ').trim();
+      const pt = parsePlatformText(t);
+      return pt ? pt.find(([p]) => p === 'Windows')[1] : t;
+    }
   }
   const t = find(doc, (x) => x.tagName === 'title');
   return t ? textOf(t).split('｜')[0].trim() : '';
@@ -471,9 +487,10 @@ const placed = new Set(['index.html', ...seen]);
 // The submenu a menu entry heads: its page's own, or for a page the archive lacks, the submenu of
 // the pages that name it first.
 const groupHeadedBy = (it) => {
-  if (!it.missing) return groups[it.file] || [];
-  const page = pages.find((f) => groups[f]?.[0]?.[0] === it.file);
-  return page ? groups[page] : [];
+  const cands = pages.filter((f) => groups[f]?.[0]?.[0] === it.file).map((f) => groups[f]);
+  if (!it.missing && groups[it.file]?.length) cands.unshift(groups[it.file]);
+  cands.sort((a, b) => b.length - a.length);
+  return cands[0] || [];
 };
 // Each page's place for the theme's frame (src/theme/DocItem/Layout): the breadcrumb (section,
 // menu entry) and its submenu, as the original's nav.breadcrumbs and nav.subnav drew them.
@@ -547,7 +564,7 @@ for (const stub of [...STUBS].sort()) {
 }
 report.notInMenu = pages.filter((f) => !placed.has(f));
 if (report.notInMenu.length || others.length) {
-  sidebar.push({ type: 'category', label: 'その他', collapsed: true, items: [...report.notInMenu.map((f) => f.replace(/\.html$/, '')), ...others] });
+  sidebar.push({ type: 'category', label: 'その他', key: 'section-その他', collapsed: true, items: [...report.notInMenu.map((f) => f.replace(/\.html$/, '')), ...others] });
 }
 
 // ---- the stubs ------------------------------------------------------------------------------
@@ -596,10 +613,10 @@ for (const stub of [...STUBS].sort()) {
 // the pages each update changed, and which season's update it was.
 const dates = {};
 for (const line of fs.readFileSync(path.join(root, 'archive', 'SOURCES.tsv'), 'utf8').split(/\r?\n/).slice(1)) {
-  const [file, , stamp] = line.split('\t');
+  const [file, , stamp, url] = line.split('\t');
   const m = /^manual\/([\w-]+)\.html$/.exec(file || '');
   if (!m || !archived(m[1] + '.html')) continue;
-  dates[m[1]] = { captured: `${stamp.slice(0, 4)}-${stamp.slice(4, 6)}-${stamp.slice(6, 8)}` };
+  dates[m[1]] = { captured: `${stamp.slice(0, 4)}-${stamp.slice(4, 6)}-${stamp.slice(6, 8)}`, url };
 }
 {
   const doc = parse(fs.readFileSync(path.join(archive, 'index.html'), 'utf8'));
@@ -638,9 +655,13 @@ const walkSidebar = (items) => {
   }
 };
 walkSidebar(sidebar);
+const labelEnFrame = (ja) => {
+  const pt = parsePlatformText(ja);
+  return pt ? pt.map(([p, v]) => `${p}=${labelEn(v)}`).join('&') : labelEn(ja);
+};
 const frameEn = {};
 for (const [id, f] of Object.entries(frame)) {
-  frameEn[id] = { crumbs: f.crumbs.map(labelEn), subnav: f.subnav.map((s) => ({ ...s, label: labelEn(s.label) })) };
+  frameEn[id] = { crumbs: f.crumbs.map(labelEn), subnav: f.subnav.map((s) => ({ ...s, label: labelEnFrame(s.label) })) };
 }
 fs.writeFileSync(path.join(i18nDir, 'docusaurus-plugin-content-docs', 'current.json'), JSON.stringify(sidebarJson, null, 2) + '\n');
 // The new segments of each page, for the translator: i18n/en/source/<page>.tsv (key, Japanese).
@@ -721,6 +742,12 @@ function html(n, page, override) {
     if (!r || r.missing) return `<span class="missing-img">[${value({ name: 'alt', value: attr(n, 'alt') || '' }).replace(/</g, '&lt;')}]</span>`;
     return `<img src="../img/${r.rel}"${at(['src', 'data-src', 'data-sp'])}>`;
   }
+  if (tag === 'h2' && !override) {
+    const pt = parsePlatformText(textOf(n));
+    if (pt) {
+      return `<h2${at()}>${pt.map(([plat, val]) => `<span class="FLT_${plat}">${escHtml(CTX ? translateLabel(val, CTX.page) : val)}</span>`).join(' / ')}</h2>`;
+    }
+  }
   if (VOID.has(tag)) return `<${tag}${at()}>`;
   return `<${tag}${at()}>${kids()}</${tag}>`;
 }
@@ -749,6 +776,12 @@ for (const locale of english.untranslated.length ? ['ja'] : ['ja', 'en']) {
     const title = t.title(file);
     if (CTX?.missing) throw new Error(`nojs-en: ${file} has ${CTX.missing} untranslated segments`);
     CTX = null;
+    const id = file === 'index.html' ? 'index' : file.replace(/\.html$/, '');
+    const d = dates[id];
+    const hist = `https://web.archive.org/web/*/https://members.dd-on.jp/manual/${file === 'index.html' ? '' : file}`;
+    const archLink = d?.url
+      ? ` | <a href="${d.url}">${t.lang === 'ja' ? `Wayback Machine (${d.captured})` : `Wayback (${d.captured})`}</a> (<a href="${hist}">${t.lang === 'ja' ? '保存履歴' : 'all captures'}</a>)`
+      : '';
     const page = `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html lang="${t.lang}">
 <head>
@@ -762,7 +795,7 @@ ${file === 'index.html' ? t.note : ''}<div class="contents">
 ${body}
 </div>
 ${file === 'index.html' ? navList.join('\n') : ''}
-<p class="foot"><a href="index.html">${t.top}</a></p>
+<p class="foot"><a href="index.html">${t.top}</a>${archLink}</p>
 </td></tr></table></body>
 </html>
 `;

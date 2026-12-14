@@ -494,6 +494,10 @@ html[data-device='pad'] .FLT_KEYBOARD,
 html[data-device='keyboard'] .FLT_PAD {
   display: none !important;
 }
+html:not([data-platform]) .contents h2 .FLT_PS3::after,
+html:not([data-platform]) .contents h2 .FLT_PS4::after,
+html:not([data-platform]) .pm-subnav .FLT_PS3::after,
+html:not([data-platform]) .pm-subnav .FLT_PS4::after { content: ' / '; }
 
 .missing-img { display: inline-block; color: #888; font-size: 90%; border: 1px dashed #bbb; padding: 0 0.3em; }
 .missing-link { text-decoration: underline dotted; color: #888; }
@@ -526,6 +530,7 @@ html[data-device='keyboard'] .FLT_PAD {
 
 /* ---- the page dates, the stubs and the English note (WEB-MANUAL-I18N-1) ---------------- */
 .pm-footer .pm-dates { margin: 0 0 4px; font-size: 11px; color: #5a4a32; }
+.pm-footer .pm-dates a { color: #5a4a32; text-decoration: underline; }
 .contents .stub-notice { margin: 12px 0; padding: 10px 14px; border: 1px solid #b49a6a; background: #f6efdc; }
 .contents .stub-recovered:empty { display: none; }
 .contents .community { margin: 16px 0; padding: 10px 14px; border-left: 4px solid #8a7a5a; background: #efe8d4; }

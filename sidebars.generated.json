@@ -277,6 +277,11 @@
               "type": "doc",
               "id": "AreaMaster",
               "label": "エリアマスター"
+            },
+            {
+              "type": "doc",
+              "id": "JobMaster",
+              "label": "ジョブマスター"
             }
           ]
         },
@@ -332,14 +337,20 @@
       "className": "section title_combat",
       "items": [
         {
-          "type": "doc",
-          "id": "Job",
-          "label": "ジョブ"
-        },
-        {
-          "type": "doc",
-          "id": "JobMaster",
-          "label": "ジョブマスター"
+          "type": "category",
+          "label": "ジョブ",
+          "link": {
+            "type": "doc",
+            "id": "Job"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "Hunter",
+              "label": "ハンター"
+            }
+          ]
         },
         {
           "type": "category",
@@ -352,8 +363,23 @@
           "items": [
             {
               "type": "doc",
-              "id": "Hunter",
-              "label": "ハンター"
+              "id": "Sorcerer",
+              "label": "ソーサラー"
+            },
+            {
+              "type": "doc",
+              "id": "Seeker",
+              "label": "シーカー"
+            },
+            {
+              "type": "doc",
+              "id": "Warrior",
+              "label": "ウォリアー"
+            },
+            {
+              "type": "doc",
+              "id": "HighScepter",
+              "label": "ハイセプター"
             }
           ]
         },
@@ -475,6 +501,11 @@
             },
             {
               "type": "doc",
+              "id": "FriendSignUp",
+              "label": "フレンド登録"
+            },
+            {
+              "type": "doc",
               "id": "NetworkStatus",
               "label": "ネットワークステータス"
             },
@@ -485,8 +516,23 @@
             },
             {
               "type": "doc",
+              "id": "PhotoMode",
+              "label": "フォトモード"
+            },
+            {
+              "type": "doc",
+              "id": "Mail",
+              "label": "メール"
+            },
+            {
+              "type": "doc",
               "id": "GroupChat",
               "label": "グループチャット"
+            },
+            {
+              "type": "doc",
+              "id": "CapLink",
+              "label": "カプリンク"
             }
           ]
         },
@@ -513,6 +559,11 @@
               "type": "doc",
               "id": "TrainingPawn",
               "label": "ポーン戦術育成"
+            },
+            {
+              "type": "doc",
+              "id": "PawnSpecia",
+              "label": "ポーンの特技"
             }
           ]
         },
@@ -549,6 +600,11 @@
               "type": "doc",
               "id": "BenefitsOfClan",
               "label": "クランのメリット"
+            },
+            {
+              "type": "doc",
+              "id": "ClanHome",
+              "label": "クラン拠点"
             }
           ]
         }
@@ -573,9 +629,25 @@
           "label": "DLC Station"
         },
         {
-          "type": "doc",
-          "id": "TreasuresLot",
-          "label": "トレジャーズロット"
+          "type": "category",
+          "label": "トレジャーズロット",
+          "link": {
+            "type": "doc",
+            "id": "TreasuresLot"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "BoxTreasuresLot",
+              "label": "ボックストレジャーズロット"
+            },
+            {
+              "type": "doc",
+              "id": "ReceiveItem",
+              "label": "アイテムの受け取り"
+            }
+          ]
         },
         {
           "type": "doc",
@@ -588,22 +660,35 @@
           "label": "プレイ環境の変更"
         },
         {
-          "type": "doc",
-          "id": "Right",
-          "label": "その他"
+          "type": "category",
+          "label": "その他",
+          "link": {
+            "type": "doc",
+            "id": "Right"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "ResetTime",
+              "label": "各要素のリセット時間"
+            },
+            {
+              "type": "doc",
+              "id": "COGConnection",
+              "label": "COG IDとの連携のメリット"
+            }
+          ]
         }
       ]
     },
     {
       "type": "category",
       "label": "その他",
+      "key": "section-その他",
       "collapsed": true,
       "items": [
-        "ClanHome",
         "Event",
-        "FriendSignUp",
-        "PhotoMode",
-        "ResetTime",
         {
           "type": "doc",
           "id": "Alchemist",
@@ -611,28 +696,8 @@
         },
         {
           "type": "doc",
-          "id": "COGConnection",
-          "label": "COG IDとの連携のメリット"
-        },
-        {
-          "type": "doc",
-          "id": "CapLink",
-          "label": "カプリンク"
-        },
-        {
-          "type": "doc",
           "id": "ElementArcher",
           "label": "エレメントアーチャー"
-        },
-        {
-          "type": "doc",
-          "id": "Mail",
-          "label": "メール"
-        },
-        {
-          "type": "doc",
-          "id": "Warrior",
-          "label": "ウォリアー"
         }
       ]
     }

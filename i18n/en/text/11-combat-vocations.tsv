@@ -127,3 +127,34 @@ ae102106	When you use a taunt skill such as Attract, an emphasis icon appears on
 8f1778be	For the Shield Sage, the large shield is not for protecting itself but a weapon for protecting allies and creating chances for them to attack.<1/> When there are many enemies, or an ally is targeted, step in first and steal the enemy's attention.
 8002cda7	Damage taken on the large shield can be converted into attack power and stored in the "Force Gauge".<1/> Turning the Force into a magick attribute lets you enchant allies or attack enemies' weak points with magick.
 947d5edc	For the Shield Sage, defense itself is offense.
+1ec1ee50	High Scepter
+d6186a37	A wielder of sword and magick who attacks with a magick sword, drains magick power from enemies via Magick Sigils, and converts it into a variety of spells.<1/> A vocation defined by switching instantly between close and long range to attack from any distance.
+7372dd27	Fourfold Slash (consecutive sword attacks)
+3f45e682	* Press repeatedly for up to 4 hits
+7e45e871	Ruin Shot (magick projectiles)
+ea601a0d	* Press repeatedly for up to 6 shots
+c8d30843	Evasive Slash (dodge enemy attacks)
+811cdeea	<1><2/><3/> + <4/><5/></1><6/>
+eddec05d	Actions Needed to Gain Magick Power
+cf3a59f8	Will Stance
+561c639f	Will Marker
+eaa1abf3	<1><2/><3/> + <4/><5/> or <6/><7/></1><8><9/> + <10/></8>
+b211e44f	C key
+b222eb7e	Grip Slash
+bd84dba0	While clinging to an enemy: <1/><2/>
+b6a2f10b	Actions That Spend Magick Power
+5783bc8b	Ruin Blade
+da56d3f1	Back Leap
+b3181930	Return Shift
+326b6712	After Back Leap: <1><2/><3/> + <4/><5/></1><6/>
+4278c518	Combat Tip 1: Absorbing Magick Power
+6fbf63d9	Absorbing Magick Power
+c750b53a	The High Scepter continuously absorbs magick power from enemies afflicted with a "Magick Sigil" by Will Marker.<1/> Attacking the enemy with the magick sword grows the sigil, increasing the magick power gained.<2/> Spending the stored magick power lets you cast various spells.
+cc935a29	Combat Tip 2: Pure Magick
+219c1fcf	Pure Magick
+3b925e49	By spending its stored Magick Gauge or Magick Stacks, the High Scepter can unleash several extraordinarily powerful spells.<1/> However, the stronger the spell, the larger the opening compared to sword attacks, so casting from a safe distance is recommended.
+5cc39ec7	Combat Tip 3: Back Leap
+08d782b9	Back Leap
+0e93dc96	When switching combat range, using Back Leap lets you quickly put distance between yourself and the enemy.<1/> In addition, using Return Shift after Back Leap lets you rapidly close back in on the enemy you targeted with Back Leap.
+9846b467	The High Scepter is a vocation that reaches its full potential and unleashes tremendous power by building up its Magick Gauge and Magick Stacks.<1/> To build magick power efficiently, you must attack with your magick sword while keeping a Magick Sigil on the enemy, fighting primarily by weaving in support spells that parry or evade enemy attacks.
+61b84ae8	Once you have built up plenty of magick power, pull back from the enemy and unleash powerful spells to turn the tide of battle—read the situation and choose your skills carefully.

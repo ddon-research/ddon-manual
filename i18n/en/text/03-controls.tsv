@@ -61,3 +61,42 @@ e4bc84e6	Submenu
 1315de67	Move the cursor
 f859c457	Switch the control window (Storage Box)
 b842b9df	Enter or leave chat controls
+d82b623f	Wireless Controller Controls
+9636b836	Gamepad Controls
+f6c1f496	Examine / Help an incapacitated ally / Grab
+5b67d1c5	* "Grab" performs different actions depending on the target, such as lifting, pinning down, or clinging.
+fb4db245	Custom Skills in combination with <1/><2/>/<3/><4/>
+4725bcba	<1>Multi Shortcut</1>
+00fc40cd	<1>Quick Communication</1>
+1992d750	Select target to examine
+07f1a193	<1>Left stick</1><2/>
+42cdaa73	L Button
+dabe92ac	Dash while tilting the <1>left stick</1><2/> / Ready or sheathe your weapon without tilting the <3>left stick</3><4/>
+86fce2f1	<1>Right stick</1><2/>
+7037137c	R Button
+584dee45	Reset camera / Press twice quickly to switch view distance / Hold to switch skill palette
+3a7e4dde	* Actions cannot be performed while in chat mode.
+e34ac9ca	Move your character with the <1>left stick</1><2/>.<3/> You move in the direction you tilt it, and your speed goes from walking to running with how far you tilt it.<4/> Press <7/><8/> while tilting the <5>left stick</5><6/> to start dashing.<9/> Dashing uses stamina, so keep an eye on the stamina gauge.
+bd8d9f5b	* The dash continues as long as you keep tilting the <1>left stick</1><2/>, so you need not keep pressing <3/><4/>.
+9892b74e	Approach a place you can climb, such as a ladder, an ivy-covered rock face or a giant tree, and you take a climbing stance and can climb up.<1/> While climbing, move with the <2>left stick</2><3/>.<4/> Tilt the <5>left stick</5><6/> and press <7/><8/> to leap from hold to hold.
+10f916a9	Jump with <1/><2/>.<3/> Jumping lets you dodge enemy attacks and make jump attacks.
+39e6daaa	Press <1/><2/> to reset the camera; press <3/><4/> twice quickly to switch the view distance from the player.
+b93594c1	Press <1/><2/> while a cursor is shown on a person or object to talk to it or examine it.<3/> When several targets are close, switch between them with <4/>.
+650e893d	You attack with Normal Skills (<1/><2/>/<3/><4/>).<5/> The attacking Normal Skills differ by vocation.
+4e6d9269	With a vocation that can equip a shield, raise your shield with <1/><2/> to guard against enemy attacks.
+a8c555d8	Press <3/><4/> without tilting the <1>left stick</1><2/> to switch between sheathed and drawn.
+d0112356	Use a Custom Skill by pressing <5/><6/> or <7/><8/> while holding <1/><2/> or <3/><4/>.<9/> Some Custom Skills hit harder with the right timing or extra input.<10/> Custom Skills use stamina.<11/> Assign skills to <12/><13/> or <14/><15/> in Arts Support.
+46ed931f	Switching Custom Skill Palettes
+db2f8458	You can register 2 Custom Skill Palettes from the Arts Support screen.<1/> The Custom Skill Palettes consist of a Main Palette and a Sub Palette, and you can switch between the set palettes at any time.
+a6eecee6	How to Switch Palettes on the Arts Support Screen
+26d305ed	Switch palettes with <1/><2/> when registering skills on the Arts Support screen
+64e90579	How to Switch Palettes Normally
+d1dbdaea	Switch by holding down <1/><2/>
+a3ce5c35	Approach a medium or larger enemy and press <1/><2/> "Grab" to cling to it.<3/> While clinging, your actions differ from the usual ones.
+9b9a6df2	Shake
+e5caa1bf	Let Go
+a260040c	<1>About the "Hold On" and "Let Go" actions while clinging</1>
+d9bc5631	Shaking an enemy is very important in fights against large enemies.<1/> Learn how the battle flows and fight to your advantage.
+a5b76b3a	Toggle details (items, weapons and armor)
+66c6b176	Switch tabs
+caed1849	Switch control window (Storage Box)
