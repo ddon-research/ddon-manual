@@ -86,10 +86,10 @@ images are local) or when a page's text differs from the archive (`tools/check-t
 
 ## Deploy
 
-GitHub Pages serves the `gh-pages` branch at <https://ddon-research.github.io/ddon-manual/>
-(baseUrl `/ddon-manual/`). `./deploy.sh` builds locally and force-pushes `build/` to that
-branch; no GitHub Actions run. Once: Settings > Pages > Source "Deploy from a branch",
-branch `gh-pages`, folder `/ (root)`.
+GitHub Pages serves the site at <https://ddon-research.github.io/ddon-manual/> (baseUrl
+`/ddon-manual/`). [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds and
+verifies `build/` (`npm run build`) and deploys it via GitHub Actions on every push to `main` or
+manual workflow dispatch (Settings > Pages > Source "GitHub Actions").
 
 ## The game server
 

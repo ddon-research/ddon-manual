@@ -18,7 +18,6 @@ const config = {
   baseUrl,
   organizationName: 'ddon-research',
   projectName: 'ddon-manual',
-  deploymentBranch: 'gh-pages',
   trailingSlash: false,
   onBrokenLinks: 'throw',
   // The banner's inline script names docusaurus.io; the base URL is set per build instead.
