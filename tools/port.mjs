@@ -490,7 +490,21 @@ const groupHeadedBy = (it) => {
   const cands = pages.filter((f) => groups[f]?.[0]?.[0] === it.file).map((f) => groups[f]);
   if (!it.missing && groups[it.file]?.length) cands.unshift(groups[it.file]);
   cands.sort((a, b) => b.length - a.length);
-  return cands[0] || [];
+  let res = (cands[0] || []).slice();
+  if (it.file === 'ExtremeMission.html' && !res.some(([f]) => f === 'Event.html')) {
+    res.push(['Event.html', titles['Event.html'] || 'グランドミッション']);
+  } else if (it.file === 'Priest.html') {
+    res = [
+      ['Priest.html', titles['Priest.html'] || 'プリースト'],
+      ['ElementArcher.html', stubLabels.get('ElementArcher.html')?.label || 'エレメントアーチャー'],
+    ];
+  } else if (it.file === 'ShieldSage.html') {
+    res = [
+      ['ShieldSage.html', titles['ShieldSage.html'] || 'シールドセージ'],
+      ['Alchemist.html', stubLabels.get('Alchemist.html')?.label || 'アルケミスト'],
+    ];
+  }
+  return res;
 };
 // Each page's place for the theme's frame (src/theme/DocItem/Layout): the breadcrumb (section,
 // menu entry) and its submenu, as the original's nav.breadcrumbs and nav.subnav drew them.
@@ -698,6 +712,7 @@ const FRAME_IMAGES = [
   '/common/img/parts/_parts_ui_globalnavi_border.png', '/common/img/parts/_parts_ui_globalnavi_pankuzu_arrow.png',
   '/common/img/parts/_parts_ui_breadcrumb_prev.png', '/common/img/parts/_parts_ui_breadcrumb_next.png',
   '/common/img/parts/_parts_ui_pageTop_m@2x.png',
+  '/common/img/parts/_parts_ui_title@2x.png', '/common/img/icon/icon-sns2.png',
   '/common/img/parts/_parts_border.gif', '/common/img/parts/_deco_lightingHead2.jpg',
   '/common/img/parts/_parts_leftMenu_over.jpg', '/common/img/parts/_parts_form_select_dec.jpg',
   '/common/img/parts/_parts_form_radio_dec.jpg', '/common/img/parts/_parts_ui_btn.png',

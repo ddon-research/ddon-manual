@@ -292,6 +292,5 @@ Each missing page below has a stub page at its original slug (its title, a notic
 | target | referenced by |
 | --- | --- |
 
-## Pages not in the original menu (1)
+## Pages not in the original menu (0)
 
-- Event.html

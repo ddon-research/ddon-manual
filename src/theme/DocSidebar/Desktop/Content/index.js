@@ -9,7 +9,7 @@ import { useLocation } from '@docusaurus/router';
 
 // Scrolls the menu (not the page) so that its active entry shows, a third down from its top.
 function revealActive(root) {
-  const menu = root && root.querySelector(':scope > nav.menu');
+  const menu = root && root.querySelector(':scope > .pm-sidebar-scroll');
   if (!menu) return;
   const links = menu.querySelectorAll('.menu__link--active');
   const active = links[links.length - 1];
@@ -40,7 +40,36 @@ export default function ContentWrapper(props) {
           <SearchBox />
         </div>
       </div>
-      <Content {...props} />
+      <div className="pm-sidebar-scroll">
+        <Content {...props} />
+        <div className="pm-sidebar-sns">
+          <div className="pm-sns-head">
+            <div className="title_sns">SNSやRSSでも運営情報を配信しています</div>
+          </div>
+          <ul>
+            <li className="twitter">
+              <a
+                href="https://web.archive.org/web/*/https://twitter.com/DDO_official_JP"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="DDON official Twitter (Wayback Machine)"
+              >
+                DDON official Twitter
+              </a>
+            </li>
+            <li className="facebook">
+              <a
+                href="https://web.archive.org/web/*/https://www.facebook.com/ddo.capcom"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="DDON official facebook (Wayback Machine)"
+              >
+                DDON official facebook
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
     </div>
   );
 }

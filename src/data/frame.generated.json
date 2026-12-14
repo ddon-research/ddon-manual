@@ -588,6 +588,10 @@
       {
         "id": "WarMission",
         "label": "ウォーミッション"
+      },
+      {
+        "id": "Event",
+        "label": "グランドミッション"
       }
     ]
   },
@@ -604,6 +608,30 @@
       {
         "id": "WarMission",
         "label": "ウォーミッション"
+      },
+      {
+        "id": "Event",
+        "label": "グランドミッション"
+      }
+    ]
+  },
+  "Event": {
+    "crumbs": [
+      "冒険",
+      "イベント"
+    ],
+    "subnav": [
+      {
+        "id": "ExtremeMission",
+        "label": "エクストリームミッション"
+      },
+      {
+        "id": "WarMission",
+        "label": "ウォーミッション"
+      },
+      {
+        "id": "Event",
+        "label": "グランドミッション"
       }
     ]
   },
@@ -1212,6 +1240,38 @@
       {
         "id": "HighScepter",
         "label": "ハイセプター"
+      }
+    ]
+  },
+  "ElementArcher": {
+    "crumbs": [
+      "戦闘",
+      "ジョブ：ヒーラー"
+    ],
+    "subnav": [
+      {
+        "id": "Priest",
+        "label": "プリースト"
+      },
+      {
+        "id": "ElementArcher",
+        "label": "エレメントアーチャー"
+      }
+    ]
+  },
+  "Alchemist": {
+    "crumbs": [
+      "戦闘",
+      "ジョブ：タンク"
+    ],
+    "subnav": [
+      {
+        "id": "ShieldSage",
+        "label": "シールドセージ"
+      },
+      {
+        "id": "Alchemist",
+        "label": "アルケミスト"
       }
     ]
   },

@@ -123,17 +123,17 @@ body { background: transparent; }
   margin-right: 10px;
   border-right: 0 !important;
   background: #1b1a1a;
-  border-radius: 6px 6px 0 0;
+  border-radius: 6px;
   box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
 }
 .theme-doc-sidebar-container [class^='sidebar_'] { padding-top: 0 !important; }
 /* The left menu scrolls on its own (the user, 2026-12-13: with every section open it ran past
    the window): the viewport sticks at the window's top at most the window's height, the head
-   (plate and keyword search, whose results overflow to the right) stays, the menu scrolls. */
+   (plate and keyword search, whose results overflow to the right) stays, the menu + SNS scroll. */
 .theme-doc-sidebar-container [class^='sidebarViewport_'] { height: 100vh; max-height: 100vh; }
 .pm-sidebar { display: flex; flex-direction: column; height: 100%; min-height: 0; }
 .pm-sidebar-head { flex: none; }
-.pm-sidebar > nav.menu {
+.pm-sidebar-scroll {
   flex: 1 1 auto;
   min-height: 0;
   overflow-x: hidden;
@@ -142,10 +142,11 @@ body { background: transparent; }
   scrollbar-color: #4a463c #1b1a1a;
   scrollbar-gutter: auto;
 }
-.pm-sidebar > nav.menu::-webkit-scrollbar { width: 8px; }
-.pm-sidebar > nav.menu::-webkit-scrollbar-track { background: #1b1a1a; }
-.pm-sidebar > nav.menu::-webkit-scrollbar-thumb { background: #4a463c; border-radius: 4px; }
-.pm-sidebar > nav.menu::-webkit-scrollbar-thumb:hover { background: var(--pm-gold); }
+.pm-sidebar-scroll > nav.menu { overflow: visible; height: auto; flex: none; }
+.pm-sidebar-scroll::-webkit-scrollbar { width: 8px; }
+.pm-sidebar-scroll::-webkit-scrollbar-track { background: #1b1a1a; }
+.pm-sidebar-scroll::-webkit-scrollbar-thumb { background: #4a463c; border-radius: 4px; }
+.pm-sidebar-scroll::-webkit-scrollbar-thumb:hover { background: var(--pm-gold); }
 main[class*='docMainContainer'] > .container { padding: 0 !important; max-width: none !important; }
 main[class*='docMainContainer'] > .container > .row { margin: 0; }
 main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-width: 100% !important; }
@@ -320,6 +321,38 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
   background: url(/img/icon_pageopen.png) no-repeat 22px center;
 }
 .theme-doc-sidebar-item-link-level-3 > .menu__link:hover { color: var(--pm-gold); }
+
+/* ---- the SNS section at the bottom of the left menu (menu.html dl.end, parts.css) ------ */
+.pm-sidebar-sns { padding-bottom: 4px; border-radius: 0 0 6px 6px; }
+.pm-sns-head {
+  height: 40px;
+  padding: 10px 0;
+  box-sizing: border-box;
+  border-top: 1px solid #343334;
+  background: url(/img/common/img/parts/_parts_border.gif) repeat-x bottom left #212021;
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.4);
+}
+.pm-sns-head .title_sns {
+  height: 20px;
+  color: transparent;
+  overflow: hidden;
+  background: url(/img/common/img/parts/_parts_ui_title@2x.png) no-repeat 15px -60px;
+  background-size: 250px 120px;
+}
+.pm-sidebar-sns ul { margin: 0; padding: 10px 7px; list-style: none; }
+.pm-sidebar-sns li { width: 256px; margin: 0 0 5px; }
+.pm-sidebar-sns li:last-child { margin-bottom: 0; }
+.pm-sidebar-sns li a {
+  display: block;
+  width: 256px;
+  height: 36px;
+  text-indent: -9999px;
+  overflow: hidden;
+  background: url(/img/common/img/icon/icon-sns2.png) no-repeat 0 0;
+  background-size: 256px auto;
+}
+.pm-sidebar-sns li.facebook a { background-position: 0 -37px; }
+.pm-sidebar-sns li a:hover { opacity: 0.8; }
 
 /* ---- the content panel (manual.layout.css #manualController, style_pc.css .main) ---------- */
 .pm-panel {

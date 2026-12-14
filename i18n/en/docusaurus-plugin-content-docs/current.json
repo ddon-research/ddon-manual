@@ -98,6 +98,9 @@
   "sidebar.manual.doc.ウォーミッション": {
     "message": "War Missions"
   },
+  "sidebar.manual.doc.グランドミッション": {
+    "message": "Grand Missions"
+  },
   "sidebar.manual.category.アイテム": {
     "message": "Items"
   },
@@ -167,11 +170,17 @@
   "sidebar.manual.doc.ハイセプター": {
     "message": "High Scepter"
   },
-  "sidebar.manual.doc.ジョブ：ヒーラー": {
+  "sidebar.manual.category.ジョブ：ヒーラー": {
     "message": "Vocations: Healer"
   },
-  "sidebar.manual.doc.ジョブ：タンク": {
+  "sidebar.manual.doc.エレメントアーチャー": {
+    "message": "Element Archer"
+  },
+  "sidebar.manual.category.ジョブ：タンク": {
     "message": "Vocations: Tank"
+  },
+  "sidebar.manual.doc.アルケミスト": {
+    "message": "Alchemist"
   },
   "sidebar.manual.category.装備": {
     "message": "Equipment"
@@ -313,14 +322,5 @@
   },
   "sidebar.manual.doc.COG IDとの連携のメリット": {
     "message": "Benefits of Linking a COG ID"
-  },
-  "sidebar.manual.category.section-その他": {
-    "message": "Other"
-  },
-  "sidebar.manual.doc.アルケミスト": {
-    "message": "Alchemist"
-  },
-  "sidebar.manual.doc.エレメントアーチャー": {
-    "message": "Element Archer"
   }
 }

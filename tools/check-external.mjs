@@ -35,6 +35,8 @@ const NOT_REQUESTS = [
   // Each page's footer links to its Wayback Machine capture and capture history: links the
   // reader may follow, never fetched by the page (src/theme/DocItem/Layout/index.js).
   /^https:\/\/web\.archive\.org\/web\/(?:\d{14}|\*)\/https?:\/\/members\.dd-on\.jp(?::80)?\/manual\/(?:[\w-]+\.html)?$/,
+  // The left menu's SNS banners link to Wayback Machine archives of the official accounts.
+  /^https:\/\/web\.archive\.org\/web\/\*\/https:\/\/(?:twitter\.com\/DDO_official_JP|www\.facebook\.com\/ddo\.capcom)$/,
   /^https:\/\/docusaurus\.io\/docs\/docusaurus\.config\.js\/#baseUrl$/,
 ];
 

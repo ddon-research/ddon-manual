@@ -224,6 +224,11 @@
               "type": "doc",
               "id": "WarMission",
               "label": "ウォーミッション"
+            },
+            {
+              "type": "doc",
+              "id": "Event",
+              "label": "グランドミッション"
             }
           ]
         },
@@ -384,14 +389,36 @@
           ]
         },
         {
-          "type": "doc",
-          "id": "Priest",
-          "label": "ジョブ：ヒーラー"
+          "type": "category",
+          "label": "ジョブ：ヒーラー",
+          "link": {
+            "type": "doc",
+            "id": "Priest"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "ElementArcher",
+              "label": "エレメントアーチャー"
+            }
+          ]
         },
         {
-          "type": "doc",
-          "id": "ShieldSage",
-          "label": "ジョブ：タンク"
+          "type": "category",
+          "label": "ジョブ：タンク",
+          "link": {
+            "type": "doc",
+            "id": "ShieldSage"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "Alchemist",
+              "label": "アルケミスト"
+            }
+          ]
         },
         {
           "type": "category",
@@ -679,25 +706,6 @@
               "label": "COG IDとの連携のメリット"
             }
           ]
-        }
-      ]
-    },
-    {
-      "type": "category",
-      "label": "その他",
-      "key": "section-その他",
-      "collapsed": true,
-      "items": [
-        "Event",
-        {
-          "type": "doc",
-          "id": "Alchemist",
-          "label": "アルケミスト"
-        },
-        {
-          "type": "doc",
-          "id": "ElementArcher",
-          "label": "エレメントアーチャー"
         }
       ]
     }
