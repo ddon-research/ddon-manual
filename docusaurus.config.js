@@ -50,6 +50,14 @@ const config = {
       }),
     ],
   ],
+  headTags: [
+    {
+      tagName: 'script',
+      attributes: { type: 'text/javascript' },
+      innerHTML:
+        "(function(){try{var d=document.documentElement,p=localStorage.getItem('ddon-manual-platform'),v=localStorage.getItem('ddon-manual-device');d.setAttribute('data-platform',(p==='PS3'||p==='PS4'||p==='Windows')?p:'Windows');d.setAttribute('data-device',(v==='pad'||v==='keyboard')?v:'pad');}catch(e){}})();",
+    },
+  ],
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
@@ -60,7 +68,7 @@ const config = {
         items: [
           { type: 'html', position: 'left', value: tab('メンバーサイト', 'Members Site') },
           { type: 'html', position: 'left', value: tab('レスタニアニュース', 'Lestania News') },
-          { to: '/', label: english ? 'Play Manual' : 'プレイマニュアル', position: 'left', className: 'gnavi-tab gnavi-current', activeBaseRegex: '.*' },
+          { type: 'custom-manualPlatformDropdown', to: '/', label: english ? 'Play Manual' : 'プレイマニュアル', position: 'left', className: 'gnavi-tab gnavi-current', activeBaseRegex: '.*' },
           { type: 'html', position: 'left', value: tab('ショップ＆グッズ', 'Shop & Goods') },
           { type: 'localeDropdown', position: 'right', className: 'gnavi-tab gnavi-simple' },
           { type: 'html', position: 'right', value: '<a class="gnavi-tab gnavi-simple" href="' + (english ? 'nojs-en' : 'nojs') + '/index.html" target="_self">' + (english ? 'Simple' : 'シンプル版') + '</a>' },
