@@ -466,6 +466,13 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
 .contents h4 { --ifm-h2-font-size: inherit; }
 .markdown .contents h2 { margin: 16px 54px; font-size: 20px; line-height: 56px; }
 .markdown .contents h3 { margin: 40px 20px 12px; font-size: 16px; line-height: 40px; }
+.markdown .contents header + div > h3 { margin-top: 16px; }
+.markdown .contents .Caution > h3 { margin: -8px -8px 0 -8px; line-height: 24px; }
+.markdown .contents .Topic > h3 { margin: -8px -8px 10px -8px; line-height: 35px; }
+.markdown .contents .Caution > h3::before,
+.markdown .contents .Caution > h3::after,
+.markdown .contents .Topic > h3::before,
+.markdown .contents .Topic > h3::after { display: none; }
 .contents table { display: table; overflow: visible; border-collapse: collapse; }
 .contents table tr { background: none; border: 0; }
 .contents table th,
