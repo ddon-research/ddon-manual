@@ -242,7 +242,7 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
   color: var(--pm-text-light);
 }
 .theme-doc-sidebar-container .menu__link:hover {
-  background: url(/img/common/img/parts/_parts_leftMenu_over.jpg) no-repeat 10px 22px;
+  background: url(/img/common/img/parts/_parts_leftMenu_over.jpg) no-repeat 10px calc(100% - 2px);
   color: var(--pm-gold);
 }
 .theme-doc-sidebar-container .menu__link--active,
@@ -300,6 +300,10 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
 /* A menu entry with its own submenu: the entry links its page, the submenu opens under it. */
 .theme-doc-sidebar-item-category-level-2 > .menu__list-item-collapsible { border-radius: 0; }
 .theme-doc-sidebar-item-category-level-2 > .menu__list-item-collapsible:hover { background: none; }
+.theme-doc-sidebar-container .theme-doc-sidebar-item-category-level-2 > .menu__list-item-collapsible:not(.menu__list-item-collapsible--active):hover > .menu__link {
+  background: url(/img/common/img/parts/_parts_leftMenu_over.jpg) no-repeat 10px calc(100% - 2px) !important;
+  color: var(--pm-gold);
+}
 .theme-doc-sidebar-item-category-level-2 .menu__caret { display: none; }
 .theme-doc-sidebar-item-category-level-2 > .menu__list-item-collapsible > .menu__link--sublist-caret::after { display: none; }
 .theme-doc-sidebar-item-category-level-2 > .menu__list-item-collapsible--active { background: #323028; }
