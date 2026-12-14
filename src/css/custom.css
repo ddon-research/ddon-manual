@@ -13,8 +13,8 @@
   --ifm-color-primary-lightest: #c3bda3;
   --ifm-font-family-base: 'Hiragino Kaku Gothic ProN', Meiryo, 'Yu Gothic', sans-serif;
   --ifm-background-color: transparent;
-  --ifm-navbar-height: 62px;
-  --doc-sidebar-width: 285px !important;
+  --ifm-navbar-height: 60px;
+  --doc-sidebar-width: 270px !important;
   --pm-serif: 'Hiragino Mincho ProN', 'Yu Mincho', 'YuMincho', 'MS PMincho', serif;
   --pm-gold: #a39a72;
   --pm-text-light: #dad7d7;
@@ -28,30 +28,38 @@ html {
 body { background: transparent; }
 
 /* ---- the global navigation (parts.css ._parts_ui_globalnavi) ------------------------------ */
+.pm-header-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 1017px;
+  min-height: 88px;
+  margin: 23px auto 0;
+  background: url(/img/common/img/parts/_parts_ui_globalnavi_bg2.png) no-repeat center top;
+}
 .navbar {
   position: relative;
   background: transparent;
   box-shadow: none;
-  height: auto;
-  padding: 26px 0 0;
+  height: 60px;
+  padding: 0;
 }
 .navbar__inner {
-  max-width: 1020px;
-  height: 62px;
+  max-width: 960px;
+  height: 60px;
   margin: 0 auto;
-  padding: 0 46px 8px;
-  background: url(/img/common/img/parts/_parts_ui_globalnavi_bg.png) no-repeat center top;
+  padding: 10px 28px 0;
+  background: none;
 }
 .navbar__items { height: 100%; }
 .navbar__item { padding: 0; }
 .gnavi-tab,
 .navbar__link.gnavi-tab {
   display: block;
-  padding: 0 22px;
+  padding: 0 18px;
   font-family: var(--pm-serif);
   font-size: 15px;
   font-weight: bold;
-  line-height: 50px;
+  line-height: 46px;
   letter-spacing: 0.02em;
   color: #a8a291;
   text-shadow: 0 0 2px #000, 0 1px 1px #000;
@@ -69,25 +77,23 @@ body { background: transparent; }
   position: absolute;
   left: 18%;
   right: 18%;
-  bottom: 8px;
+  bottom: 6px;
   height: 3px;
   background: radial-gradient(ellipse at center, #e8c66e 0%, rgba(232, 198, 110, 0) 70%);
 }
 .navbar__link.gnavi-simple { font-size: 13px; color: #c9c09a; background: none; }
 .navbar__link.gnavi-simple:hover { color: #fff; text-decoration: none; }
-/* The breadcrumb row under the navigation (parts.css ._parts_ui_globalnavi pankuzu). */
+/* The breadcrumb row tucked under the global navigation bar (parts.css .pankuzu). */
 .pm-crumbs {
   box-sizing: border-box;
   width: 100%;
-  max-width: 990px;
-  margin: -14px auto 0;
-  /* The original's .pankuzu: a 20 px line of 12 px text under the tab bar, whose bottom edge
-     (the 14 px this row tucks under) would clip a row with less top padding. */
-  padding: 20px 40px 8px;
+  max-width: 930px;
+  margin: 0 auto;
+  padding: 3px 28px 5px;
   line-height: 20px;
-  background: linear-gradient(#161514, #262421);
-  border-radius: 0 0 4px 4px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
   font-size: 12px;
   position: relative;
 }
@@ -105,9 +111,9 @@ body { background: transparent; }
 .pm-crumbs a { color: var(--pm-gold); }
 .pm-crumbs li:only-child span { color: var(--pm-gold); }
 
-/* ---- the column of about 1000 px ------------------------------------------------------- */
+/* ---- the column of 960 px (common.css #contents: 270px + 10px + 680px) ----------------- */
 .main-wrapper {
-  max-width: 1010px;
+  max-width: 960px;
   width: 100%;
   margin: 12px auto 0;
 }
@@ -151,7 +157,7 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
   border-top: 1px solid #343334;
   border-radius: 6px 6px 0 0;
 }
-.pm-sidebar-head .leftClm_head { display: block; margin: 0 0 0 14px; }
+.pm-sidebar-head .leftClm_head { display: block; max-width: calc(100% - 16px); height: auto; margin: 0 auto; }
 .pm-sidebar-head .cat_head_border {
   height: 2px;
   margin: 5px 0 12px;
@@ -583,21 +589,21 @@ html[data-device='keyboard'] .FLT_PAD {
 html:not([data-platform]) .contents h2 .FLT_PS3::after,
 html:not([data-platform]) .contents h2 .FLT_PS4::after,
 html:not([data-platform]) .pm-subnav .FLT_PS3::after,
-html:not([data-platform]) .pm-subnav .FLT_PS4::after { content: ' / '; }
+html:not([data-platform]) .pm-subnav .FLT_PS4::after,
+html:not([data-platform]) .pm-crumbs .FLT_PS3::after,
+html:not([data-platform]) .pm-crumbs .FLT_PS4::after { content: ' / '; }
 
 .missing-img { display: inline-block; color: #888; font-size: 90%; border: 1px dashed #bbb; padding: 0 0.3em; }
 .missing-link { text-decoration: underline dotted; color: #888; }
 
-/* ---- the site's footer ---------------------------------------------------------------- */
-.footer { background: rgba(10, 10, 10, 0.92); }
-
 /* ---- narrow widths: no backdrop, the menu folds into the drawer as Docusaurus does --------- */
 @media (max-width: 996px) {
   html { background: #e8e4da; }
-  .navbar { padding: 0; background: #1b1a1a; }
+  .pm-header-wrap { max-width: none; min-height: 0; margin-top: 0; background: none; }
+  .navbar { height: auto; padding: 0; background: #1b1a1a; }
   .navbar__inner { height: auto; padding: 0 12px; background: none; }
   .navbar__items > .navbar__item:not(.navbar__toggle):not(.navbar__brand) { display: none; }
-  .pm-crumbs { margin: 0; border-radius: 0; padding: 4px 16px 6px; }
+  .pm-crumbs { max-width: none; margin: 0; border-radius: 0; padding: 4px 16px 6px; background: linear-gradient(#161514, #262421); }
   .main-wrapper { margin-top: 0; }
   .pm-panel { border-radius: 0; padding: 0; }
   .pm-panel-title { margin: 0; border-radius: 0; }

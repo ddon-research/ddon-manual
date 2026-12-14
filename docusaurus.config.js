@@ -13,7 +13,7 @@ const tab = (ja, en) => `<span class="gnavi-tab">${english ? en : ja}</span>`;
 const config = {
   title: english ? "Dragon's Dogma Online Play Manual" : 'ドラゴンズドグマ オンライン プレイマニュアル',
   tagline: "Dragon's Dogma Online play manual (preserved)",
-  favicon: 'img/apple-touch-icon.png',
+  favicon: 'favicon.ico',
   url: 'https://ddon-research.github.io',
   baseUrl,
   organizationName: 'ddon-research',
@@ -65,11 +65,6 @@ const config = {
           { type: 'localeDropdown', position: 'right', className: 'gnavi-tab gnavi-simple' },
           { type: 'html', position: 'right', value: '<a class="gnavi-tab gnavi-simple" href="' + (english ? 'nojs-en' : 'nojs') + '/index.html" target="_self">' + (english ? 'Simple' : 'シンプル版') + '</a>' },
         ],
-      },
-      footer: {
-        style: 'dark',
-        copyright:
-          '©CAPCOM CO., LTD. ALL RIGHTS RESERVED. The manual is Capcom\'s, kept for preservation; the site\'s code is MIT.',
       },
       prism: { theme: prismThemes.github },
     }),

@@ -694,6 +694,7 @@ const FRAME_IMAGES = [
   'img/icon_page.png', 'img/icon_pageopen.png', 'img/bg_main.jpg', 'img/bg_breadcrumbs.jpg',
   'img/header_title.png', 'img/footer_logo.gif', 'img/btn_next.png', 'img/btn_prev.png',
   '/common/img/bg/common.jpg', '/common/img/parts/_parts_ui_globalnavi_bg.png',
+  '/common/img/parts/_parts_ui_globalnavi_bg2.png',
   '/common/img/parts/_parts_ui_globalnavi_border.png', '/common/img/parts/_parts_ui_globalnavi_pankuzu_arrow.png',
   '/common/img/parts/_parts_ui_breadcrumb_prev.png', '/common/img/parts/_parts_ui_breadcrumb_next.png',
   '/common/img/parts/_parts_ui_pageTop_m@2x.png',
@@ -708,6 +709,7 @@ for (const f of FRAME_IMAGES) {
   if (!r || r.missing) throw new Error(`frame image not in the archive: ${f}`);
   copyImage(r);
 }
+fs.copyFileSync(path.join(root, 'archive', 'favicon.ico'), path.join(root, 'static', 'favicon.ico'));
 
 // ---- the no-JavaScript fallback: plain HTML, relative links, one stylesheet ----------------
 // With CTX set (the English copy, static/nojs-en) each run of inline nodes is translated as on the

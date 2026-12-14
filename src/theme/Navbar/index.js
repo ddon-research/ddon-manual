@@ -7,6 +7,15 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import { useLocation } from '@docusaurus/router';
 import { useLocale } from '@site/src/components/locale';
 
+function CrumbLabel({ text }) {
+  if (!/^PS3=.+&PS4=.+&Windows=.+$/.test(text || '')) return text;
+  return text.split('&').map((p) => {
+    const i = p.indexOf('=');
+    const plat = p.slice(0, i);
+    return <span key={plat} className={`FLT_${plat}`}>{p.slice(i + 1)}</span>;
+  });
+}
+
 function Crumbs() {
   const base = useBaseUrl('/');
   const { pathname } = useLocation();
@@ -21,7 +30,7 @@ function Crumbs() {
         <li>{trail.length ? <Link to="/">{words.manual}</Link> : <span>{words.manual}</span>}</li>
         {trail.map((t, i) => (
           <li key={i}>
-            <span>{t}</span>
+            <span><CrumbLabel text={t} /></span>
           </li>
         ))}
       </ol>
@@ -31,9 +40,9 @@ function Crumbs() {
 
 export default function NavbarWrapper(props) {
   return (
-    <>
+    <div className="pm-header-wrap">
       <Navbar {...props} />
       <Crumbs />
-    </>
+    </div>
   );
 }
