@@ -50,8 +50,7 @@ Everything outside `archive/` is the port, made from the archive by `tools/port.
 - `MISSING.md`: what the archive never captured (images, pages) and the pages the menu lacks;
 - stub pages (`docs/<page>.mdx` for each missing page): the page's title from the menu, the
   submenu or the link that names it, its place in the sidebar, a notice, a marked place for a
-  recovered original (`recovered/<page>.mdx`, empty so far), what the community wikis kept
-  (`community/<locale>/<page>.mdx`, marked as theirs) and the pages that link it;
+  recovered original (`recovered/<page>.mdx`, empty so far), and the pages that link it;
 - each page's dates in its footer: the Wayback capture it came from (`archive/SOURCES.tsv`) and
   the dates the top page's update history names it on (`src/data/dates.generated.json`).
 

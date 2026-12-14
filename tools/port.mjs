@@ -587,8 +587,7 @@ if (report.notInMenu.length || others.length) {
 
 // ---- the stubs ------------------------------------------------------------------------------
 // Each stub: its title, a notice, a marked place for content found later (recovered/<id>.mdx,
-// Capcom's text), the community wikis' text where they have it (community/<locale>/<id>.mdx,
-// never presented as Capcom's), and the pages that link it.
+// Capcom's text), and the pages that link it.
 const STUB_TEXT = {
   ja: {
     notice: 'このページはWayback Machineに一度も保存されておらず、原文は失われています。',
@@ -609,7 +608,6 @@ for (const stub of [...STUBS].sort()) {
     const title = tr(stubLabels.get(stub).label);
     const links = linkedFrom(stub).map((f) => `<li><Link to=${JSON.stringify(slugOf(f))}>${text(tr(titles[f]))}</Link></li>`);
     CTX = null;
-    const community = optional(path.join(root, 'community', locale, id + '.mdx')) || (locale === 'en' ? optional(path.join(root, 'community', 'ja', id + '.mdx')) : '');
     const body = [
       `<h2>${text(title)}</h2>`,
       `<div className="stub-notice"><p>${text(t.notice)}</p></div>`,
@@ -617,7 +615,6 @@ for (const stub of [...STUBS].sort()) {
       `<div className="stub-recovered" data-page=${JSON.stringify(stub)}>`,
       optional(path.join(root, 'recovered', id + '.mdx')),
       '</div>',
-      community,
       `<h3>${text(t.linked)}</h3>`,
       `<ul>${links.join('')}</ul>`,
     ].filter(Boolean).join('\n');
