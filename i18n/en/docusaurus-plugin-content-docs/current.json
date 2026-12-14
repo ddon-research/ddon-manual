@@ -149,14 +149,17 @@
   "sidebar.manual.category.section-戦闘": {
     "message": "Combat"
   },
-  "sidebar.manual.category.ジョブ": {
+  "sidebar.manual.doc.ジョブ": {
     "message": "Vocations"
-  },
-  "sidebar.manual.doc.ハンター": {
-    "message": "Hunter"
   },
   "sidebar.manual.category.ジョブ：アタッカー": {
     "message": "Vocations: Attacker"
+  },
+  "sidebar.manual.doc.ファイター": {
+    "message": "Fighter"
+  },
+  "sidebar.manual.doc.ハンター": {
+    "message": "Hunter"
   },
   "sidebar.manual.doc.ソーサラー": {
     "message": "Sorcerer"
@@ -173,11 +176,17 @@
   "sidebar.manual.category.ジョブ：ヒーラー": {
     "message": "Vocations: Healer"
   },
+  "sidebar.manual.doc.プリースト": {
+    "message": "Priest"
+  },
   "sidebar.manual.doc.エレメントアーチャー": {
     "message": "Element Archer"
   },
   "sidebar.manual.category.ジョブ：タンク": {
     "message": "Vocations: Tank"
+  },
+  "sidebar.manual.doc.シールドセージ": {
+    "message": "Shield Sage"
   },
   "sidebar.manual.doc.アルケミスト": {
     "message": "Alchemist"

@@ -34,17 +34,21 @@ export default function PlatformSelect() {
   const [platform, setPlatform] = useStored('ddon-manual-platform', 'Windows');
   const [device, setDevice] = useStored('ddon-manual-device', 'pad');
   const icons = { pad: useBaseUrl(DEVICES[0][2]), keyboard: useBaseUrl(DEVICES[1][2]) };
+  const platformLabel = PLATFORMS.find(([v]) => v === platform)?.[1] || platform;
   return (
     <div className="platform-select">
       <label className="select-platform">
         <span>{words.platform}</span>
-        <select value={platform} onChange={(e) => setPlatform(e.target.value)}>
-          {PLATFORMS.map(([v, l]) => (
-            <option key={v} value={v}>
-              {l}
-            </option>
-          ))}
-        </select>
+        <span className="select-wrap">
+          <span className="select-label">{platformLabel}</span>
+          <select value={platform} onChange={(e) => setPlatform(e.target.value)}>
+            {PLATFORMS.map(([v, l]) => (
+              <option key={v} value={v}>
+                {l}
+              </option>
+            ))}
+          </select>
+        </span>
       </label>
       <div className="select-device">
         <span>{words.device}</span>

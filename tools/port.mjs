@@ -486,7 +486,9 @@ for (const file of pages) {
 const placed = new Set(['index.html', ...seen]);
 // The submenu a menu entry heads: its page's own, or for a page the archive lacks, the submenu of
 // the pages that name it first.
+const JOB_GROUPS = new Set(['Fighter.html', 'Priest.html', 'ShieldSage.html']);
 const groupHeadedBy = (it) => {
+  if (it.file === 'Job.html') return [['Job.html', titles['Job.html'] || 'ジョブとは？']];
   const cands = pages.filter((f) => groups[f]?.[0]?.[0] === it.file).map((f) => groups[f]);
   if (!it.missing && groups[it.file]?.length) cands.unshift(groups[it.file]);
   cands.sort((a, b) => b.length - a.length);
@@ -513,7 +515,8 @@ const entry = (it, cat) => {
   const group = groupHeadedBy(it);
   const subnav = (group.length ? group : [[it.file, it.label]]).map(([f, label]) =>
     pageExists(f) ? { id: f.replace(/\.html$/, ''), label } : { page: f, label });
-  for (const s of subnav) if (s.id && !frame[s.id]) frame[s.id] = { crumbs: [cat.label, it.label], subnav };
+  const crumbLinks = [cat.items[0].file.replace(/\.html$/, ''), it.file.replace(/\.html$/, '')];
+  for (const s of subnav) if (s.id && !frame[s.id]) frame[s.id] = { crumbs: [cat.label, it.label], crumbLinks, subnav };
   if (it.missing) {
     // A stub heading its submenu: the stub is the category's page.
     const stubId = it.file.replace(/\.html$/, '');
@@ -526,16 +529,17 @@ const entry = (it, cat) => {
     if (!items.length) return { type: 'doc', id: stubId, label: it.label };
     return { type: 'category', label: it.label, link: { type: 'doc', id: stubId }, collapsed: true, items };
   }
-  const g = group.filter(([f]) => f !== it.file);
+  const includeSelf = JOB_GROUPS.has(it.file);
+  const g = includeSelf ? group : group.filter(([f]) => f !== it.file);
   const cls = it.platforms.length ? { className: it.platforms.join(' ') } : {};
   const id = it.file.replace(/\.html$/, '');
   if (!g.length) return { type: 'doc', id, label: it.label, ...cls };
   const items = [];
   for (const [f, label] of g) {
     if (!pageExists(f)) { note(report.missingPages, f, it.file + ' (submenu)'); continue; }
-    if (placed.has(f)) continue;
+    if (f !== it.file && placed.has(f)) continue;
     placed.add(f);
-    items.push({ type: 'doc', id: f.replace(/\.html$/, ''), label });
+    items.push({ type: 'doc', id: f.replace(/\.html$/, ''), label: f === it.file ? titles[f] || label : label });
   }
   if (!items.length) return { type: 'doc', id, label: it.label, ...cls };
   return { type: 'category', label: it.label, link: { type: 'doc', id }, collapsed: true, items, ...cls };
@@ -675,7 +679,7 @@ const labelEnFrame = (ja) => {
 };
 const frameEn = {};
 for (const [id, f] of Object.entries(frame)) {
-  frameEn[id] = { crumbs: f.crumbs.map(labelEn), subnav: f.subnav.map((s) => ({ ...s, label: labelEnFrame(s.label) })) };
+  frameEn[id] = { crumbs: f.crumbs.map(labelEn), crumbLinks: f.crumbLinks, subnav: f.subnav.map((s) => ({ ...s, label: labelEnFrame(s.label) })) };
 }
 fs.writeFileSync(path.join(i18nDir, 'docusaurus-plugin-content-docs', 'current.json'), JSON.stringify(sidebarJson, null, 2) + '\n');
 // The new segments of each page, for the translator: i18n/en/source/<page>.tsv (key, Japanese).

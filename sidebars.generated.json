@@ -342,20 +342,9 @@
       "className": "section title_combat",
       "items": [
         {
-          "type": "category",
-          "label": "ジョブ",
-          "link": {
-            "type": "doc",
-            "id": "Job"
-          },
-          "collapsed": true,
-          "items": [
-            {
-              "type": "doc",
-              "id": "Hunter",
-              "label": "ハンター"
-            }
-          ]
+          "type": "doc",
+          "id": "Job",
+          "label": "ジョブ"
         },
         {
           "type": "category",
@@ -366,6 +355,16 @@
           },
           "collapsed": true,
           "items": [
+            {
+              "type": "doc",
+              "id": "Fighter",
+              "label": "ファイター"
+            },
+            {
+              "type": "doc",
+              "id": "Hunter",
+              "label": "ハンター"
+            },
             {
               "type": "doc",
               "id": "Sorcerer",
@@ -399,6 +398,11 @@
           "items": [
             {
               "type": "doc",
+              "id": "Priest",
+              "label": "プリースト"
+            },
+            {
+              "type": "doc",
               "id": "ElementArcher",
               "label": "エレメントアーチャー"
             }
@@ -413,6 +417,11 @@
           },
           "collapsed": true,
           "items": [
+            {
+              "type": "doc",
+              "id": "ShieldSage",
+              "label": "シールドセージ"
+            },
             {
               "type": "doc",
               "id": "Alchemist",

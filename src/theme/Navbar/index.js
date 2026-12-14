@@ -23,16 +23,32 @@ function Crumbs() {
   const id = pathname.startsWith(base) ? pathname.slice(base.length).replace(/\/$/, '') : '';
   const frame = frames[id];
   const page = frame?.subnav.find((e) => e.id === id);
-  const trail = frame ? [frame.crumbs[0], frame.crumbs[1], page?.label].filter(Boolean) : [];
+  const trail = [];
+  if (frame) {
+    trail.push({ text: frame.crumbs[0], id: frame.crumbLinks?.[0] });
+    trail.push({ text: frame.crumbs[1], id: frame.crumbLinks?.[1] });
+    if (page?.label && page.label !== frame.crumbs[1]) trail.push({ text: page.label });
+  }
   return (
     <div className="pm-crumbs">
       <ol>
         <li>{trail.length ? <Link to="/">{words.manual}</Link> : <span>{words.manual}</span>}</li>
-        {trail.map((t, i) => (
-          <li key={i}>
-            <span><CrumbLabel text={t} /></span>
-          </li>
-        ))}
+        {trail.map((t, i) => {
+          const isLast = i === trail.length - 1;
+          return (
+            <li key={i}>
+              {!isLast && t.id ? (
+                <Link to={`/${t.id}`}>
+                  <CrumbLabel text={t.text} />
+                </Link>
+              ) : (
+                <span>
+                  <CrumbLabel text={t.text} />
+                </span>
+              )}
+            </li>
+          );
+        })}
       </ol>
     </div>
   );

@@ -1,7 +1,6 @@
 // The original manual's content panel (archive/manual/css/style_pc.css .main and
 // manual.layout.css #manualController): the "Play Manual" header bar with the platform and
-// device switches, then the parchment with the header strip, the breadcrumb, the page's
-// submenu, the page, and the footer with the submenu's PREV/NEXT buttons.
+// device switches, then the parchment page and the footer with PREV/NEXT buttons.
 import React from 'react';
 import Link from '@docusaurus/Link';
 import { useDoc } from '@docusaurus/plugin-content-docs/client';
@@ -51,26 +50,10 @@ function PageDates({ id }) {
   );
 }
 
-function parsePlatformLabel(text) {
-  if (!/^PS3=.+&PS4=.+&Windows=.+$/.test(text || '')) return null;
-  return text.split('&').map((p) => { const i = p.indexOf('='); return [p.slice(0, i), p.slice(i + 1)]; });
-}
-
-function PlatformLabel({ text }) {
-  const pt = parsePlatformLabel(text);
-  if (!pt) return text;
-  return pt.map(([plat, val]) => <span key={plat} className={`FLT_${plat}`}>{val}</span>);
-}
-
 function plainLabel(text) {
-  const pt = parsePlatformLabel(text);
-  return pt ? pt.find(([p]) => p === 'Windows')[1] : text;
-}
-
-function SubnavEntry({ entry, current }) {
-  if (!entry.id) return <span className="missing-link" title={entry.page}><PlatformLabel text={entry.label} /></span>;
-  if (current) return <Link to={`/${entry.id}`} aria-current="page"><PlatformLabel text={entry.label} /></Link>;
-  return <Link to={`/${entry.id}`}><PlatformLabel text={entry.label} /></Link>;
+  if (!/^PS3=.+&PS4=.+&Windows=.+$/.test(text || '')) return text;
+  const pt = text.split('&').map((p) => { const i = p.indexOf('='); return [p.slice(0, i), p.slice(i + 1)]; });
+  return pt.find(([p]) => p === 'Windows')[1];
 }
 
 export default function DocItemLayout({ children }) {
@@ -99,27 +82,6 @@ export default function DocItemLayout({ children }) {
         </div>
         <div className="pm-main">
           <ContentVisibility metadata={metadata} />
-          {frame && (
-            <>
-              <header className="pm-strip">
-                <p>DRAGON'S DOGMA ONLINE {locale === 'ja' ? words.title : 'PLAY MANUAL'}</p>
-              </header>
-              <nav className="pm-breadcrumbs">
-                <p>
-                  {frame.crumbs[0]} &gt; <span className="current">{frame.crumbs[1]}</span>
-                </p>
-              </nav>
-              <nav className="pm-subnav">
-                <ul>
-                  {frame.subnav.map((e) => (
-                    <li key={e.id || e.page} className={e.id === metadata.id ? 'current' : undefined}>
-                      <SubnavEntry entry={e} current={e.id === metadata.id} />
-                    </li>
-                  ))}
-                </ul>
-              </nav>
-            </>
-          )}
           <article>
             <DocItemContent>{children}</DocItemContent>
           </article>
