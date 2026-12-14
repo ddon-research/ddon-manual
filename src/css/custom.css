@@ -562,8 +562,8 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
   line-break: strict;
 }
 .contents table th { font-weight: normal; }
-/* Fix Infima dl/dt/dd defaults and box-sizing against contents_pc.css div.table rules. */
-.contents div.table dl {
+/* Fix Infima dl/dt/dd defaults and out-rank contents.generated.css (loaded after custom.css). */
+.markdown .contents div.table dl {
   display: flex;
   align-items: stretch;
   margin: 0;
@@ -572,8 +572,8 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
   border-top: 1px solid #333;
   word-break: normal;
 }
-.contents div.table dl:first-child { border-top: none; }
-.contents div.table dl dt {
+.markdown .contents div.table dl:first-child { border-top: none; }
+.markdown .contents div.table dl dt {
   float: none;
   flex: 0 0 20%;
   width: auto;
@@ -584,7 +584,7 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
   font-weight: normal;
   box-sizing: border-box;
 }
-.contents div.table dl dd {
+.markdown .contents div.table dl dd {
   flex: 1 1 auto;
   min-width: 0;
   margin: 0;
@@ -593,17 +593,17 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
   border-left: none;
   box-sizing: border-box;
 }
-.contents div.table.t100 dl dt { flex-basis: 100px; }
-.contents div.table.t150 dl dt { flex-basis: 150px; }
-.contents div.table.t200 dl dt { flex-basis: 200px; }
-.contents div.table.t240 dl dt { flex-basis: 240px; }
-.contents div.table.t100 dl dd,
-.contents div.table.t150 dl dd,
-.contents div.table.t200 dl dd,
-.contents div.table.t240 dl dd { margin-left: 0; }
-.contents div.table dl dd p,
-.contents div.table dl dd ul,
-.contents div.table dl dd ol { margin-bottom: 0; }
+.markdown .contents div.table.t100 dl dt { flex-basis: 100px; width: 100px; }
+.markdown .contents div.table.t150 dl dt { flex-basis: 150px; width: 150px; }
+.markdown .contents div.table.t200 dl dt { flex-basis: 200px; width: 200px; }
+.markdown .contents div.table.t240 dl dt { flex-basis: 240px; width: 240px; }
+.markdown .contents div.table.t100 dl dd,
+.markdown .contents div.table.t150 dl dd,
+.markdown .contents div.table.t200 dl dd,
+.markdown .contents div.table.t240 dl dd { margin-left: 0; }
+.markdown .contents div.table dl dd p,
+.markdown .contents div.table dl dd ul,
+.markdown .contents div.table dl dd ol { margin-bottom: 0; }
 /* The site shows the PC copy, as the original did on PC: not the phone (SET_sp) or in-game
    (SET_nf) blocks, which the in-game HTML copy keeps. */
 .contents .SET_sp,
@@ -656,12 +656,12 @@ html:not([data-platform]) .pm-crumbs .FLT_PS4::after { content: ' / '; }
 @media (max-width: 700px) {
   .markdown .contents h2 { margin: 16px 28px; white-space: normal; line-height: 1.4; padding: 15px 0; }
   .contents { padding: 15px 16px; }
-  .contents div.table dl { flex-direction: column; }
-  .contents div.table dl dt,
-  .contents div.table.t100 dl dt,
-  .contents div.table.t150 dl dt,
-  .contents div.table.t200 dl dt,
-  .contents div.table.t240 dl dt { flex-basis: auto; border-right: 0; border-bottom: 1px solid #333; }
+  .markdown .contents div.table dl { flex-direction: column; }
+  .markdown .contents div.table dl dt,
+  .markdown .contents div.table.t100 dl dt,
+  .markdown .contents div.table.t150 dl dt,
+  .markdown .contents div.table.t200 dl dt,
+  .markdown .contents div.table.t240 dl dt { flex-basis: auto; width: auto; border-right: 0; border-bottom: 1px solid #333; }
 }
 .contents .stub-notice { margin: 12px 0; padding: 10px 14px; border: 1px solid #b49a6a; background: #f6efdc; }
 .contents .stub-recovered:empty { display: none; }
