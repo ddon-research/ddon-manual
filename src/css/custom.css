@@ -56,9 +56,9 @@ body { background: transparent; }
 .gnavi-tab,
 .navbar__link.gnavi-tab {
   display: block;
-  padding: 0 13px;
+  padding: 0 11px;
   font-family: var(--pm-serif);
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: bold;
   line-height: 46px;
   letter-spacing: 0.02em;
@@ -67,6 +67,7 @@ body { background: transparent; }
   background: url(/img/common/img/parts/_parts_ui_globalnavi_border.png) no-repeat right center;
   white-space: nowrap;
 }
+.gnavi-tab svg[class*="iconExternalLink"] { display: none; }
 .navbar__link.gnavi-current,
 .navbar__link.gnavi-current:hover,
 .pm-gnavi-manual.is-open > .navbar__link.gnavi-current {

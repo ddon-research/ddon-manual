@@ -6,6 +6,7 @@ import CrossSiteDropdown from '@site/src/theme/NavbarItem/CrossSiteDropdown';
 export default {
   ...ComponentTypes,
   'custom-membersDropdown': (props) => <CrossSiteDropdown site="members" {...props} />,
+  'custom-newsDropdown': (props) => <CrossSiteDropdown site="news" {...props} />,
   'custom-manualPlatformDropdown': ManualPlatformDropdown,
   'custom-shopDropdown': (props) => <CrossSiteDropdown site="shop" {...props} />,
   'custom-startingDropdown': (props) => <CrossSiteDropdown site="starting" {...props} />,

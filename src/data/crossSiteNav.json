@@ -380,5 +380,42 @@
       "ja": "公認ネットカフェ",
       "en": "Certified Net Cafe"
     }
+  ],
+  "news": [
+    {
+      "to": "/",
+      "ja": "トップ",
+      "en": "Top"
+    },
+    {
+      "to": "/ss/gallery",
+      "ja": "スクリーンショットギャラリー",
+      "en": "Screenshot Gallery"
+    },
+    {
+      "to": "/item/weapon/handsword",
+      "ja": "武器",
+      "en": "Weapons"
+    },
+    {
+      "to": "/item/armor/head",
+      "ja": "防具",
+      "en": "Armor"
+    },
+    {
+      "to": "/item/material/ore",
+      "ja": "素材",
+      "en": "Materials"
+    },
+    {
+      "to": "/item/useitem",
+      "ja": "使用アイテム",
+      "en": "Usable Items"
+    },
+    {
+      "to": "/quest/list",
+      "ja": "ワールドクエスト",
+      "en": "World Quests"
+    }
   ]
 }
