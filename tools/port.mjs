@@ -746,6 +746,17 @@ function html(n, page, override) {
   const tag = n.tagName;
   if (!tag) return htmlChildren(n, page);
   if (tag === 'script' || tag === 'noscript') return '';
+  // The archive bundles desktop, phone and NetFront variants in the same page.
+  // Omit unavailable QR artwork and instructions for the hosted search service.
+  if (page === 'index.html') {
+    if (hasClass(n, 'SET_pc_sp') || hasClass(n, 'SET_pc') || hasClass(n, 'SET_sp')) return '';
+    if (hasClass(n, 'QR') || tag === 'style') return '';
+    if (tag === 'div' && n.childNodes.some(c =>
+      c.tagName === 'h4' && ['キーワード検索', 'デバイス選択'].includes(textOf(c)))) return '';
+    if (tag === 'img' && attr(n, 'alt') === 'メニュー') {
+      return `<a href="menu.html">${CTX ? 'Menu' : 'メニュー'}</a>`;
+    }
+  }
   const kids = override || (() => htmlChildren(n, page));
   const value = (a) => (CTX && TRANSLATED_ATTRS.has(a.name) && JA.test(a.value) ? translateLabel(a.value) : a.value);
   const at = (skip = []) => (n.attrs || []).filter((a) => !skip.includes(a.name) && !a.name.startsWith('on'))
@@ -786,13 +797,31 @@ const NOJS = {
 };
 for (const locale of english.untranslated.length ? ['ja'] : ['ja', 'en']) {
   const t = NOJS[locale];
-  const navList = ['<ul class="nav">', `<li><a href="index.html">${t.top}</a></li>`];
-  for (const c of menu) {
-    navList.push(`<li>${t.label(c.label)}<ul>`);
-    for (const it of c.items) if (!it.missing && archived(it.file)) navList.push(`<li><a href="${it.file}">${t.label(it.label)}</a></li>`);
-    navList.push('</ul></li>');
-  }
-  navList.push('</ul>');
+  const menuLabel = locale === 'ja' ? 'メニュー' : 'Menu';
+  const bar = `<div class="top"><a href="menu.html">${menuLabel}</a> <a href="index.html">${t.top}</a></div>`;
+  // Use the full sidebar so a missing parent page does not hide recovered children.
+  const groups = sidebar.filter(c => c.items).map(c => {
+    const items = new Map();
+    for (const it of c.items) {
+      for (const link of [it.link || it, ...(it.items || [])]) {
+        const file = link.id + '.html';
+        if (archived(file)) items.set(file, t.label(link.label || it.label));
+      }
+    }
+    return { label: t.label(c.label), items };
+  }).filter(c => c.items.size);
+  const links = groups.map((c, i) => `<a href="#group${i}">${c.label} ▼</a>`).join('\n');
+  const sections = groups.map((c, i) => `<h2 id="group${i}">${c.label}</h2>
+${Array.from(c.items, ([file, label]) => `<a href="${file}">${escHtml(label)}</a>`).join('\n')}
+<a href="#menu">▲ ${menuLabel}</a>`).join('\n');
+  fs.writeFileSync(path.join(t.dir, 'menu.html'), `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="${t.lang}"><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>${menuLabel}</title><link rel="stylesheet" href="manual.css"></head>
+<body class="nav"><a id="menu" href="index.html">${t.top}</a>
+${links}
+${sections}
+</body></html>
+`);
   for (const file of pages) {
     CTX = locale === 'en' ? { page: file === 'index.html' ? 'index' : file.replace(/\.html$/, ''), missing: 0 } : null;
     const body = bodies[file].nodes.map((n) => html(n, file)).join('');
@@ -800,10 +829,16 @@ for (const locale of english.untranslated.length ? ['ja'] : ['ja', 'en']) {
     if (CTX?.missing) throw new Error(`nojs-en: ${file} has ${CTX.missing} untranslated segments`);
     CTX = null;
     const id = file === 'index.html' ? 'index' : file.replace(/\.html$/, '');
+    const section = (locale === 'en' ? frameEn : frame)[id];
+    const heading = section ? section.crumbs.join(' › ') : t.manual;
+    const related = section?.subnav.filter(s => s.id && archived(s.id + '.html')) || [];
+    const topics = related.length > 1 ? `<div class="topics">${related.map(s =>
+      s.id === id ? `<strong>${escHtml(title)}</strong>` : `<a href="${s.id}.html">${escHtml(t.title(s.id + '.html'))}</a>`
+    ).join(' · ')}</div>` : '';
     const d = dates[id];
     const hist = `https://web.archive.org/web/*/https://members.dd-on.jp/manual/${file === 'index.html' ? '' : file}`;
     const archLink = d?.url
-      ? ` | <a href="${d.url}">${t.lang === 'ja' ? `Wayback Machine (${d.captured})` : `Wayback (${d.captured})`}</a> (<a href="${hist}">${t.lang === 'ja' ? '保存履歴' : 'all captures'}</a>)`
+      ? `<a href="${d.url}">${t.lang === 'ja' ? `Wayback Machine (${d.captured})` : `Wayback (${d.captured})`}</a> (<a href="${hist}">${t.lang === 'ja' ? '保存履歴' : 'all captures'}</a>)`
       : '';
     const page = `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html lang="${t.lang}">
@@ -812,14 +847,16 @@ for (const locale of english.untranslated.length ? ['ja'] : ['ja', 'en']) {
 <title>${title}${t.lang === "ja" ? "｜" : " | "}${t.manual}</title>
 <link rel="stylesheet" href="manual.css">
 </head>
-<body bgcolor="#ffffff" text="#000000"><table width="740" border="0" cellpadding="0" cellspacing="0"><tr><td>
-<div class="top"><a href="index.html">${t.manual}</a></div>
+<body bgcolor="#ffffff" text="#000000">
+${bar}
+<div class="heading">${escHtml(heading)}</div>
+${topics}
 ${file === 'index.html' ? t.note : ''}<div class="contents">
 ${body}
 </div>
-${file === 'index.html' ? navList.join('\n') : ''}
-<p class="foot"><a href="index.html">${t.top}</a>${archLink}</p>
-</td></tr></table></body>
+${bar}
+<p class="foot">${archLink}</p>
+</body>
 </html>
 `;
     fs.writeFileSync(path.join(t.dir, file), page);

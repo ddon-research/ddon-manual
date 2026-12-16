@@ -10,9 +10,13 @@ export default function CrossSiteDropdown({ type: _type, site, isCurrent = false
   const locale = i18n?.currentLocale === 'en' ? 'en' : 'ja';
   const labelOf = (item) => (locale === 'en' ? item.en : item.ja);
   const baseHref = (props.href || '').replace(/\/+$/, '');
+  // The download server mounts sibling sites outside this Docusaurus router.
+  const tab = baseHref.startsWith('/web/')
+    ? <a className={props.mobile ? 'menu__link' : 'navbar__item navbar__link gnavi-tab'} href={props.href}>{props.label}</a>
+    : <DefaultNavbarItem {...props} />;
 
   if (props.mobile) {
-    return <DefaultNavbarItem {...props} />;
+    return tab;
   }
 
   const renderLink = (item) => {
@@ -83,7 +87,7 @@ export default function CrossSiteDropdown({ type: _type, site, isCurrent = false
       onMouseEnter={() => setOpen(true)}
       onMouseLeave={() => setOpen(false)}
     >
-      <DefaultNavbarItem {...props} />
+      {tab}
       <ul className="pm-gnavi-shop-menu">{menuBody}</ul>
     </div>
   );

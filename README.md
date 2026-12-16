@@ -107,9 +107,20 @@ manual workflow dispatch (Settings > Pages > Source "GitHub Actions").
 
 ## The game server
 
-ddon-s2-server's `[web] manual` serves a local folder under `/web/manual/` (point it at this
-repository's `build-server/`, or at `build-server/nojs` for the no-JavaScript copy, `build-server/nojs-en` for its English) or
-redirects there to a URL such as the GitHub Pages site.
+Run `npm run port` after changing the generator or compact CSS, then `npm run build:server`.
+In the active server data directory, set these keys in the existing `entry.toml` section.
+
+```toml
+[web]
+manual = "D:/ddon-manual/build-server"
+manual_page = "nojs/index.html"
+```
+
+Keep the parent folder mounted so both languages can resolve `../img/`. For English
+use `nojs-en/index.html`. The 480 × 500 client pane opens a script-free article with
+Menu and Top links at both ends. The menu uses section anchors and includes the
+recovered subtopics. Missing archive pages are omitted. Test Menu → Basics →
+Starting the Game and follow the character creation link before returning to Top.
 
 ## Licence
 

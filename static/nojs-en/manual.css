@@ -508,14 +508,24 @@ p.pagenation {
 #input1 .submit{padding:5px 0 0;width:200px;margin:0 auto;}
 .contents .submit a{color:#cac8c8;text-decoration: none;}
 .contents .inputBox{margin:8px 0 0;}
-/* The no-JavaScript fallback's own rules (tools/port.mjs appends them to the original
-   contents stylesheet). Plain CSS 2 only: the in-game browser is an old embedded engine. */
-body { background: #ffffff; color: #000000; margin: 0; padding: 0 0 20px; width: 740px; font-family: sans-serif; font-size: 14px; line-height: 1.6; }
-.top { background: #3b2e22; padding: 8px 16px; }
-.top a { color: #ffffff; text-decoration: none; font-weight: bold; }
-.contents { background-image: none; }
-.missing-img { color: #888888; font-size: 90%; }
-.nav { margin: 16px 40px; }
-.nav li { margin: 2px 0; }
-.foot { margin: 16px 40px; }
-
+/* NetFront displays the Manual in a 480 x 500 pane. Leave room for its scrollbar. */
+body { background:#fff; color:#34291f; margin:0 auto; padding:0; max-width:460px; font:14px/1.5 sans-serif; word-wrap:break-word; }
+.top { background:#eee5d2; padding:6px; }
+.top a { display:inline-block; padding:6px 26px; border:1px solid #aa926e; background:#fff; color:#513b20; text-decoration:none; font-weight:bold; }
+.heading, .nav h2 { margin:0; padding:8px 12px; color:#fff; background:#483420; font-size:16px; font-weight:bold; }
+.contents { padding:10px; min-height:0; background:none; }
+.contents img { max-width:100%; height:auto; }
+.contents table { width:100%; table-layout:fixed; }
+.contents table th, .contents table td { padding:4px; white-space:normal; }
+.contents table th { width:26%; }
+.contents h2, .contents h3 { margin:12px 0; height:auto; line-height:1.5; padding:6px 10px; white-space:normal; }
+.contents h2:before, .contents h2:after, .contents h3:before, .contents h3:after { content:none; }
+.contents div.table dl dt { float:none; width:auto !important; }
+.contents div.table dl dd { margin-left:0 !important; padding-left:6px; }
+.missing-img { color:#746652; font-size:90%; }
+.nav { background:#30281e; }
+.nav a { display:block; padding:7px 12px; margin:3px; border:1px solid #c5aa72; color:white; background:#56452f; text-decoration:none; }
+.nav a:hover, .nav a:focus, .top a:focus { background:#a35516; color:white; }
+.foot, .note { margin:10px; }
+.topics { background:#fff8e9; padding:6px 10px; line-height:1.9; }
+.topics a { color:#70421d; }
