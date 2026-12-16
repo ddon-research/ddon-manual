@@ -595,7 +595,19 @@ html[data-device='keyboard'] .device-toggle li:first-child button img { opacity:
 .contents h2,
 .contents h3,
 .contents h4 { --ifm-h2-font-size: inherit; }
-.markdown .contents h2 { margin: 16px 54px; font-size: 20px; line-height: 56px; }
+.markdown .contents h2 {
+  margin: 16px 54px;
+  min-height: 56px;
+  padding: 4px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  font-size: 20px;
+  line-height: 1.2;
+  white-space: normal;
+  text-wrap: balance;
+}
 .markdown .contents h3 { margin: 40px 20px 12px; font-size: 16px; line-height: 40px; }
 .markdown .contents header + div > h3 { margin-top: 16px; }
 .markdown .contents .Caution > h3 { margin: -8px -8px 0 -8px; line-height: 24px; }
@@ -706,7 +718,7 @@ html:not([data-platform]) .pm-crumbs .FLT_PS4::after { content: ' / '; }
   .navbar-sidebar .menu__list-item.section > .menu__list-item-collapsible { border-top: 1px solid #343334; background: #212021; }
 }
 @media (max-width: 700px) {
-  .markdown .contents h2 { margin: 16px 28px; white-space: normal; line-height: 1.4; padding: 15px 0; }
+  .markdown .contents h2 { margin: 16px 28px; padding: 8px; line-height: 1.25; }
   .contents { padding: 15px 16px; }
   .markdown .contents div.table dl { flex-direction: column; }
   .markdown .contents div.table dl dt,
