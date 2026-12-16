@@ -7,6 +7,8 @@ import { themes as prismThemes } from 'prism-react-renderer';
 const baseUrl = process.env.DDON_MANUAL_BASE_URL || '/ddon-manual/';
 // Docusaurus builds each locale in turn and names it here; the frame's words follow it.
 const english = process.env.DOCUSAURUS_CURRENT_LOCALE === 'en';
+const membersHref = 'https://ddon-research.github.io/ddon-members/' + (english ? 'en/' : '');
+const shopHref = (baseUrl === '/web/manual/' ? '/web/shop/' : 'https://ddon-research.github.io/ddon-shop/') + (english ? 'en/' : '');
 const tab = (ja, en) => `<span class="gnavi-tab">${english ? en : ja}</span>`;
 
 /** @type {import('@docusaurus/types').Config} */
@@ -78,10 +80,10 @@ const config = {
       // the manual's own the one link; src/theme/Navbar adds the breadcrumb row under it.
       navbar: {
         items: [
-          { type: 'html', position: 'left', value: tab('メンバーサイト', 'Members Site') },
+          { type: 'html', position: 'left', value: '<a class="gnavi-tab" href="' + membersHref + '" target="_blank" rel="noopener noreferrer">' + (english ? 'Members Site' : 'メンバーサイト') + '</a>' },
           { type: 'html', position: 'left', value: tab('レスタニアニュース', 'Lestania News') },
           { type: 'custom-manualPlatformDropdown', to: '/', label: english ? 'Play Manual' : 'プレイマニュアル', position: 'left', className: 'gnavi-tab gnavi-current', activeBaseRegex: '.*' },
-          { type: 'html', position: 'left', value: tab('ショップ＆グッズ', 'Shop & Goods') },
+          { type: 'html', position: 'left', value: '<a class="gnavi-tab" href="' + shopHref + '" target="_blank" rel="noopener noreferrer">' + (english ? 'Shop & Goods' : 'ショップ＆グッズ') + '</a>' },
           { type: 'localeDropdown', position: 'right', className: 'gnavi-tab gnavi-simple' },
           { type: 'html', position: 'right', value: '<a class="gnavi-tab gnavi-simple" href="' + (english ? 'nojs-en' : 'nojs') + '/index.html" target="_self">' + (english ? 'Simple' : 'シンプル版') + '</a>' },
         ],
