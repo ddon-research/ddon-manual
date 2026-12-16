@@ -2,7 +2,7 @@
 
 Written by `npm run port` (tools/port.mjs); the archive never captured these. Every Wayback capture of each (members.dd-on.jp up to 2019-12-20, www.dd-on.jp and dd-on.jp up to 2020-11-30, all statuses) was checked on 2026-12-13: none holds the file, only redirects, errors or a later owner's pages.
 
-## Missing images (131)
+## Missing images (130)
 
 | target | referenced by |
 | --- | --- |
@@ -17,7 +17,6 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 | `/manual/img/fig/BasicAbility000.jpg` | BasicAbility.html |
 | `/manual/img/fig/BasicAbility010.jpg` | BasicAbility.html, LevelUp.html |
 | `/manual/img/fig/Chamber010.jpg` | Chamber.html |
-| `/manual/img/fig/CommandPawn000.jpg` | CommandPawn.html |
 | `/manual/img/fig/Controller010.png` | Controller.html |
 | `/manual/img/fig/Controller020.png` | Controller.html |
 | `/manual/img/fig/Controller030.png` | Controller.html |
