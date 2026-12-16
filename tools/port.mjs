@@ -9,6 +9,7 @@ import { parse } from 'parse5';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..');
 const archive = path.join(root, 'archive', 'manual');
+const recovered = path.join(root, 'recovered', 'manual');
 const docsDir = path.join(root, 'docs');
 const staticImg = path.join(root, 'static', 'img');
 const nojsDir = path.join(root, 'static', 'nojs');
@@ -73,6 +74,8 @@ function resolveImage(src) {
   if (/^(https?:)?\/\//.test(p) || p.startsWith('/')) return { missing: src };
   const file = path.join(archive, p);
   if (fs.existsSync(file)) return { rel: p.replace(/^img\//, ''), from: file };
+  const recoveredFile = path.join(recovered, p);
+  if (fs.existsSync(recoveredFile)) return { rel: p.replace(/^img\//, ''), from: recoveredFile };
   return { missing: '/manual/' + p };
 }
 

@@ -1,6 +1,6 @@
 // The members site's global navigation, then its breadcrumb row (common/css/parts.css): the
 // manual, the page's section and menu entry, and the page (src/data/frame.generated.json).
-import React from 'react';
+import React, { useEffect } from 'react';
 import Navbar from '@theme-original/Navbar';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
@@ -55,6 +55,19 @@ function Crumbs() {
 }
 
 export default function NavbarWrapper(props) {
+  useEffect(() => {
+    const onClick = (e) => {
+      const a = e.target?.closest?.('.navbar a[lang]');
+      if (!a) return;
+      const lang = a.getAttribute('lang');
+      if (lang === 'ja' || lang === 'en') {
+        try { localStorage.setItem('ddon-manual-locale', lang); } catch {}
+      }
+    };
+    document.addEventListener('click', onClick, true);
+    return () => document.removeEventListener('click', onClick, true);
+  }, []);
+
   return (
     <div className="pm-header-wrap">
       <Navbar {...props} />

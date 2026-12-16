@@ -57,6 +57,18 @@ const config = {
       innerHTML:
         "(function(){try{var d=document.documentElement,p=localStorage.getItem('ddon-manual-platform'),v=localStorage.getItem('ddon-manual-device');d.setAttribute('data-platform',(p==='PS3'||p==='PS4'||p==='Windows')?p:'Windows');d.setAttribute('data-device',(v==='pad'||v==='keyboard')?v:'pad');}catch(e){}})();",
     },
+    ...(!english
+      ? [
+          {
+            tagName: 'script',
+            attributes: { type: 'text/javascript' },
+            innerHTML:
+              "(function(){try{if(localStorage.getItem('ddon-manual-locale')==='ja')return;var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language];for(var i=0;i<ls.length;i++){if(/^ja\\b/i.test(ls[i]||''))return;}var b=" +
+              JSON.stringify(baseUrl) +
+              ",p=location.pathname;if(p===b.slice(0,-1))p=b;if(p.indexOf(b)!==0)return;var r=p.slice(b.length);if(r==='en'||r.indexOf('en/')===0||r==='nojs'||r.indexOf('nojs/')===0||r==='nojs-en'||r.indexOf('nojs-en/')===0)return;location.replace(b+'en/'+r+location.search+location.hash);}catch(e){}})();",
+          },
+        ]
+      : []),
   ],
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */

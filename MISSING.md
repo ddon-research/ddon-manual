@@ -2,37 +2,15 @@
 
 Written by `npm run port` (tools/port.mjs); the archive never captured these. Every Wayback capture of each (members.dd-on.jp up to 2019-12-20, www.dd-on.jp and dd-on.jp up to 2020-11-30, all statuses) was checked on 2026-12-13: none holds the file, only redirects, errors or a later owner's pages.
 
-## Missing images (238)
+## Missing images (132)
 
 | target | referenced by |
 | --- | --- |
 | `/manual/img/QR_MemberSite.gif` | PhotoMode.html |
 | `/manual/img/QR_PlayManual.gif` | index.html |
 | `/manual/img/btn_menu.gif` | index.html |
-| `/manual/img/ctrl/1.png` | Controller.html, HighScepter.html |
-| `/manual/img/ctrl/10.png` | Controller.html |
-| `/manual/img/ctrl/6.png` | Controller.html, HighScepter.html |
-| `/manual/img/ctrl/houkou.png` | Controller.html |
-| `/manual/img/ctrl/jouge.png` | Chat.html, PlayerEdit.html, ViewMap.html |
-| `/manual/img/ctrl/l2.png` | AutoRun.html, Chat.html, Controller.html, GameMenu.html, HighScepter.html, Hunter.html, PlayerEdit.html, SimpleCommunication.html, ViewMap.html, ViewScreen.html |
-| `/manual/img/ctrl/l3.png` | AutoRun.html, Controller.html, Search.html |
 | `/manual/img/ctrl/option.png` | PlayerEdit.html, TutorialGuide.html, ViewMap.html |
 | `/manual/img/ctrl/options.png` | Controller.html |
-| `/manual/img/ctrl/r3.png` | Controller.html, StorageBox.html, ViewMap.html |
-| `/manual/img/ctrl/sankaku.png` | Controller.html, Fighter.html, HighScepter.html, Hunter.html, MultiShortcut.html, PlayerEdit.html, Priest.html, ShieldSage.html, SimpleCommunication.html, Weapon.html |
-| `/manual/img/ctrl/sayuu.png` | PlayerEdit.html |
-| `/manual/img/ctrl/start.png` | Controller.html, PlayerEdit.html, TutorialGuide.html, ViewMap.html |
-| `/manual/img/ctrl/w_l.png` | Controller.html |
-| `/manual/img/ctrl/w_r.png` | Controller.html |
-| `/manual/img/ctrl/zenhoukou.png` | SimpleCommunication.html |
-| `/manual/img/element/da.png` | Attribute.html |
-| `/manual/img/element/honoo.png` | Attribute.html |
-| `/manual/img/element/kaminari.png` | Attribute.html |
-| `/manual/img/element/koori.png` | Attribute.html |
-| `/manual/img/element/sei.png` | Attribute.html |
-| `/manual/img/element/sha.png` | Attribute.html |
-| `/manual/img/element/yami.png` | Attribute.html |
-| `/manual/img/element/zan.png` | Attribute.html |
 | `/manual/img/fig/Achievement000.jpg` | Achievement.html |
 | `/manual/img/fig/Achievement010.jpg` | Achievement.html |
 | `/manual/img/fig/AutoRun000.jpg` | AutoRun.html |
@@ -135,40 +113,10 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 | `/manual/img/fig/WinController020.png` | Controller.html |
 | `/manual/img/fig/WinController030.png` | Controller.html |
 | `/manual/img/fig/WorldLobbySelect000.jpg` | WorldLobbySelect.html |
-| `/manual/img/key/c.png` | HighScepter.html |
-| `/manual/img/key/ctrl.png` | Keyboard.html, Priest.html, ShieldSage.html |
-| `/manual/img/key/end.png` | Chat.html |
-| `/manual/img/key/enter.png` | Chat.html, Keyboard.html |
-| `/manual/img/key/f1.png` | Keyboard.html, MultiShortcut.html, SimpleCommunication.html |
-| `/manual/img/key/f10.png` | SimpleCommunication.html |
-| `/manual/img/key/f12.png` | Keyboard.html, MultiShortcut.html |
-| `/manual/img/key/f8.png` | SimpleCommunication.html |
-| `/manual/img/key/f9.png` | SimpleCommunication.html |
-| `/manual/img/key/hidari.png` | Keyboard.html |
-| `/manual/img/key/home.png` | Chat.html |
-| `/manual/img/key/lclick.png` | Fighter.html, HighScepter.html, Hunter.html, Keyboard.html, Priest.html, ShieldSage.html |
-| `/manual/img/key/migi.png` | Keyboard.html |
-| `/manual/img/key/q.png` | HighScepter.html, Hunter.html, Priest.html, ShieldSage.html, Weapon.html |
-| `/manual/img/key/r.png` | HighScepter.html, Hunter.html |
-| `/manual/img/key/rclick.png` | Fighter.html, HighScepter.html, Hunter.html, Keyboard.html, Priest.html, ShieldSage.html, StorageBox.html, ViewMap.html |
-| `/manual/img/key/sita.png` | Chat.html, Keyboard.html |
-| `/manual/img/key/tab.png` | ViewMap.html, ViewScreen.html |
-| `/manual/img/key/ue.png` | Chat.html, Keyboard.html |
-| `/manual/img/key/v.png` | AutoRun.html |
-| `/manual/img/key/wheelclick.png` | Keyboard.html, ViewMap.html |
 | `/manual/img/logo_access.jpg` | Right.html |
 | `/manual/img/logo_dolby.jpg` | Right.html |
 | `/manual/img/logo_netfront.jpg` | Right.html |
 | `/manual/img/logo_soundelux.jpg` | Right.html |
-| `/manual/img/mapicon/07.png` | ViewMap.html |
-| `/manual/img/mapicon/10.png` | ViewMap.html |
-| `/manual/img/mapicon/19.png` | ViewMap.html |
-| `/manual/img/mapicon/23.png` | ViewMap.html |
-| `/manual/img/mapicon/26.png` | ViewMap.html |
-| `/manual/img/mapicon/34.png` | ViewMap.html |
-| `/manual/img/mapicon/37.png` | ViewMap.html |
-| `/manual/img/mapicon/38.png` | ViewMap.html |
-| `/manual/img/mapicon/39.png` | ViewMap.html |
 | `/manual/img/numicon/06.png` | Item.html, ViewScreen.html |
 | `/manual/img/numicon/07.png` | Item.html, ViewScreen.html |
 | `/manual/img/numicon/08.png` | ViewScreen.html |
@@ -190,60 +138,6 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 | `/manual/img/numicon/24.png` | ViewScreen.html |
 | `/manual/img/numicon/25.png` | ViewScreen.html |
 | `/manual/img/numicon/26.png` | ViewScreen.html |
-| `/manual/img/status/away.png` | NetworkStatus.html |
-| `/manual/img/status/busy.png` | NetworkStatus.html |
-| `/manual/img/status/contents.png` | NetworkStatus.html |
-| `/manual/img/status/entryBoard.png` | NetworkStatus.html |
-| `/manual/img/status/facility.png` | NetworkStatus.html |
-| `/manual/img/status/leader.png` | NetworkStatus.html |
-| `/manual/img/status/offline.png` | NetworkStatus.html |
-| `/manual/img/status/online.png` | NetworkStatus.html |
-| `/manual/img/status/party.png` | NetworkStatus.html |
-| `/manual/img/statusicon/01.png` | State.html |
-| `/manual/img/statusicon/02.png` | State.html |
-| `/manual/img/statusicon/05.png` | State.html |
-| `/manual/img/statusicon/06.png` | State.html |
-| `/manual/img/statusicon/07.png` | State.html |
-| `/manual/img/statusicon/08.png` | State.html |
-| `/manual/img/statusicon/09.png` | State.html |
-| `/manual/img/statusicon/10.png` | State.html |
-| `/manual/img/statusicon/11.png` | State.html |
-| `/manual/img/statusicon/12.png` | State.html |
-| `/manual/img/statusicon/13.png` | State.html |
-| `/manual/img/statusicon/14.png` | State.html |
-| `/manual/img/statusicon/15.png` | State.html |
-| `/manual/img/statusicon/16.png` | State.html |
-| `/manual/img/statusicon/17.png` | State.html |
-| `/manual/img/statusicon/18.png` | State.html |
-| `/manual/img/statusicon/19.png` | State.html |
-| `/manual/img/statusicon/20.png` | State.html |
-| `/manual/img/statusicon/21.png` | State.html |
-| `/manual/img/statusicon/22.png` | State.html |
-| `/manual/img/statusicon/23.png` | State.html |
-| `/manual/img/statusicon/24.png` | State.html |
-| `/manual/img/statusicon/25.png` | State.html |
-| `/manual/img/statusicon/26.png` | State.html |
-| `/manual/img/statusicon/27.png` | State.html |
-| `/manual/img/statusicon/28.png` | State.html |
-| `/manual/img/statusicon/29.png` | State.html |
-| `/manual/img/statusicon/30.png` | State.html |
-| `/manual/img/statusicon/31.png` | State.html |
-| `/manual/img/statusicon/32.png` | State.html |
-| `/manual/img/statusicon/34.png` | State.html |
-| `/manual/img/statusicon/35.png` | State.html |
-| `/manual/img/statusicon/36.png` | State.html |
-| `/manual/img/statusicon/37.png` | State.html |
-| `/manual/img/statusicon/38.png` | State.html |
-| `/manual/img/statusicon/39.png` | State.html |
-| `/manual/img/statusicon/40.png` | State.html |
-| `/manual/img/statusicon/41.png` | State.html |
-| `/manual/img/statusicon/42.png` | State.html |
-| `/manual/img/statusicon/43.png` | State.html |
-| `/manual/img/statusicon/44.png` | State.html |
-| `/manual/img/statusicon/45.png` | State.html |
-| `/manual/img/statusicon/46.png` | State.html |
-| `/manual/img/statusicon/47.png` | State.html |
-| `/manual/img/statusicon/48.png` | State.html |
 
 Each missing page below has a stub page at its original slug (its title, a notice, a marked place for recovered content, and the pages that link it): every link to it is a real link.
 
