@@ -61,7 +61,7 @@ export default function NavbarWrapper(props) {
       if (!a) return;
       const lang = a.getAttribute('lang');
       if (lang === 'ja' || lang === 'en') {
-        try { localStorage.setItem('ddon-manual-locale', lang); } catch {}
+        try { localStorage.setItem('ddon-locale', lang); localStorage.setItem('ddon-manual-locale', lang); } catch {}
       }
     };
     document.addEventListener('click', onClick, true);

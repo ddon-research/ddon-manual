@@ -37,7 +37,15 @@ export function PlatformProvider({ children }) {
   const [device, setDeviceState] = useState('pad');
 
   useIsomorphicLayoutEffect(() => {
-    const p = readStored(PLATFORM_KEY, 'Windows', ['PS3', 'PS4', 'Windows']);
+    let p = null;
+    try {
+      const q = new URLSearchParams(window.location.search).get('platform');
+      if (q && ['PS3', 'PS4', 'Windows'].includes(q)) {
+        p = q;
+        window.localStorage.setItem(PLATFORM_KEY, q);
+      }
+    } catch {}
+    if (!p) p = readStored(PLATFORM_KEY, 'Windows', ['PS3', 'PS4', 'Windows']);
     const d = readStored(DEVICE_KEY, 'pad', ['pad', 'keyboard']);
     setPlatformState(p);
     setDeviceState(d);

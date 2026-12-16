@@ -1,18 +1,34 @@
 import React, { useEffect, useState } from 'react';
-import { useLocale } from '@site/src/components/locale';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import { useLocation } from '@docusaurus/router';
 
-// The original members site's Mandragora scroll-to-top button (common.js `#pageTopBtn`,
-// parts.css `._parts_ui_pageTop`): slides in on desktop once scrolled past 150px.
 export default function PageTopButton() {
-  const { locale } = useLocale();
+  const { i18n } = useDocusaurusContext();
+  const locale = i18n?.currentLocale === 'en' ? 'en' : 'ja';
+  const { pathname, hash } = useLocation();
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setVisible(window.scrollY > 150);
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
+    const check = () => {
+      const y = window.scrollY || window.pageYOffset || document.documentElement?.scrollTop || 0;
+      setVisible(y > 150);
+    };
+    check();
+    const raf = requestAnimationFrame(check);
+    const t1 = setTimeout(check, 150);
+    const t2 = setTimeout(check, 500);
+    window.addEventListener('scroll', check, { passive: true });
+    window.addEventListener('hashchange', check);
+    window.addEventListener('resize', check);
+    return () => {
+      cancelAnimationFrame(raf);
+      clearTimeout(t1);
+      clearTimeout(t2);
+      window.removeEventListener('scroll', check);
+      window.removeEventListener('hashchange', check);
+      window.removeEventListener('resize', check);
+    };
+  }, [pathname, hash]);
 
   return (
     <div id="pageTopBtn" className={visible ? 'is-visible' : undefined}>

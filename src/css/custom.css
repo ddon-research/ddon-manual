@@ -30,7 +30,7 @@ body { background: transparent; }
 /* ---- the global navigation (parts.css ._parts_ui_globalnavi) ------------------------------ */
 .pm-header-wrap {
   position: relative;
-  z-index: 20;
+  z-index: 200;
   width: 100%;
   max-width: 1017px;
   min-height: 88px;
@@ -56,9 +56,9 @@ body { background: transparent; }
 .gnavi-tab,
 .navbar__link.gnavi-tab {
   display: block;
-  padding: 0 18px;
+  padding: 0 13px;
   font-family: var(--pm-serif);
-  font-size: 15px;
+  font-size: 14px;
   font-weight: bold;
   line-height: 46px;
   letter-spacing: 0.02em;
@@ -121,8 +121,103 @@ body { background: transparent; }
   cursor: pointer;
 }
 .pm-gnavi-dropdown button:hover { background: #403f3e; color: #fff; }
-.navbar__link.gnavi-simple { font-size: 13px; color: #c9c09a; background: none; }
-.navbar__link.gnavi-simple:hover { color: #fff; text-decoration: none; }
+/* ---- cross-site global nav dropdown (2-level) ---- */
+.pm-gnavi-shop { position: relative; }
+.pm-gnavi-shop-menu,
+.pm-gnavi-shop-sub {
+  display: none;
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-width: 230px;
+  background: #191919;
+  border: 1px solid #343334;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.75);
+  z-index: 100;
+}
+.pm-gnavi-shop-menu { left: 0; top: 48px; }
+.pm-gnavi-shop.is-open > .pm-gnavi-shop-menu,
+.pm-gnavi-shop:hover > .pm-gnavi-shop-menu { display: block; }
+.pm-gnavi-shop-item { position: relative; border-bottom: 1px solid #2b2a28; }
+.pm-gnavi-shop-item:last-child { border-bottom: 0; }
+.pm-gnavi-shop-label,
+.pm-gnavi-shop-menu a {
+  display: block;
+  padding: 10px 28px 10px 18px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #dad7d7;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.pm-gnavi-shop-item.has-children > .pm-gnavi-shop-label {
+  background: url(/img/common/img/parts/_parts_ui_breadcrumb_next.png) no-repeat right 14px center;
+}
+.pm-gnavi-shop-item:hover > .pm-gnavi-shop-label,
+.pm-gnavi-shop-menu a:hover {
+  background-color: #2f2e2b;
+  color: #fff;
+  text-decoration: none;
+}
+.pm-gnavi-shop-item.has-children:hover > .pm-gnavi-shop-label {
+  background-image: url(/img/common/img/parts/_parts_ui_breadcrumb_next.png);
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+}
+.pm-gnavi-shop-sub {
+  left: 100%;
+  top: -1px;
+  min-width: 250px;
+  max-height: 75vh;
+  overflow-y: auto;
+}
+.pm-gnavi-shop-item.has-children:hover > .pm-gnavi-shop-sub { display: block; }
+.pm-gnavi-shop-sub li { border-bottom: 1px solid #2b2a28; }
+.pm-gnavi-shop-sub li:last-child { border-bottom: 0; }
+a.gnavi-tab, a.gnavi-tab:hover { text-decoration: none; }
+a.gnavi-tab:hover { color: #fffaf0; }
+.navbar__link.gnavi-simple,
+.navbar__items--right .navbar__link { font-size: 13px; color: #c9c09a; background: none; }
+.navbar__link.gnavi-simple:hover,
+.navbar__items--right .navbar__link:hover { color: #fff; text-decoration: none; }
+button[class*="backToTopButton"] { display: none !important; }
+
+/* ---- language switcher dropdown matching Season 3 nav dropdowns ---- */
+.navbar .dropdown__menu {
+  min-width: 150px;
+  padding: 0;
+  margin: 0;
+  background: #191919;
+  border: 1px solid #343334;
+  border-radius: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.75);
+  z-index: 250;
+}
+.navbar .dropdown__menu li { border-bottom: 1px solid #2b2a28; margin: 0; }
+.navbar .dropdown__menu li:last-child { border-bottom: 0; }
+.navbar .dropdown__link {
+  display: block;
+  padding: 10px 18px;
+  margin: 0;
+  border-radius: 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #dad7d7;
+  background: transparent;
+}
+.navbar .dropdown__link:hover {
+  background: #2f2e2b;
+  color: #fff;
+  text-decoration: none;
+}
+.navbar .dropdown__link--active,
+.navbar .dropdown__link--active:hover {
+  background: #26241f;
+  color: #fffaf0;
+  font-weight: bold;
+}
 /* The breadcrumb row tucked under the global navigation bar (parts.css .pankuzu). */
 .pm-crumbs {
   box-sizing: border-box;
@@ -572,7 +667,7 @@ html[data-device='keyboard'] .device-toggle li:first-child button img { opacity:
   right: -120px;
   width: 94px;
   height: 100px;
-  z-index: 10;
+  z-index: 200;
   transition: right 0.2s linear;
 }
 #pageTopBtn.is-visible { right: 10px; }
