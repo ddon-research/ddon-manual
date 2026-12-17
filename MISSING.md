@@ -2,7 +2,7 @@
 
 Written by `npm run port` (tools/port.mjs); the archive never captured these. Every Wayback capture of each (members.dd-on.jp up to 2019-12-20, www.dd-on.jp and dd-on.jp up to 2020-11-30, all statuses) was checked on 2026-12-13: none holds the file, only redirects, errors or a later owner's pages.
 
-## Missing images (128)
+## Missing images (124)
 
 | target | referenced by |
 | --- | --- |
@@ -22,10 +22,6 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 | `/manual/img/fig/DeviceSetting000.jpg` | DeviceSetting.html |
 | `/manual/img/fig/Emote000.jpg` | Emote.html |
 | `/manual/img/fig/Equip000.jpg` | Equip.html |
-| `/manual/img/fig/Event000.jpg` | Event.html |
-| `/manual/img/fig/Event010.jpg` | Event.html |
-| `/manual/img/fig/Event020.jpg` | Event.html |
-| `/manual/img/fig/Event030.jpg` | Event.html |
 | `/manual/img/fig/Event040.jpg` | Event.html |
 | `/manual/img/fig/Event050.jpg` | Event.html |
 | `/manual/img/fig/Event060.jpg` | Event.html |
