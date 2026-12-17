@@ -13,6 +13,84 @@ custom_edit_url: null
 <div className="stub-notice"><p>このページはWayback Machineに一度も保存されておらず、原文は失われています。</p></div>
 {/* The recovered original goes in recovered/PawnSpecia.mdx; npm run port places it here. */}
 <div className="stub-recovered" data-page="PawnSpecia.html">
+<div className="community-reconstructed-notice">
+  <strong>コミュニティアーカイブによる復元:</strong> 原文 HTML は Wayback Machine 等に保存されていませんが、コミュニティサイト（<code>donutland.jp/edl/lestips/pawnskills.html</code>）が「公式サイトに掲載されているポーンの特技について、効果を把握しやすくしただけの表です」として転載した仕様表・効果時間表・初期特技一覧をもとに復元しています。
+</div>
+
+<div className="community-reconstructed-section">
+  <h3>特技の一覧</h3>
+  <table>
+    <caption>ポーンの特技</caption>
+    <thead>
+      <tr>
+        <th>特技</th>
+        <th>対象</th>
+        <th>効果</th>
+        <th>ランクの影響</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><th>剛化</th><td>自身</td><td>物理攻撃・魔法攻撃力が上昇</td><td>効果時間</td></tr>
+      <tr><th>重化</th><td>自身</td><td>疲労攻力・チャンス攻力が上昇</td><td>効果時間</td></tr>
+      <tr><th>無恐</th><td>自身</td><td>物理防御力・魔法防御力・状態異常耐性が大幅に上昇</td><td>効果時間</td></tr>
+      <tr><th>集視</th><td>自身</td><td>瞬時に敵の注目を集める</td><td>注目度</td></tr>
+      <tr><th>柔化</th><td>自身</td><td>状態異常値の蓄積量が上昇</td><td>効果時間</td></tr>
+      <tr><th>集中</th><td>自身</td><td>詠唱・溜めに要する時間を短縮</td><td>効果時間</td></tr>
+      <tr><th>守護</th><td>メンバー</td><td>物理防御力・魔法防御力・状態異常耐性が上昇</td><td>効果時間</td></tr>
+      <tr><th>癒活</th><td>メンバー</td><td>体力とスタミナを回復</td><td>回復量</td></tr>
+      <tr><th>蘇生</th><td>覚者</td><td>特定の確率で覚者を復活</td><td>発生確率</td></tr>
+    </tbody>
+  </table>
+
+  <h3>特技の効果時間</h3>
+  <table>
+    <caption>効果時間（秒）</caption>
+    <thead>
+      <tr>
+        <th rowSpan={2}>特技</th>
+        <th colSpan={3}>効果時間（秒）</th>
+      </tr>
+      <tr>
+        <th>地</th>
+        <th>空</th>
+        <th>天</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><th>剛化</th><td>15</td><td>20</td><td>—</td></tr>
+      <tr><th>重化</th><td>15</td><td>—</td><td>—</td></tr>
+      <tr><th>無恐</th><td>10</td><td>15</td><td>—</td></tr>
+      <tr><th>柔化</th><td>15</td><td>20</td><td>—</td></tr>
+      <tr><th>集中</th><td>15</td><td>20</td><td>—</td></tr>
+      <tr><th>守護</th><td>15</td><td>20</td><td>30</td></tr>
+    </tbody>
+  </table>
+
+  <h3>各ジョブの初期特技</h3>
+  <p>ポーンは最初からジョブごとに1つ、特定の特技を装備しています。</p>
+  <table>
+    <thead>
+      <tr>
+        <th>ジョブ</th>
+        <th>初期特技</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><th>ファイター</th><td>集視</td></tr>
+      <tr><th>ハンター</th><td>癒活</td></tr>
+      <tr><th>プリースト</th><td>集中</td></tr>
+      <tr><th>シールドセージ</th><td>柔化</td></tr>
+      <tr><th>シーカー</th><td>重化</td></tr>
+      <tr><th>ソーサラー</th><td>癒活</td></tr>
+      <tr><th>エレメントアーチャー</th><td>蘇生</td></tr>
+      <tr><th>ウォリアー</th><td>無恐</td></tr>
+      <tr><th>アルケミスト</th><td>守護</td></tr>
+      <tr><th>スピリットランサー</th><td>蘇生</td></tr>
+      <tr><th>ハイセプター</th><td>剛化</td></tr>
+    </tbody>
+  </table>
+</div>
+
 </div>
 <h3>このページへのリンク</h3>
 <ul><li><Link to="/Pledge">戦徒の契り</Link></li></ul>

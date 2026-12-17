@@ -630,7 +630,7 @@ for (const stub of [...STUBS].sort()) {
       `<div className="stub-notice"><p>${text(t.notice)}</p></div>`,
       `{/* The recovered original goes in recovered/${id}.mdx; npm run port places it here. */}`,
       `<div className="stub-recovered" data-page=${JSON.stringify(stub)}>`,
-      optional(path.join(root, 'recovered', id + '.mdx')),
+      optional(path.join(root, 'recovered', `${id}.${locale}.mdx`)) || optional(path.join(root, 'recovered', `${id}.mdx`)),
       '</div>',
       `<h3>${text(t.linked)}</h3>`,
       `<ul>${links.join('')}</ul>`,

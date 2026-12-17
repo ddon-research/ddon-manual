@@ -825,4 +825,7 @@ html:not([data-platform]) .pm-crumbs .FLT_PS4::after { content: ' / '; }
 }
 .contents .stub-notice { margin: 12px 0; padding: 10px 14px; border: 1px solid #b49a6a; background: #f6efdc; }
 .contents .stub-recovered:empty { display: none; }
+.contents .community-reconstructed-notice { margin: 12px 0 16px; padding: 10px 14px; border: 1px solid #7f8fa6; background: #edf2f7; color: #1f2933; font-size: 13px; line-height: 1.5; }
+.contents .community-reconstructed-notice strong { color: #102a43; }
+.contents .community-reconstructed-section { margin: 14px 0; }
 .translation-note { margin: 0 0 16px; padding: 10px 14px; border: 1px solid #b49a6a; background: #f6efdc; font-size: 13px; }
