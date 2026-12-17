@@ -2,15 +2,11 @@
 
 Written by `npm run port` (tools/port.mjs); the archive never captured these. Every Wayback capture of each (members.dd-on.jp up to 2019-12-20, www.dd-on.jp and dd-on.jp up to 2020-11-30, all statuses) was checked on 2026-12-13: none holds the file, only redirects, errors or a later owner's pages.
 
-## Missing images (124)
+## Missing images (99)
 
 | target | referenced by |
 | --- | --- |
-| `/manual/img/QR_MemberSite.gif` | PhotoMode.html |
-| `/manual/img/QR_PlayManual.gif` | index.html |
 | `/manual/img/btn_menu.gif` | index.html |
-| `/manual/img/ctrl/option.png` | PlayerEdit.html, TutorialGuide.html, ViewMap.html |
-| `/manual/img/ctrl/options.png` | Controller.html |
 | `/manual/img/fig/Achievement010.jpg` | Achievement.html |
 | `/manual/img/fig/AutoRun000.jpg` | AutoRun.html |
 | `/manual/img/fig/BasicAbility010.jpg` | BasicAbility.html, LevelUp.html |
@@ -109,27 +105,6 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 | `/manual/img/logo_dolby.jpg` | Right.html |
 | `/manual/img/logo_netfront.jpg` | Right.html |
 | `/manual/img/logo_soundelux.jpg` | Right.html |
-| `/manual/img/numicon/06.png` | Item.html, ViewScreen.html |
-| `/manual/img/numicon/07.png` | Item.html, ViewScreen.html |
-| `/manual/img/numicon/08.png` | ViewScreen.html |
-| `/manual/img/numicon/09.png` | ViewScreen.html |
-| `/manual/img/numicon/10.png` | ViewScreen.html |
-| `/manual/img/numicon/11.png` | ViewScreen.html |
-| `/manual/img/numicon/12.png` | ViewScreen.html |
-| `/manual/img/numicon/13.png` | ViewScreen.html |
-| `/manual/img/numicon/14.png` | ViewScreen.html |
-| `/manual/img/numicon/15.png` | ViewScreen.html |
-| `/manual/img/numicon/16.png` | ViewScreen.html |
-| `/manual/img/numicon/17.png` | ViewScreen.html |
-| `/manual/img/numicon/18.png` | ViewScreen.html |
-| `/manual/img/numicon/19.png` | ViewScreen.html |
-| `/manual/img/numicon/20.png` | ViewScreen.html |
-| `/manual/img/numicon/21.png` | ViewScreen.html |
-| `/manual/img/numicon/22.png` | ViewScreen.html |
-| `/manual/img/numicon/23.png` | ViewScreen.html |
-| `/manual/img/numicon/24.png` | ViewScreen.html |
-| `/manual/img/numicon/25.png` | ViewScreen.html |
-| `/manual/img/numicon/26.png` | ViewScreen.html |
 
 Each missing page below has a stub page at its original slug (its title, a notice, a marked place for recovered content, and the pages that link it): every link to it is a real link.
 
