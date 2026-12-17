@@ -48,3 +48,6 @@ Nothing under `archive/` is modified; `tools/port.mjs` falls back to `recovered/
 | `manual/img/key/lclick.png` | 左クリック | `MOUSE_CL_L` (12354) | 20x18 | `rom/ui/gui_cmn_win.arc -> ui/00_font/button_win.gfd + button_win_00..02_ID_HQ.tex` |
 | `manual/img/key/rclick.png` | 右クリック | `MOUSE_CL_R` (12356) | 20x18 | `rom/ui/gui_cmn_win.arc -> ui/00_font/button_win.gfd + button_win_00..02_ID_HQ.tex` |
 | `manual/img/key/wheelclick.png` | マウスホイールボタン | `MOUSE_WHL_1` (12358) | 20x18 | `rom/ui/gui_cmn_win.arc -> ui/00_font/button_win.gfd + button_win_00..02_ID_HQ.tex` |
+
+## Community Wiki Figures
+- `manual/img/fig/Pledge010.jpg` — `718×404`, `148,152` bytes, SHA-256 `d5e9b28258fb` ← visually verified official Japanese Dragon Force (`竜力の継承`) screen from `ddon.wdfiles.com/local--files/manual:pledge/Pledge010.jpg`.
