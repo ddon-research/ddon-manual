@@ -2,7 +2,7 @@
 
 Written by `npm run port` (tools/port.mjs); the archive never captured these. Every Wayback capture of each (members.dd-on.jp up to 2019-12-20, www.dd-on.jp and dd-on.jp up to 2020-11-30, all statuses) was checked on 2026-12-13: none holds the file, only redirects, errors or a later owner's pages.
 
-## Missing images (130)
+## Missing images (128)
 
 | target | referenced by |
 | --- | --- |
@@ -11,10 +11,8 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 | `/manual/img/btn_menu.gif` | index.html |
 | `/manual/img/ctrl/option.png` | PlayerEdit.html, TutorialGuide.html, ViewMap.html |
 | `/manual/img/ctrl/options.png` | Controller.html |
-| `/manual/img/fig/Achievement000.jpg` | Achievement.html |
 | `/manual/img/fig/Achievement010.jpg` | Achievement.html |
 | `/manual/img/fig/AutoRun000.jpg` | AutoRun.html |
-| `/manual/img/fig/BasicAbility000.jpg` | BasicAbility.html |
 | `/manual/img/fig/BasicAbility010.jpg` | BasicAbility.html, LevelUp.html |
 | `/manual/img/fig/Chamber010.jpg` | Chamber.html |
 | `/manual/img/fig/Controller010.png` | Controller.html |
