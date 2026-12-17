@@ -11,6 +11,7 @@ const membersHref = 'https://ddon-research.github.io/ddon-members/' + (english ?
 const newsHref = 'https://ddon-research.github.io/ddon-news/' + (english ? 'en/' : '');
 const shopHref = (baseUrl === '/web/manual/' ? '/web/shop/' : 'https://ddon-research.github.io/ddon-shop/') + (english ? 'en/' : '');
 const startingHref = 'https://ddon-research.github.io/ddon-starting/' + (english ? 'en/' : '');
+const mediaHref = 'https://ddon-research.github.io/ddon-media/?lang=' + (english ? 'en' : 'ja');
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -86,6 +87,7 @@ const config = {
           { type: 'custom-manualPlatformDropdown', to: '/', label: english ? 'Play Manual' : 'プレイマニュアル', position: 'left', className: 'gnavi-tab gnavi-current', activeBaseRegex: '.*' },
           { type: 'custom-shopDropdown', href: shopHref, label: english ? 'Shop & Goods' : 'ショップ＆グッズ', position: 'left', className: 'gnavi-tab' },
           { type: 'custom-startingDropdown', href: startingHref, label: english ? 'Starting Guide' : 'ゲームの始め方', position: 'left', className: 'gnavi-tab' },
+          { href: mediaHref, label: english ? 'Media' : 'メディア', position: 'left', className: 'gnavi-tab' },
           { type: 'localeDropdown', position: 'right', className: 'gnavi-tab gnavi-simple' },
           { type: 'html', position: 'right', value: '<a class="gnavi-tab gnavi-simple" href="' + (english ? 'nojs-en' : 'nojs') + '/index.html" target="_self">' + (english ? 'Simple' : 'シンプル版') + '</a>' },
         ],
