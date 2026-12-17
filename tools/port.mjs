@@ -35,7 +35,20 @@ const find = (n, pred) => {
 const textOf = (n) => [...walk(n)].filter((x) => x.nodeName === '#text').map((x) => x.value).join('');
 
 // ---- references ---------------------------------------------------------------------------
-const archived = (name) => fs.existsSync(path.join(archive, name)) && !SKIP.has(name);
+const pageSourceDir = (name) => {
+  if (SKIP.has(name)) return null;
+  if (fs.existsSync(path.join(archive, name))) return archive;
+  if (fs.existsSync(path.join(recovered, name))) return recovered;
+  return null;
+};
+const allManualHtmlFiles = () => {
+  const s = new Set(fs.readdirSync(archive).filter((f) => f.endsWith('.html') && !SKIP.has(f)));
+  if (fs.existsSync(recovered)) {
+    for (const f of fs.readdirSync(recovered)) if (f.endsWith('.html') && !SKIP.has(f)) s.add(f);
+  }
+  return [...s].sort();
+};
+const archived = (name) => pageSourceDir(name) !== null;
 // The pages the archive lacks that a page or the menu links: each gets a stub page at its
 // original slug (stubPage below), so every link resolves. Filled by the pre-pass of the run.
 const STUBS = new Set();
@@ -124,7 +137,8 @@ function attrs(n, skip = []) {
     if (skip.includes(a.name) || DROP(a.name)) continue;
     const name = RENAME[a.name] || a.name;
     if (CTX && TRANSLATED_ATTRS.has(a.name) && JA.test(a.value)) {
-      out.push(`${name}=${JSON.stringify(translateLabel(a.value))}`);
+      const trVal = translateLabel(a.value);
+      out.push(/[\n\r\t"\\]/.test(trVal) ? `${name}={${JSON.stringify(trVal)}}` : `${name}=${JSON.stringify(trVal)}`);
       continue;
     }
     if (a.name === 'style') out.push(`style=${styleObject(a.value)}`);
@@ -403,8 +417,8 @@ const labelStub = (href, from, label, rank) => {
   const l = stubLabels.get(r.to);
   if (!l || l.rank > rank) stubLabels.set(r.to, { label, rank });
 };
-for (const f of fs.readdirSync(archive).filter((f) => f.endsWith('.html')).sort()) {
-  const raw = fs.readFileSync(path.join(archive, f), 'utf8');
+for (const f of ['menu.html', ...allManualHtmlFiles()]) {
+  const raw = fs.readFileSync(path.join(pageSourceDir(f) || archive, f), 'utf8');
   const doc = parse(raw);
   const inside = f === 'menu.html' ? [doc] : contentNodes(doc);
   for (const n of inside) for (const a of walk(n)) {
@@ -443,7 +457,7 @@ function writePage(dir, id, file, title, body, origin) {
   fs.writeFileSync(path.join(dir, id + '.mdx'), mdx);
 }
 
-const pages = fs.readdirSync(archive).filter((f) => f.endsWith('.html') && !SKIP.has(f)).sort();
+const pages = allManualHtmlFiles();
 const titles = {};
 const bodies = {};
 // The left menu's keyword search (src/components/SearchBox) reads each page's title and text.
@@ -459,7 +473,7 @@ function groupOf(doc, raw) {
   return [...walk(nav)].filter((x) => x.tagName === 'a').map((a) => [attr(a, 'href'), textOf(a).replace(/\s+/g, ' ').trim()]);
 }
 for (const file of pages) {
-  const raw = fs.readFileSync(path.join(archive, file), 'utf8');
+  const raw = fs.readFileSync(path.join(pageSourceDir(file), file), 'utf8');
   const doc = parse(raw);
   const nodes = contentNodes(doc);
   groups[file] = groupOf(doc, raw);
@@ -635,6 +649,15 @@ for (const line of fs.readFileSync(path.join(root, 'archive', 'SOURCES.tsv'), 'u
   const m = /^manual\/([\w-]+)\.html$/.exec(file || '');
   if (!m || !archived(m[1] + '.html')) continue;
   dates[m[1]] = { captured: `${stamp.slice(0, 4)}-${stamp.slice(4, 6)}-${stamp.slice(6, 8)}`, url };
+}
+const sourcesPagesMd = path.join(root, 'recovered', 'SOURCES-PAGES.md');
+if (fs.existsSync(sourcesPagesMd)) {
+  for (const line of fs.readFileSync(sourcesPagesMd, 'utf8').split(/\r?\n/)) {
+    const pm = /^\|\s*`manual\/([\w-]+)\.html`\s*\|\s*[^|]+\((\d{8})\d*\)\s*\|/.exec(line);
+    if (!pm || dates[pm[1]]) continue;
+    const [, id, st] = pm;
+    dates[id] = { captured: `${st.slice(0, 4)}-${st.slice(4, 6)}-${st.slice(6, 8)}`, source: 'Common Crawl' };
+  }
 }
 {
   const doc = parse(fs.readFileSync(path.join(archive, 'index.html'), 'utf8'));

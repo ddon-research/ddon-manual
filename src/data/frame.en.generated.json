@@ -400,6 +400,18 @@
       {
         "id": "LevelUp",
         "label": "Leveling Up"
+      },
+      {
+        "id": "DragonForce",
+        "label": "Dragon Force Augmentation"
+      },
+      {
+        "id": "CombatManeuver",
+        "label": "Battle Arts Inheritance"
+      },
+      {
+        "id": "SkillForce",
+        "label": "Special Skill Augmentation"
       }
     ]
   },
@@ -420,6 +432,114 @@
       {
         "id": "LevelUp",
         "label": "Leveling Up"
+      },
+      {
+        "id": "DragonForce",
+        "label": "Dragon Force Augmentation"
+      },
+      {
+        "id": "CombatManeuver",
+        "label": "Battle Arts Inheritance"
+      },
+      {
+        "id": "SkillForce",
+        "label": "Special Skill Augmentation"
+      }
+    ]
+  },
+  "DragonForce": {
+    "crumbs": [
+      "How to Play",
+      "Growing as an Arisen"
+    ],
+    "crumbLinks": [
+      "TitleScreen",
+      "BasicAbility"
+    ],
+    "subnav": [
+      {
+        "id": "BasicAbility",
+        "label": "The Arisen's Basic Abilities"
+      },
+      {
+        "id": "LevelUp",
+        "label": "Leveling Up"
+      },
+      {
+        "id": "DragonForce",
+        "label": "Dragon Force Augmentation"
+      },
+      {
+        "id": "CombatManeuver",
+        "label": "Battle Arts Inheritance"
+      },
+      {
+        "id": "SkillForce",
+        "label": "Special Skill Augmentation"
+      }
+    ]
+  },
+  "CombatManeuver": {
+    "crumbs": [
+      "How to Play",
+      "Growing as an Arisen"
+    ],
+    "crumbLinks": [
+      "TitleScreen",
+      "BasicAbility"
+    ],
+    "subnav": [
+      {
+        "id": "BasicAbility",
+        "label": "The Arisen's Basic Abilities"
+      },
+      {
+        "id": "LevelUp",
+        "label": "Leveling Up"
+      },
+      {
+        "id": "DragonForce",
+        "label": "Dragon Force Augmentation"
+      },
+      {
+        "id": "CombatManeuver",
+        "label": "Battle Arts Inheritance"
+      },
+      {
+        "id": "SkillForce",
+        "label": "Special Skill Augmentation"
+      }
+    ]
+  },
+  "SkillForce": {
+    "crumbs": [
+      "How to Play",
+      "Growing as an Arisen"
+    ],
+    "crumbLinks": [
+      "TitleScreen",
+      "BasicAbility"
+    ],
+    "subnav": [
+      {
+        "id": "BasicAbility",
+        "label": "The Arisen's Basic Abilities"
+      },
+      {
+        "id": "LevelUp",
+        "label": "Leveling Up"
+      },
+      {
+        "id": "DragonForce",
+        "label": "Dragon Force Augmentation"
+      },
+      {
+        "id": "CombatManeuver",
+        "label": "Battle Arts Inheritance"
+      },
+      {
+        "id": "SkillForce",
+        "label": "Special Skill Augmentation"
       }
     ]
   },
@@ -1492,6 +1612,10 @@
       {
         "id": "Protector",
         "label": "Armor"
+      },
+      {
+        "id": "Dress",
+        "label": "Cosmetic Equipment"
       }
     ]
   },
@@ -1516,6 +1640,10 @@
       {
         "id": "Protector",
         "label": "Armor"
+      },
+      {
+        "id": "Dress",
+        "label": "Cosmetic Equipment"
       }
     ]
   },
@@ -1540,6 +1668,38 @@
       {
         "id": "Protector",
         "label": "Armor"
+      },
+      {
+        "id": "Dress",
+        "label": "Cosmetic Equipment"
+      }
+    ]
+  },
+  "Dress": {
+    "crumbs": [
+      "Combat",
+      "Equipment"
+    ],
+    "crumbLinks": [
+      "Job",
+      "Equip"
+    ],
+    "subnav": [
+      {
+        "id": "Equip",
+        "label": "What Is Equipment?"
+      },
+      {
+        "id": "Weapon",
+        "label": "Weapons"
+      },
+      {
+        "id": "Protector",
+        "label": "Armor"
+      },
+      {
+        "id": "Dress",
+        "label": "Cosmetic Equipment"
       }
     ]
   },
@@ -1668,6 +1828,30 @@
       {
         "id": "Skill_Ability",
         "label": "Custom Skills and Augments"
+      },
+      {
+        "id": "Secret_Ability",
+        "label": "Secret Augments"
+      }
+    ]
+  },
+  "Secret_Ability": {
+    "crumbs": [
+      "Combat",
+      "Custom Skills and Augments"
+    ],
+    "crumbLinks": [
+      "Job",
+      "Skill_Ability"
+    ],
+    "subnav": [
+      {
+        "id": "Skill_Ability",
+        "label": "Custom Skills and Augments"
+      },
+      {
+        "id": "Secret_Ability",
+        "label": "Secret Augments"
       }
     ]
   },

@@ -298,7 +298,64 @@
       "date": "2018-12-06"
     }
   },
+  "Alchemist": {
+    "captured": "2019-05-19",
+    "source": "Common Crawl",
+    "history": [
+      "2016-03-10"
+    ]
+  },
+  "BenefitsOfClan": {
+    "captured": "2019-03-26",
+    "source": "Common Crawl",
+    "history": [
+      "2016-03-24"
+    ]
+  },
+  "BlackCrystal": {
+    "captured": "2018-12-18",
+    "source": "Common Crawl"
+  },
+  "CustomMade": {
+    "captured": "2019-01-18",
+    "source": "Common Crawl"
+  },
+  "DragonForce": {
+    "captured": "2019-04-25",
+    "source": "Common Crawl"
+  },
+  "Dungeon": {
+    "captured": "2019-05-19",
+    "source": "Common Crawl",
+    "history": [
+      "2017-09-07"
+    ]
+  },
+  "ElementArcher": {
+    "captured": "2019-05-19",
+    "source": "Common Crawl",
+    "history": [
+      "2015-10-15"
+    ]
+  },
+  "Pledge": {
+    "captured": "2019-04-25",
+    "source": "Common Crawl"
+  },
+  "Skill_Ability": {
+    "captured": "2019-05-19",
+    "source": "Common Crawl",
+    "history": [
+      "2017-06-08"
+    ]
+  },
+  "TreasuresLot": {
+    "captured": "2019-04-25",
+    "source": "Common Crawl"
+  },
   "WarMission": {
+    "captured": "2018-12-17",
+    "source": "Common Crawl",
     "history": [
       "2019-02-21",
       "2018-10-11",
@@ -306,34 +363,19 @@
       "2017-10-19"
     ]
   },
-  "Dungeon": {
-    "history": [
-      "2017-09-07"
-    ]
-  },
-  "Skill_Ability": {
-    "history": [
-      "2017-06-08"
-    ]
-  },
-  "BenefitsOfClan": {
-    "history": [
-      "2016-03-24"
-    ]
-  },
-  "Alchemist": {
-    "history": [
-      "2016-03-10"
-    ]
-  },
   "Warrior": {
+    "captured": "2019-03-23",
+    "source": "Common Crawl",
     "history": [
       "2015-12-15"
     ]
   },
-  "ElementArcher": {
-    "history": [
-      "2015-10-15"
-    ]
+  "CombatManeuver": {
+    "captured": "2018-02-24",
+    "source": "Common Crawl"
+  },
+  "Dress": {
+    "captured": "2018-02-24",
+    "source": "Common Crawl"
   }
 }

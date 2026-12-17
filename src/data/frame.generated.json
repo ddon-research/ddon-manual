@@ -400,6 +400,18 @@
       {
         "id": "LevelUp",
         "label": "レベルアップ"
+      },
+      {
+        "id": "DragonForce",
+        "label": "竜力の継承"
+      },
+      {
+        "id": "CombatManeuver",
+        "label": "戦技の継承"
+      },
+      {
+        "id": "SkillForce",
+        "label": "絶技の継承"
       }
     ]
   },
@@ -420,6 +432,114 @@
       {
         "id": "LevelUp",
         "label": "レベルアップ"
+      },
+      {
+        "id": "DragonForce",
+        "label": "竜力の継承"
+      },
+      {
+        "id": "CombatManeuver",
+        "label": "戦技の継承"
+      },
+      {
+        "id": "SkillForce",
+        "label": "絶技の継承"
+      }
+    ]
+  },
+  "DragonForce": {
+    "crumbs": [
+      "基本的な遊び方",
+      "覚者の成長"
+    ],
+    "crumbLinks": [
+      "TitleScreen",
+      "BasicAbility"
+    ],
+    "subnav": [
+      {
+        "id": "BasicAbility",
+        "label": "覚者の基本能力"
+      },
+      {
+        "id": "LevelUp",
+        "label": "レベルアップ"
+      },
+      {
+        "id": "DragonForce",
+        "label": "竜力の継承"
+      },
+      {
+        "id": "CombatManeuver",
+        "label": "戦技の継承"
+      },
+      {
+        "id": "SkillForce",
+        "label": "絶技の継承"
+      }
+    ]
+  },
+  "CombatManeuver": {
+    "crumbs": [
+      "基本的な遊び方",
+      "覚者の成長"
+    ],
+    "crumbLinks": [
+      "TitleScreen",
+      "BasicAbility"
+    ],
+    "subnav": [
+      {
+        "id": "BasicAbility",
+        "label": "覚者の基本能力"
+      },
+      {
+        "id": "LevelUp",
+        "label": "レベルアップ"
+      },
+      {
+        "id": "DragonForce",
+        "label": "竜力の継承"
+      },
+      {
+        "id": "CombatManeuver",
+        "label": "戦技の継承"
+      },
+      {
+        "id": "SkillForce",
+        "label": "絶技の継承"
+      }
+    ]
+  },
+  "SkillForce": {
+    "crumbs": [
+      "基本的な遊び方",
+      "覚者の成長"
+    ],
+    "crumbLinks": [
+      "TitleScreen",
+      "BasicAbility"
+    ],
+    "subnav": [
+      {
+        "id": "BasicAbility",
+        "label": "覚者の基本能力"
+      },
+      {
+        "id": "LevelUp",
+        "label": "レベルアップ"
+      },
+      {
+        "id": "DragonForce",
+        "label": "竜力の継承"
+      },
+      {
+        "id": "CombatManeuver",
+        "label": "戦技の継承"
+      },
+      {
+        "id": "SkillForce",
+        "label": "絶技の継承"
       }
     ]
   },
@@ -1492,6 +1612,10 @@
       {
         "id": "Protector",
         "label": "防具"
+      },
+      {
+        "id": "Dress",
+        "label": "着飾り装備"
       }
     ]
   },
@@ -1516,6 +1640,10 @@
       {
         "id": "Protector",
         "label": "防具"
+      },
+      {
+        "id": "Dress",
+        "label": "着飾り装備"
       }
     ]
   },
@@ -1540,6 +1668,38 @@
       {
         "id": "Protector",
         "label": "防具"
+      },
+      {
+        "id": "Dress",
+        "label": "着飾り装備"
+      }
+    ]
+  },
+  "Dress": {
+    "crumbs": [
+      "戦闘",
+      "装備"
+    ],
+    "crumbLinks": [
+      "Job",
+      "Equip"
+    ],
+    "subnav": [
+      {
+        "id": "Equip",
+        "label": "装備とは？"
+      },
+      {
+        "id": "Weapon",
+        "label": "武器"
+      },
+      {
+        "id": "Protector",
+        "label": "防具"
+      },
+      {
+        "id": "Dress",
+        "label": "着飾り装備"
       }
     ]
   },
@@ -1668,6 +1828,30 @@
       {
         "id": "Skill_Ability",
         "label": "カスタムスキル/アビリティ"
+      },
+      {
+        "id": "Secret_Ability",
+        "label": "シークレットアビリティ"
+      }
+    ]
+  },
+  "Secret_Ability": {
+    "crumbs": [
+      "戦闘",
+      "カスタムスキル/アビリティ"
+    ],
+    "crumbLinks": [
+      "Job",
+      "Skill_Ability"
+    ],
+    "subnav": [
+      {
+        "id": "Skill_Ability",
+        "label": "カスタムスキル/アビリティ"
+      },
+      {
+        "id": "Secret_Ability",
+        "label": "シークレットアビリティ"
       }
     ]
   },

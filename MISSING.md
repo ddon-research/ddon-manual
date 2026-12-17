@@ -2,20 +2,37 @@
 
 Written by `npm run port` (tools/port.mjs); the archive never captured these. Every Wayback capture of each (members.dd-on.jp up to 2019-12-20, www.dd-on.jp and dd-on.jp up to 2020-11-30, all statuses) was checked on 2026-12-13: none holds the file, only redirects, errors or a later owner's pages.
 
-## Missing images (99)
+## Missing images (131)
 
 | target | referenced by |
 | --- | --- |
 | `/manual/img/btn_menu.gif` | index.html |
 | `/manual/img/fig/Achievement010.jpg` | Achievement.html |
+| `/manual/img/fig/Alchemist000.jpg` | Alchemist.html |
+| `/manual/img/fig/Alchemist010.jpg` | Alchemist.html |
+| `/manual/img/fig/Alchemist020.jpg` | Alchemist.html |
+| `/manual/img/fig/Alchemist030.jpg` | Alchemist.html |
 | `/manual/img/fig/AutoRun000.jpg` | AutoRun.html |
 | `/manual/img/fig/BasicAbility010.jpg` | BasicAbility.html, LevelUp.html |
 | `/manual/img/fig/Chamber010.jpg` | Chamber.html |
+| `/manual/img/fig/CombatManeuver000.jpg` | CombatManeuver.html |
 | `/manual/img/fig/Controller010.png` | Controller.html |
 | `/manual/img/fig/Controller020.png` | Controller.html |
 | `/manual/img/fig/Controller030.png` | Controller.html |
 | `/manual/img/fig/Craft015.jpg` | Craft.html |
+| `/manual/img/fig/CustomMade000.jpg` | CustomMade.html |
+| `/manual/img/fig/CustomMade010.jpg` | CustomMade.html |
 | `/manual/img/fig/DeviceSetting000.jpg` | DeviceSetting.html |
+| `/manual/img/fig/DragonForce010.jpg` | DragonForce.html |
+| `/manual/img/fig/Dress000.jpg` | Dress.html |
+| `/manual/img/fig/Dungeon000.jpg` | Dungeon.html |
+| `/manual/img/fig/Dungeon010.jpg` | Dungeon.html |
+| `/manual/img/fig/Dungeon020.jpg` | Dungeon.html |
+| `/manual/img/fig/Dungeon030.jpg` | Dungeon.html |
+| `/manual/img/fig/Dungeon050.jpg` | BlackCrystal.html |
+| `/manual/img/fig/ElementArcher000.jpg` | ElementArcher.html |
+| `/manual/img/fig/ElementArcher010.jpg` | ElementArcher.html |
+| `/manual/img/fig/ElementArcher020.jpg` | ElementArcher.html |
 | `/manual/img/fig/Emote000.jpg` | Emote.html |
 | `/manual/img/fig/Equip000.jpg` | Equip.html |
 | `/manual/img/fig/Event040.jpg` | Event.html |
@@ -61,6 +78,8 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 | `/manual/img/fig/Party040.jpg` | Party.html |
 | `/manual/img/fig/Party050.jpg` | Party.html |
 | `/manual/img/fig/PlayerEdit000.jpg` | PlayerEdit.html |
+| `/manual/img/fig/Pledge000.jpg` | Pledge.html |
+| `/manual/img/fig/Pledge010.jpg` | Pledge.html |
 | `/manual/img/fig/Priest000.jpg` | Priest.html |
 | `/manual/img/fig/Priest010.jpg` | Priest.html |
 | `/manual/img/fig/Profile000.jpg` | Profile.html |
@@ -81,10 +100,12 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 | `/manual/img/fig/SimpleCommunication040.jpg` | SimpleCommunication.html |
 | `/manual/img/fig/SimpleCommunication050.jpg` | SimpleCommunication.html |
 | `/manual/img/fig/SimpleCommunication060.jpg` | SimpleCommunication.html |
+| `/manual/img/fig/Skill_Ability000.jpg` | Skill_Ability.html |
 | `/manual/img/fig/StorageBox000.jpg` | StorageBox.html |
 | `/manual/img/fig/StorageBox010.jpg` | StorageBox.html |
 | `/manual/img/fig/Temple000.jpg` | Temple.html |
 | `/manual/img/fig/TitleScreen000.jpg` | TitleScreen.html |
+| `/manual/img/fig/TreasuresLot000.jpg` | TreasuresLot.html |
 | `/manual/img/fig/TutorialGuide000.jpg` | TutorialGuide.html |
 | `/manual/img/fig/TutorialGuide010.jpg` | TutorialGuide.html |
 | `/manual/img/fig/TutorialGuide020.jpg` | TutorialGuide.html |
@@ -96,11 +117,22 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 | `/manual/img/fig/ViewScreen042.jpg` | ViewScreen.html |
 | `/manual/img/fig/ViewScreen060.jpg` | ViewScreen.html |
 | `/manual/img/fig/ViewScreen070.jpg` | ViewScreen.html |
+| `/manual/img/fig/WarMission000.jpg` | WarMission.html |
+| `/manual/img/fig/WarMission010.jpg` | WarMission.html |
+| `/manual/img/fig/WarMission020.jpg` | WarMission.html |
+| `/manual/img/fig/WarMission030.jpg` | WarMission.html |
+| `/manual/img/fig/WarMission040.jpg` | WarMission.html |
+| `/manual/img/fig/WarMission050.jpg` | WarMission.html |
+| `/manual/img/fig/WarMission060.jpg` | WarMission.html |
+| `/manual/img/fig/WarMission070.jpg` | WarMission.html |
+| `/manual/img/fig/Warrior000.jpg` | Warrior.html |
 | `/manual/img/fig/Weapon010.jpg` | Weapon.html |
 | `/manual/img/fig/WinController010.png` | Controller.html |
 | `/manual/img/fig/WinController020.png` | Controller.html |
 | `/manual/img/fig/WinController030.png` | Controller.html |
 | `/manual/img/fig/WorldLobbySelect000.jpg` | WorldLobbySelect.html |
+| `/manual/img/key/wheelsita.png` | ElementArcher.html |
+| `/manual/img/key/wheelue.png` | ElementArcher.html |
 | `/manual/img/logo_access.jpg` | Right.html |
 | `/manual/img/logo_dolby.jpg` | Right.html |
 | `/manual/img/logo_netfront.jpg` | Right.html |
@@ -108,45 +140,35 @@ Written by `npm run port` (tools/port.mjs); the archive never captured these. Ev
 
 Each missing page below has a stub page at its original slug (its title, a notice, a marked place for recovered content, and the pages that link it): every link to it is a real link.
 
-## Missing pages (stub pages) (35)
+## Missing pages (stub pages) (25)
 
 | target | referenced by |
 | --- | --- |
-| `Alchemist.html` | index.html |
 | `Bazaar.html` | menu.html |
-| `BenefitsOfClan.html` | ClanHome.html (submenu), WithdrawalClan.html, index.html |
-| `BlackCrystal.html` | Labyrinth.html (submenu), SpecialItem.html |
 | `COGConnection.html` | ResetTime.html (submenu) |
 | `CapLink.html` | FriendSignUp.html (submenu) |
 | `ChangePlatform.html` | menu.html |
-| `CreatClan.html` | Clan.html (submenu), ClanHome.html, WithdrawalClan.html |
-| `CustomMade.html` | Craft.html (submenu) |
+| `CreatClan.html` | BenefitsOfClan.html (submenu), Clan.html, ClanHome.html, WithdrawalClan.html |
 | `DLCStation.html` | menu.html |
 | `DragonAbility.html` | menu.html |
-| `DragonForce.html` | Battle.html, Pawn.html |
-| `Dungeon.html` | Labyrinth.html (submenu), SpecialItem.html, index.html, menu.html |
-| `ElementArcher.html` | index.html |
-| `EntryClan.html` | Clan.html (submenu), ClanHome.html, WithdrawalClan.html |
+| `EntryClan.html` | BenefitsOfClan.html (submenu), Clan.html, ClanHome.html, WithdrawalClan.html |
 | `Fighter_SA.html` | menu.html |
 | `GoblinLine.html` | Battle.html (submenu) |
 | `JobMaster.html` | AreaMaster.html (submenu), Job.html |
 | `Mail.html` | FriendSignUp.html (submenu), PhotoMode.html |
-| `PawnSpecia.html` | CommandPawn.html (submenu) |
+| `PawnSpecia.html` | CommandPawn.html (submenu), Pledge.html |
 | `PlayWithOthers.html` | menu.html |
-| `Pledge.html` | CommandPawn.html (submenu), Pawn.html |
 | `Priest_SA.html` | menu.html |
-| `ReceiveItem.html` | BoxTreasuresLot.html |
-| `RewardMission.html` | Labyrinth.html (submenu), SpecialItem.html |
-| `Seeker.html` | HighScepter.html (submenu) |
+| `ReceiveItem.html` | BoxTreasuresLot.html, TreasuresLot.html |
+| `RewardMission.html` | BlackCrystal.html (submenu), Dungeon.html, Labyrinth.html, SpecialItem.html |
+| `Secret_Ability.html` | Skill_Ability.html (submenu) |
+| `Seeker.html` | HighScepter.html (submenu), Warrior.html |
 | `ShieldSage_SA.html` | menu.html |
-| `SkillForce.html` | Battle.html |
-| `Skill_Ability.html` | index.html, menu.html |
-| `Sorcerer.html` | HighScepter.html (submenu) |
-| `Substory.html` | Labyrinth.html (submenu), SpecialItem.html |
-| `TrainingPawn.html` | CommandPawn.html (submenu), Pawn.html |
-| `TreasuresLot.html` | BoxTreasuresLot.html (submenu), OnlineShop.html, menu.html |
-| `WarMission.html` | ExtremeMission.html (submenu), index.html |
-| `Warrior.html` | HighScepter.html (submenu), index.html |
+| `SkillForce.html` | Battle.html, CombatManeuver.html, DragonForce.html |
+| `Sorcerer.html` | HighScepter.html (submenu), Warrior.html |
+| `SpiritLancer.html` | ElementArcher.html (submenu) |
+| `Substory.html` | BlackCrystal.html (submenu), Dungeon.html, Labyrinth.html, SpecialItem.html |
+| `TrainingPawn.html` | CommandPawn.html (submenu), Pawn.html, Pledge.html |
 
 ## External links (kept as text, no request) (0)
 

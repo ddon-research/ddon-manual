@@ -59,6 +59,15 @@
   "sidebar.manual.doc.レベルアップ": {
     "message": "Leveling Up"
   },
+  "sidebar.manual.doc.竜力の継承": {
+    "message": "Dragon Force Augmentation"
+  },
+  "sidebar.manual.doc.戦技の継承": {
+    "message": "Battle Arts Inheritance"
+  },
+  "sidebar.manual.doc.絶技の継承": {
+    "message": "Special Skill Augmentation"
+  },
   "sidebar.manual.doc.他のプレイヤーと遊ぶ": {
     "message": "Playing with Others"
   },
@@ -200,6 +209,9 @@
   "sidebar.manual.doc.防具": {
     "message": "Armor"
   },
+  "sidebar.manual.doc.着飾り装備": {
+    "message": "Cosmetic Equipment"
+  },
   "sidebar.manual.category.戦闘": {
     "message": "Combat"
   },
@@ -212,14 +224,11 @@
   "sidebar.manual.doc.魔物の系統": {
     "message": "Monster Families"
   },
-  "sidebar.manual.doc.絶技の継承について": {
-    "message": "About Special Skill Augmentation"
-  },
-  "sidebar.manual.doc.竜力の継承について": {
-    "message": "About Dragon Force Augmentation"
-  },
-  "sidebar.manual.doc.カスタムスキル/アビリティ": {
+  "sidebar.manual.category.カスタムスキル/アビリティ": {
     "message": "Custom Skills and Augments"
+  },
+  "sidebar.manual.doc.シークレットアビリティ": {
+    "message": "Secret Augments"
   },
   "sidebar.manual.doc.カスタムスキル/アビリティ：アタッカー": {
     "message": "Custom Skills and Augments: Attacker"
@@ -331,5 +340,11 @@
   },
   "sidebar.manual.doc.COG IDとの連携のメリット": {
     "message": "Benefits of Linking a COG ID"
+  },
+  "sidebar.manual.category.section-その他": {
+    "message": "Other"
+  },
+  "sidebar.manual.doc.スピリットランサー": {
+    "message": "Spirit Lancer"
   }
 }

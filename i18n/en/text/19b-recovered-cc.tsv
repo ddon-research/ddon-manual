@@ -1,0 +1,120 @@
+# Recovered Play Manual Common Crawl pages (part B)
+ebce90df	Clearing a "Giant Monument" trial grants you a "Heroic Spirit's Blessing", an effect that strengthens your character.
+2abb1071	Each time you clear a trial, you can choose one Heroic Spirit's Blessing from up to five types.<1/> You can hold up to six blessings at once, and obtaining the same type of blessing again increases its power.
+96ba98f3	* Heroic Spirit's Blessings only take effect inside the Epitaph Road and vanish once you leave.
+108978a4	* Some Heroic Spirit's Blessings do more than strengthen your character—some also increase the number of item drops.
+cfe2aa91	After clearing the trial triggered by examining an activated "Giant Monument", touching the "Giant Monument" again grants a special reward once a week.
+638b39c0	Bonus Dungeon
+f5bbbefd	A "Bonus Dungeon" is a dungeon you can enter by using a special ticket.<1/> The dungeon you challenge and the rewards you receive depend on the type of ticket you use.
+fadade01	Tickets can be obtained through "Mandragora Gardening".
+eae20c87	<1>Mandragora Gardening</1>
+de76e475	Royal Hidden Chamber
+bc70f9af	In the Megadosys Plateau on the Acre Selund continent lies a hidden royal legacy.<1/> Known as the "Royal Hidden Chamber", this legacy is concealed in out-of-sight places inside dungeons and across the field.
+00e6bf99	Even if you find one, entry is normally forbidden, but earning the Area Master's trust allows you to explore inside.
+15ebaad7	A mystic archer who wields spiritual magick arrows with a magick bow.<1/> Its homing magick arrows serve not only as blades that pierce enemies' vitals, but also as rays of light that heal allies.<2/> It is a vocation that excels at both supporting allies and attacking from long range.
+3f694d51	Battle Wave Stance (Attack Arrow Stance)
+8d838748	<1/><2>Press <3/> to ready, then <4/></2>
+b43168f4	Mouse wheel up
+97dd1611	Magick Eye: Battle Wave (Multi-Enemy Lock-On)
+dbab0869	<1><2/><3/> + <4>Right stick</4><5/></1><6><7/> while in Battle Wave Stance</6>
+36ebc786	Battle Wave Arrow
+bea463e8	<1> <2/> <3/> + <4/> <5/> or <6/> <7/> </1> <8> <9/> while in Battle Wave Stance </8>
+ef9dd48a	Magick Eye Shift
+2223b9d7	Healing and Supporting Yourself and Allies
+c3a5bb7e	True Aid Stance (Support Arrow Stance)
+04f85c80	Mouse wheel down
+11d36877	Magick Eye: True Aid (Multi-Ally Lock-On)
+a681d9b3	<1><2/><3/> + <4>Right stick</4><5/></1><6><7/> while in True Aid Stance</6>
+12c49c45	True Aid Arrow
+478503b2	<1><2/><3/> + <4/><5/> or <6/><7/></1><8><9/> while in True Aid Stance</8>
+495cae08	Healing Attire (Self-Heal)
+714f5ac1	Inspiring Direct Arrow (Summon a stamina-recovery magick circle)
+42abe138	<1/><2/> (while clinging to an enemy)
+554757f2	Combat Tip 1: Exposing the Secret Core
+4588d90b	Like the Priest, targeting an enraged large enemy with "Magick Eye: True Aid" exposes its hidden weak point, the Secret Core.
+02f47f7a	Combat Tip 2: Magick Arrow Power and Focus
+3033e02a	Magick Arrow Power and Focus
+9625cfb5	Locking onto a target with a Magick Eye and focusing increases your magick arrows' power, and loosing them the instant the focus finishes boosts their power even further.<1/> You can also shorten the focus time by targeting multiple enemies or allies at once, or by maintaining the "Optimal Range" from your target.
+93246ed8	The Element Archer's defining trait is that the arrows loosed from its magick bow become either blades of magick or rays of healing light depending on its stance.
+b7cada4d	Furthermore, it can target multiple enemies or allies at the same time.<1/> It is important to choose the magick arrows suited to the battle and each side's condition, and fire them accurately.
+7118b039	In drawn-out battles against high-health large enemies and the like, the Element Archer's support—capable of attacking, healing, and exposing Secret Cores—is invaluable.
+1846a1ec	Read the flow of battle and act several moves ahead.
+5d9a7a3e	You contract your first Main Pawn as you progress through the story, while second and subsequent Main Pawns can be contracted by speaking with the White Dragon and choosing "Myrmidon's Pledge".<1/> However, you must meet the following conditions to do so.
+a07a2084	What You Need for Myrmidon's Pledge
+7d6af51f	Riftstone Shards (10)
+80bb7b81	A special item needed to contract a new pawn.<1/> You need 10 for each Main Pawn contract.
+fbb843ad	To obtain them, resolve each area's troubles to upgrade the Area Master's weekly "Support Goods", or clear each area's major "Area Quests".
+9077714a	<1>About Area Masters</1>
+744ee042	Arisen's Vessel
+cd762c6a	Raises the maximum number of Main Pawns you can contract.<1/> You can obtain it through "Dragon Force Augmentation" by offering Blood Orbs to "Adventure" and related categories.
+2165b562	* You start with 2 Main Pawn contract slots.<1/> Up to your second Main Pawn, you only need to deliver "Riftstone Shards".
+a33d7f2f	Increasing How Many Support Pawns You Can Hire
+90120361	Dragon Force Augmentation screen with the cursor on Leadership
+df559804	The number of Support Pawns you can hire can also be increased through "Dragon Force Augmentation".
+976a9e55	Vessel of Leadership
+93eafff6	Raises the maximum number of Support Pawns you can hire.<1/> You can obtain it through "Dragon Force Augmentation" by offering Blood Orbs to "Adventure" and related categories.
+33527fed	Checking Your Current Contract and Hire Limits
+28bda405	In the bottom right of the "Pawns" screen under "Character" in the Game Menu, you can view your Main Pawn contract status (current / maximum) and Support Pawn hire status (current / maximum).
+f5c87f84	Check this before acquiring an "Arisen's Vessel" or "Vessel of Leadership".
+1a172f27	Custom Skills
+ffdfa57a	In addition to basic attacks, you can spend stamina to use "Custom Skills", actions unique to each vocation.
+d4110851	You can use Custom Skills and Augments by assigning them to your Custom Skill Palette through Arts Support at the White Dragon Temple or at any area location.
+ae290c63	Augments
+b3deffc9	Setting Augments boosts the Arisen's capabilities or grants special abilities.<1/> Once learned, an Augment can be equipped by other vocations as well, so learn as many as you can.
+ec80c797	Augments have a cost, and you can set up to 10 Augments as long as their total fits within your capacity.
+16320573	You can raise your Augment cost limit through "Dragon Force Augmentation".
+4aa5e7b0	The "Treasure Lot" is a lottery you can draw using "Golden Gemstones" or "Silver Tickets".<1/> You can win special items, equipment, and other prizes not normally obtainable.
+a78f3a33	1 time
+f1b9c378	Golden Gemstones or Silver Tickets<1/> (The required amount varies depending on the Treasure Lot lineup)
+43caaccd	Visit Cameron in the White Dragon Temple and select "Treasure Lot".<1/> You can also select it from the Online Shop in the Game Menu.
+9c56b6a1	Choose "Normal Lot" or "Box Lot", then select a Treasure Lot and the currency to spend (Golden Gemstones / Silver Tickets).<1/> Prizes you win are sent to the Item Post. Collect them from the Item Post to use them in-game.
+b7d88c67	Some War Missions also require a minimum "average Item Rank (IR)" to take part.
+15195948	War Missions have three periods: "Main Operation", "Results Analysis", and "Reward Collection".
+843b53e2	1. Main Operation
+de2f5586	You can take part in missions during the "Main Operation" period.<1/> Clearing missions within this period earns "Dominion Points" (DP).<2/> Playing missions repeatedly and fighting skillfully will earn you even more DP.
+82870317	During the "Main Operation" period, quests for 4-player parties are also available, and the Evil Dragon Army attacks locations all across the Acre Selund continent.<1/> Defeating them increases your held DP, so set out and adventure far and wide.
+50a0026d	2. Results Analysis
+439c3dd7	This is the period when battle results are analysed.<1/> Please wait until the analysis finishes.
+97967e10	3. Reward Collection
+e65f6957	During the "Reward Collection" period, you can exchange your earned DP for items.<1/> Any DP not exchanged during this period becomes void, so be sure to trade it in.
+4fa09eb9	Lestania News announces which period is currently active.
+5ee21e0b	While a War Mission is underway, you can open the DP Shop from the NPC in charge or from Lestania News.<1/> At the DP Shop, you can spend held DP to purchase items.<2/> Some items have purchase requirements or limited stock.
+ac5040cf	* You can check your held DP in Lestania News.
+9574c726	* Total DP cannot be spent on purchases.
+a046b96b	* Held DP resets to 0 when the next War Mission begins.
+2bd38be7	How to Join a War Mission
+24afdbfa	For a War Mission, you form a mission-only party of up to 8 players and sortie.<1/> Follow three steps to head out into the mission.
+7e06540f	Talk to the person at the desk and choose "War Mission", or open the "Entryboard" from the "Join" button on Lestania News's event information tab, and register.<1/> On the Entryboard you can lead and create a new entry yourself, or find an entry that suits your play style and join it.<2/> After registering you are free to do as you like, and you can check the entry's state from "Entryboard" in the Game Menu.
+a21a1222	* Entry becomes available once you have progressed the story far enough to unlock War Missions.
+fda16cda	War Mission: Recapture of Fort Dacreim
+7639bb58	A War Mission to retake "Fort Dacreim" in the Rathnite Foothills from the Evil Dragon Army.
+0e8ef609	Recapture of Fort Dacreim
+2e74073a	The NPC in charge of "Recapture of Fort Dacreim" is Ashton at Fort Tines.<1/> Talk to Ashton to enter.
+bc22c57c	War Mission: Capture of Fort Zifur
+b1355faa	A War Mission to retake "Fort Zifur" in the Feryana Barrens from the Evil Dragon Army.
+42433882	Capture of Fort Zifur
+ba85fe37	The NPC in charge of "Capture of Fort Zifur" is Walt at Lookout Castle.<1/> Talk to Walt to enter.
+5471438c	War Mission: Deathly Battle of the Misty Forest
+57e387a3	A War Mission to retake the "Misty Forest" in the Megadosys Plateau from the Evil Dragon Army.
+196cae01	Deathly Battle of the Misty Forest
+d3cb6374	The NPC in charge of "Deathly Battle of the Misty Forest" is Abbas in Fortress City Megado.<1/> Talk to Abbas to enter.
+f26d09a3	War Mission: Revived Flames of Despair
+e7625871	A War Mission to battle the Evil Dragon at the "Evil Dragon's Lair" in the Urteka Mountains.
+8238c77b	Revived Flames of Despair
+4bb81919	The NPC in charge of "Revived Flames of Despair" is Zachary at Hotare Mountain Camp.<1/> Talk to Zachary to enter.
+90869a80	A mighty heavyweight Attacker who turns endured pain into counterattacking force.<1/> The more enemy blows it withstands, the heavier its strikes become.<2/> It holds the highest potential for staggering enemies and delivering decisive, devastating blows.
+9f6f8bb6	Breaker Slash (consecutive sword slashes)
+d17ccca3	* Press repeatedly to increase the number of hits.<1/> However, extra hits do not trigger if the attack misses.
+e5f6dbdd	Savage Lash (hold for a charged slash)
+948390ce	* Releasing the button the instant the charge finishes greatly increases its power.
+fa9521c0	* Enduring enemy attacks charges the Revenge Gauge, further increasing power in proportion to the gauge built.
+4e0bf30a	Brace (taking damage fills the Revenge Gauge)
+c85ea887	<1><2/><3/> or <4/><5/> + <6/><7/></1><8/>
+234b3799	A coordinated move that launches an ally high into the air
+b99681b9	Felling Lash (hold for a charged slash)
+87e7bc03	* Releasing the button the instant the charge finishes greatly increases its power
+f8dd932f	The Warrior's defining trait is the overwhelming physical attack power of its massive two-handed weapons.<1/> Although it lacks mobility, a fully charged strike boasts tremendous destructive force—staggering enemies, sending them flying, and dealing fatal damage.
+88aab11c	By enduring enemy attacks, the Warrior charges its "Revenge Gauge", increasing the destructive power of Savage Lash in proportion to the gauge.<1/> Paying back every blow taken and more, that resolve and power can be unleashed on enemies with Savage Lash.
+5f03c439	Enduring the storm and unleashing an unyielding fighting spirit through the blade is the heart of the Warrior's tactics.
+a32a64d3	Secret Augments
+d117026a	Spirit Lancer

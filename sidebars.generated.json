@@ -136,6 +136,21 @@
               "type": "doc",
               "id": "LevelUp",
               "label": "レベルアップ"
+            },
+            {
+              "type": "doc",
+              "id": "DragonForce",
+              "label": "竜力の継承"
+            },
+            {
+              "type": "doc",
+              "id": "CombatManeuver",
+              "label": "戦技の継承"
+            },
+            {
+              "type": "doc",
+              "id": "SkillForce",
+              "label": "絶技の継承"
             }
           ]
         },
@@ -447,6 +462,11 @@
               "type": "doc",
               "id": "Protector",
               "label": "防具"
+            },
+            {
+              "type": "doc",
+              "id": "Dress",
+              "label": "着飾り装備"
             }
           ]
         },
@@ -477,19 +497,20 @@
           ]
         },
         {
-          "type": "doc",
-          "id": "SkillForce",
-          "label": "絶技の継承について"
-        },
-        {
-          "type": "doc",
-          "id": "DragonForce",
-          "label": "竜力の継承について"
-        },
-        {
-          "type": "doc",
-          "id": "Skill_Ability",
-          "label": "カスタムスキル/アビリティ"
+          "type": "category",
+          "label": "カスタムスキル/アビリティ",
+          "link": {
+            "type": "doc",
+            "id": "Skill_Ability"
+          },
+          "collapsed": true,
+          "items": [
+            {
+              "type": "doc",
+              "id": "Secret_Ability",
+              "label": "シークレットアビリティ"
+            }
+          ]
         },
         {
           "type": "doc",
@@ -715,6 +736,19 @@
               "label": "COG IDとの連携のメリット"
             }
           ]
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "その他",
+      "key": "section-その他",
+      "collapsed": true,
+      "items": [
+        {
+          "type": "doc",
+          "id": "SpiritLancer",
+          "label": "スピリットランサー"
         }
       ]
     }
